@@ -1,0 +1,35 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "checkpoint": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/stock_seed3407_clean_60e_b2/weights/last.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 18520,
+  "metrics": {
+    "AP": 0.5146711376114894,
+    "AP50": 0.8037704822296653,
+    "AP75": 0.5258884337608976,
+    "AP_small": 0.25906365792515773,
+    "AP_medium": 0.5182080761366011,
+    "AP_large": 0.7497792039415578,
+    "AR1": 0.35378928386195463,
+    "AR10": 0.5687942813415118,
+    "AR100": 0.5788251904959147,
+    "AR_small": 0.33148202903865936,
+    "AR_medium": 0.6103525592424137,
+    "AR_large": 0.7920321444778409
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2,
+  "ir_shift_input_px": [
+    0,
+    0
+  ],
+  "annotations_file": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/stock_seed3407_clean_60e_b2/coco_val_last_annotations.json",
+  "predictions_file": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/stock_seed3407_clean_60e_b2/coco_val_last_predictions.json"
+}

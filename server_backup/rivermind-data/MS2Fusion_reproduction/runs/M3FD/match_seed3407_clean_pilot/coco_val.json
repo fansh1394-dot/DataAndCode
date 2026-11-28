@@ -1,0 +1,33 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "checkpoint": "runs/M3FD/match_seed3407_clean_pilot/weights/best.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 138000,
+  "metrics": {
+    "AP": 0.030354282404975536,
+    "AP50": 0.11169187876655416,
+    "AP75": 0.003923486975188155,
+    "AP_small": 0.011215401895863475,
+    "AP_medium": 0.03694986867485436,
+    "AP_large": 0.046194981979913806,
+    "AR1": 0.021070878968255814,
+    "AR10": 0.12631570108851112,
+    "AR100": 0.1696556253511731,
+    "AR_small": 0.04224630832073535,
+    "AR_medium": 0.1602341370551113,
+    "AR_large": 0.28815583411972223
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2,
+  "ir_shift_input_px": [
+    0,
+    0
+  ]
+}

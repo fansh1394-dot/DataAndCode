@@ -1,0 +1,9 @@
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/manifest.jsonl: OK
+2026-11-19T10:45:39+00:00 Starting stock_seed3407_clean_10e_b2 (available VRAM: 21191 MiB)
+2026-11-19T11:33:07+00:00 Completed stock_seed3407_clean_10e_b2
+2026-11-19T11:33:07+00:00 Starting center_seed3407_clean_10e_b2 (available VRAM: 22228 MiB)
+2026-11-19T12:19:59+00:00 Completed center_seed3407_clean_10e_b2
+2026-11-19T12:19:59+00:00 Starting spatial_seed3407_clean_10e_b2 (available VRAM: 22228 MiB)
+2026-11-19T13:04:49+00:00 Completed spatial_seed3407_clean_10e_b2
+2026-11-19T13:04:49+00:00 Starting match_seed3407_clean_10e_b2 (available VRAM: 22228 MiB)
+2026-11-19T13:49:16+00:00 Completed match_seed3407_clean_10e_b2

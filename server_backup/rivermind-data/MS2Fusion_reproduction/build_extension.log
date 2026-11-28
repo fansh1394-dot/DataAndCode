@@ -1,0 +1,14 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: selective_scan
+  Building wheel for selective_scan (pyproject.toml): started
+  Building wheel for selective_scan (pyproject.toml): finished with status 'done'
+  Created wheel for selective_scan: filename=selective_scan-0.0.1-cp310-cp310-linux_x86_64.whl size=5969419 sha256=a51c86d9a89aff3ae49b9be7da074b203501922aa756b6c75288eadfb70e265e
+  Stored in directory: /tmp/pip-ephem-wheel-cache-hmd6ln76/wheels/53/c9/a7/f3e46aae59f7f130292d72c3c02bb1a96b41a6e16e982a61e5
+Successfully built selective_scan
+Installing collected packages: selective_scan
+Successfully installed selective_scan-0.0.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+2.4.1+cu121 /3250410011/root/rivermind-data/MS2Fusion_reproduction/extension/selective_scan_cuda_core.cpython-310-x86_64-linux-gnu.so

@@ -1,0 +1,44 @@
+[
+  {
+    "repository": "Riiluo/FressDet",
+    "commit": "27dfda4fdadc755e0a878048a04fad08a0dd61cc",
+    "archive_sha256": "ca28b83d3e26ad4c9bfc52dcc817ec61a159eeb315548668e1cda57bfc9a8c72",
+    "files": 58,
+    "license": "AGPL-3.0"
+  },
+  {
+    "repository": "SunYM2020/UA-CMDet",
+    "commit": "c11d413401e5e730ebcd58e301b21a7db4441ae8",
+    "archive_sha256": "e3659905556c95ac647cbf9800a6b32414e79fe0237e85dd6bfa6857cccdcd60",
+    "files": 403,
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "YinghuiXing/MS-DETR",
+    "commit": "a726dcc0cd4de69a4b37ce510417684ecfd5c54a",
+    "archive_sha256": "ff6d31c4c12b970c93a266cbac690ac4745152a57d6b5b66962b9ffe821cc50c",
+    "files": 292,
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "luzhang16/AR-CNN",
+    "commit": "dd1d8d56d4fffeba78c380aa9abde17b92ed2021",
+    "archive_sha256": "94389535c36ece978128c2f831685ef8fb1ee9036b9813ac33ec4711b99dbeb0",
+    "files": 100,
+    "license": "Apache-2.0"
+  },
+  {
+    "repository": "wandahangFY/YOLOv11-RGBT",
+    "commit": "9cc2e208a3d3e8452e15b5ef47e1c536766aa1f7",
+    "archive_sha256": "e7766e96720cbcfe3b96c39131885a2eb0bff20abeec516ca8228387258bacb7",
+    "files": 1028,
+    "license": "AGPL-3.0"
+  },
+  {
+    "repository": "yuanmaoxun/TSFADet",
+    "commit": "97256cb1d6078b03a8bbc58d1e7a884926cf6d12",
+    "archive_sha256": "990fcb884fd07a936a4b727dd1f1369bf878615bd6d39be10638926ffc9bff2f",
+    "files": 5,
+    "license": null
+  }
+]

@@ -1,0 +1,559 @@
+EXPORT_START stock 2026-11-19T14:40:40+00:00
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 65 found, 0 missing, 0 empty, 0 corrupted:  14%|█▍        | 65/460 [00:00<00:00, 647.19it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 144 found, 0 missing, 0 empty, 0 corrupted:  31%|███▏      | 144/460 [00:00<00:00, 725.60it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 219 found, 0 missing, 0 empty, 0 corrupted:  48%|████▊     | 219/460 [00:00<00:00, 734.25it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 300 found, 0 missing, 0 empty, 0 corrupted:  65%|██████▌   | 300/460 [00:00<00:00, 762.61it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 377 found, 0 missing, 0 empty, 0 corrupted:  82%|████████▏ | 377/460 [00:00<00:00, 756.94it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 453 found, 0 missing, 0 empty, 0 corrupted:  98%|█████████▊| 453/460 [00:00<00:00, 749.12it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 743.02it/s]
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 55 found, 0 missing, 0 empty, 0 corrupted:  12%|█▏        | 55/460 [00:00<00:00, 544.48it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 110 found, 0 missing, 0 empty, 0 corrupted:  24%|██▍       | 110/460 [00:00<00:00, 531.82it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 164 found, 0 missing, 0 empty, 0 corrupted:  36%|███▌      | 164/460 [00:00<00:00, 524.38it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 222 found, 0 missing, 0 empty, 0 corrupted:  48%|████▊     | 222/460 [00:00<00:00, 543.67it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 278 found, 0 missing, 0 empty, 0 corrupted:  60%|██████    | 278/460 [00:00<00:00, 548.73it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 337 found, 0 missing, 0 empty, 0 corrupted:  73%|███████▎  | 337/460 [00:00<00:00, 561.59it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 394 found, 0 missing, 0 empty, 0 corrupted:  86%|████████▌ | 394/460 [00:00<00:00, 562.34it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 452 found, 0 missing, 0 empty, 0 corrupted:  98%|█████████▊| 452/460 [00:00<00:00, 567.63it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 554.28it/s]
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.93s).
+Accumulating evaluation results...
+DONE (t=0.32s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.406
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.705
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.408
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.127
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.427
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.604
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.270
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.486
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.510
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.285
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.566
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.670
+{"dataset": "M3FD", "split": "val", "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71", "checkpoint": "runs/M3FD/stock_seed3407_clean_10e_b2/weights/best.pt", "pairs": 460, "ground_truth_boxes": 3522, "predictions": 52922, "metrics": {"AP": 0.40555867730906264, "AP50": 0.7047592250571184, "AP75": 0.40787188038306543, "AP_small": 0.12721606150613107, "AP_medium": 0.42675415296439795, "AP_large": 0.6041127455879901, "AR1": 0.2697299860719655, "AR10": 0.48611854436186797, "AR100": 0.5100757347084662, "AR_small": 0.28527278647243387, "AR_medium": 0.5664364257898652, "AR_large": 0.669549340287733}, "metric_unit": "fraction", "img_size": 640, "conf_thres": 0.001, "nms_iou": 0.5, "area_units": "original image pixels", "batch_size": 2, "ir_shift_input_px": [0, 0], "annotations_file": "analysis_10e/exports/stock/eval_annotations.json", "predictions_file": "analysis_10e/exports/stock/eval_predictions.json"}
+EXPORT_DONE stock 2026-11-19T14:40:58+00:00
+EXPORT_START center 2026-11-19T14:40:58+00:00
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 73 found, 0 missing, 0 empty, 0 corrupted:  16%|█▌        | 73/460 [00:00<00:00, 726.57it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 152 found, 0 missing, 0 empty, 0 corrupted:  33%|███▎      | 152/460 [00:00<00:00, 763.60it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 234 found, 0 missing, 0 empty, 0 corrupted:  51%|█████     | 234/460 [00:00<00:00, 787.59it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 325 found, 0 missing, 0 empty, 0 corrupted:  71%|███████   | 325/460 [00:00<00:00, 834.23it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 409 found, 0 missing, 0 empty, 0 corrupted:  89%|████████▉ | 409/460 [00:00<00:00, 786.42it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 792.43it/s]
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 103 found, 0 missing, 0 empty, 0 corrupted:  22%|██▏       | 103/460 [00:00<00:00, 1024.89it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 206 found, 0 missing, 0 empty, 0 corrupted:  45%|████▍     | 206/460 [00:00<00:00, 1004.31it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 312 found, 0 missing, 0 empty, 0 corrupted:  68%|██████▊   | 312/460 [00:00<00:00, 1025.51it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 417 found, 0 missing, 0 empty, 0 corrupted:  91%|█████████ | 417/460 [00:00<00:00, 1034.39it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 1027.70it/s]
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=1.99s).
+Accumulating evaluation results...
+DONE (t=0.35s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.398
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.694
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.379
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.121
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.408
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.604
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.264
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.476
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.498
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.273
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.539
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.669
+{"dataset": "M3FD", "split": "val", "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71", "checkpoint": "runs/M3FD/center_seed3407_clean_10e_b2/weights/best.pt", "pairs": 460, "ground_truth_boxes": 3522, "predictions": 53518, "metrics": {"AP": 0.3982756256192343, "AP50": 0.6935198978653183, "AP75": 0.3793374128791793, "AP_small": 0.12122218061586805, "AP_medium": 0.4080597208186301, "AP_large": 0.6044180721701371, "AR1": 0.263525053160249, "AR10": 0.47593722004071487, "AR100": 0.4979219138160496, "AR_small": 0.27285749475505033, "AR_medium": 0.5386954471985084, "AR_large": 0.6685893977052001}, "metric_unit": "fraction", "img_size": 640, "conf_thres": 0.001, "nms_iou": 0.5, "area_units": "original image pixels", "batch_size": 2, "ir_shift_input_px": [0, 0], "annotations_file": "analysis_10e/exports/center/eval_annotations.json", "predictions_file": "analysis_10e/exports/center/eval_predictions.json"}
+EXPORT_DONE center 2026-11-19T14:41:15+00:00
+EXPORT_START spatial 2026-11-19T14:41:15+00:00
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 72 found, 0 missing, 0 empty, 0 corrupted:  16%|█▌        | 72/460 [00:00<00:00, 711.39it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 151 found, 0 missing, 0 empty, 0 corrupted:  33%|███▎      | 151/460 [00:00<00:00, 753.70it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 227 found, 0 missing, 0 empty, 0 corrupted:  49%|████▉     | 227/460 [00:00<00:00, 750.40it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 303 found, 0 missing, 0 empty, 0 corrupted:  66%|██████▌   | 303/460 [00:00<00:00, 752.42it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 379 found, 0 missing, 0 empty, 0 corrupted:  82%|████████▏ | 379/460 [00:00<00:00, 731.63it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 453 found, 0 missing, 0 empty, 0 corrupted:  98%|█████████▊| 453/460 [00:00<00:00, 714.05it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 727.95it/s]
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 95 found, 0 missing, 0 empty, 0 corrupted:  21%|██        | 95/460 [00:00<00:00, 945.22it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 191 found, 0 missing, 0 empty, 0 corrupted:  42%|████▏     | 191/460 [00:00<00:00, 951.48it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 299 found, 0 missing, 0 empty, 0 corrupted:  65%|██████▌   | 299/460 [00:00<00:00, 1009.89it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 415 found, 0 missing, 0 empty, 0 corrupted:  90%|█████████ | 415/460 [00:00<00:00, 1067.70it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 1045.63it/s]
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.31s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=2.08s).
+Accumulating evaluation results...
+DONE (t=0.42s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.395
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.689
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.387
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.128
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.410
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.591
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.262
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.480
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.507
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.279
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.559
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.660
+{"dataset": "M3FD", "split": "val", "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71", "checkpoint": "runs/M3FD/spatial_seed3407_clean_10e_b2/weights/best.pt", "pairs": 460, "ground_truth_boxes": 3522, "predictions": 54333, "metrics": {"AP": 0.395049502067144, "AP50": 0.689473609187859, "AP75": 0.38747810849031056, "AP_small": 0.1276302902645377, "AP_medium": 0.40970297183639987, "AP_large": 0.5907316227270949, "AR1": 0.26210088977771856, "AR10": 0.4798023125545508, "AR100": 0.5068666805394367, "AR_small": 0.27891589309976883, "AR_medium": 0.5593671399203546, "AR_large": 0.6595039493495914}, "metric_unit": "fraction", "img_size": 640, "conf_thres": 0.001, "nms_iou": 0.5, "area_units": "original image pixels", "batch_size": 2, "ir_shift_input_px": [0, 0], "annotations_file": "analysis_10e/exports/spatial/eval_annotations.json", "predictions_file": "analysis_10e/exports/spatial/eval_predictions.json"}
+EXPORT_DONE spatial 2026-11-19T14:41:33+00:00
+EXPORT_START match 2026-11-19T14:41:33+00:00
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 69 found, 0 missing, 0 empty, 0 corrupted:  15%|█▌        | 69/460 [00:00<00:00, 686.80it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 150 found, 0 missing, 0 empty, 0 corrupted:  33%|███▎      | 150/460 [00:00<00:00, 753.00it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 226 found, 0 missing, 0 empty, 0 corrupted:  49%|████▉     | 226/460 [00:00<00:00, 755.48it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 302 found, 0 missing, 0 empty, 0 corrupted:  66%|██████▌   | 302/460 [00:00<00:00, 746.89it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 377 found, 0 missing, 0 empty, 0 corrupted:  82%|████████▏ | 377/460 [00:00<00:00, 731.37it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 451 found, 0 missing, 0 empty, 0 corrupted:  98%|█████████▊| 451/460 [00:00<00:00, 690.08it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 713.28it/s]
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 97 found, 0 missing, 0 empty, 0 corrupted:  21%|██        | 97/460 [00:00<00:00, 963.74it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 194 found, 0 missing, 0 empty, 0 corrupted:  42%|████▏     | 194/460 [00:00<00:00, 924.53it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 302 found, 0 missing, 0 empty, 0 corrupted:  66%|██████▌   | 302/460 [00:00<00:00, 990.38it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 402 found, 0 missing, 0 empty, 0 corrupted:  87%|████████▋ | 402/460 [00:00<00:00, 992.95it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 986.31it/s]
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.20s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=2.01s).
+Accumulating evaluation results...
+DONE (t=0.33s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.400
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.705
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.416
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.159
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.396
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.618
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.258
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.491
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.511
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.322
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.549
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.682
+{"dataset": "M3FD", "split": "val", "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71", "checkpoint": "runs/M3FD/match_seed3407_clean_10e_b2/weights/best.pt", "pairs": 460, "ground_truth_boxes": 3522, "predictions": 53993, "metrics": {"AP": 0.40049406125884657, "AP50": 0.705361243663536, "AP75": 0.4158496011527416, "AP_small": 0.15869520593335684, "AP_medium": 0.3955335215896199, "AP_large": 0.6177530243401815, "AR1": 0.2584955072872392, "AR10": 0.4908904501008158, "AR100": 0.5106273365902485, "AR_small": 0.32234436565589186, "AR_medium": 0.549104348055225, "AR_large": 0.682342312723931}, "metric_unit": "fraction", "img_size": 640, "conf_thres": 0.001, "nms_iou": 0.5, "area_units": "original image pixels", "batch_size": 2, "ir_shift_input_px": [0, 0], "annotations_file": "analysis_10e/exports/match/eval_annotations.json", "predictions_file": "analysis_10e/exports/match/eval_predictions.json"}
+EXPORT_DONE match 2026-11-19T14:41:50+00:00
+{
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "thresholds": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "matching_iou": 0.5,
+  "localization_lower_iou": 0.1,
+  "definition": "Post-NMS score-greedy class-aware one-to-one matching; not TIDE. Main descriptive threshold 0.25, sensitivity at 0.10/0.50. FP bins are mutually exclusive. Missing GT statuses follow the priority implemented in diagnose_image. COCO metrics use all exported detections >=0.001, maxDets=100 per category. Diagnostic matching uses all exported detections above threshold, with disjoint GT size bins.",
+  "limitations": "Single seed, 10 epochs, adapted proxy-group split; diagnostics describe checkpoint behavior, not causal effects. Low-confidence/NMS-filtered candidates are unavailable. Fixed-threshold recall is not COCO AR.",
+  "models": {
+    "stock": {
+      "checkpoint": "runs/M3FD/stock_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.40555867730906264,
+        "AP50": 0.7047592250571184,
+        "AP75": 0.40787188038306543,
+        "AP_small": 0.12721606150613107,
+        "AP_medium": 0.42675415296439795,
+        "AP_large": 0.6041127455879901,
+        "AR1": 0.2697299860719655,
+        "AR10": 0.48611854436186797,
+        "AR100": 0.5100757347084662,
+        "AR_small": 0.28527278647243387,
+        "AR_medium": 0.5664364257898652,
+        "AR_large": 0.669549340287733
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2948,
+          "FP": 2087,
+          "FN": 574,
+          "precision": 0.5855014895729891,
+          "recall": 0.8370244179443498,
+          "FP_per_image": 4.53695652173913,
+          "false_positive_types": {
+            "duplicate": 159,
+            "localization": 922,
+            "classification": 338,
+            "background": 544,
+            "class_and_localization": 124
+          },
+          "gt_status_counts": {
+            "detected": 2948,
+            "below_confidence": 238,
+            "matching_competition": 18,
+            "poor_localization": 192,
+            "no_eligible_detection": 124,
+            "wrong_class": 2
+          }
+        },
+        "0.25": {
+          "TP": 2857,
+          "FP": 988,
+          "FN": 665,
+          "precision": 0.7430429128738621,
+          "recall": 0.8111868256672345,
+          "FP_per_image": 2.1478260869565218,
+          "false_positive_types": {
+            "duplicate": 77,
+            "localization": 452,
+            "background": 263,
+            "classification": 148,
+            "class_and_localization": 48
+          },
+          "gt_status_counts": {
+            "detected": 2857,
+            "below_confidence": 327,
+            "matching_competition": 20,
+            "poor_localization": 152,
+            "no_eligible_detection": 165,
+            "wrong_class": 1
+          }
+        },
+        "0.5": {
+          "TP": 2638,
+          "FP": 368,
+          "FN": 884,
+          "precision": 0.8775781769793746,
+          "recall": 0.7490062464508802,
+          "FP_per_image": 0.8,
+          "false_positive_types": {
+            "localization": 172,
+            "background": 106,
+            "duplicate": 25,
+            "classification": 52,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2638,
+            "matching_competition": 20,
+            "below_confidence": 546,
+            "poor_localization": 108,
+            "no_eligible_detection": 209,
+            "wrong_class": 1
+          }
+        }
+      }
+    },
+    "center": {
+      "checkpoint": "runs/M3FD/center_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.3982756256192343,
+        "AP50": 0.6935198978653183,
+        "AP75": 0.3793374128791793,
+        "AP_small": 0.12122218061586805,
+        "AP_medium": 0.4080597208186301,
+        "AP_large": 0.6044180721701371,
+        "AR1": 0.263525053160249,
+        "AR10": 0.47593722004071487,
+        "AR100": 0.4979219138160496,
+        "AR_small": 0.27285749475505033,
+        "AR_medium": 0.5386954471985084,
+        "AR_large": 0.6685893977052001
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2957,
+          "FP": 2206,
+          "FN": 565,
+          "precision": 0.5727290335076506,
+          "recall": 0.8395797842135151,
+          "FP_per_image": 4.7956521739130435,
+          "false_positive_types": {
+            "localization": 973,
+            "background": 577,
+            "duplicate": 181,
+            "classification": 347,
+            "class_and_localization": 128
+          },
+          "gt_status_counts": {
+            "detected": 2957,
+            "below_confidence": 222,
+            "poor_localization": 195,
+            "matching_competition": 19,
+            "no_eligible_detection": 126,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2839,
+          "FP": 1081,
+          "FN": 683,
+          "precision": 0.724234693877551,
+          "recall": 0.806076093128904,
+          "FP_per_image": 2.35,
+          "false_positive_types": {
+            "localization": 503,
+            "background": 279,
+            "duplicate": 83,
+            "classification": 174,
+            "class_and_localization": 42
+          },
+          "gt_status_counts": {
+            "detected": 2839,
+            "below_confidence": 338,
+            "poor_localization": 166,
+            "matching_competition": 21,
+            "no_eligible_detection": 155,
+            "wrong_class": 3
+          }
+        },
+        "0.5": {
+          "TP": 2632,
+          "FP": 393,
+          "FN": 890,
+          "precision": 0.8700826446280991,
+          "recall": 0.7473026689381034,
+          "FP_per_image": 0.8543478260869565,
+          "false_positive_types": {
+            "localization": 198,
+            "background": 96,
+            "duplicate": 24,
+            "classification": 62,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2632,
+            "below_confidence": 543,
+            "poor_localization": 110,
+            "matching_competition": 23,
+            "no_eligible_detection": 211,
+            "wrong_class": 3
+          }
+        }
+      }
+    },
+    "spatial": {
+      "checkpoint": "runs/M3FD/spatial_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.395049502067144,
+        "AP50": 0.689473609187859,
+        "AP75": 0.38747810849031056,
+        "AP_small": 0.1276302902645377,
+        "AP_medium": 0.40970297183639987,
+        "AP_large": 0.5907316227270949,
+        "AR1": 0.26210088977771856,
+        "AR10": 0.4798023125545508,
+        "AR100": 0.5068666805394367,
+        "AR_small": 0.27891589309976883,
+        "AR_medium": 0.5593671399203546,
+        "AR_large": 0.6595039493495914
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2971,
+          "FP": 2146,
+          "FN": 551,
+          "precision": 0.5806136408051593,
+          "recall": 0.8435547984099944,
+          "FP_per_image": 4.665217391304348,
+          "false_positive_types": {
+            "duplicate": 179,
+            "localization": 931,
+            "background": 591,
+            "class_and_localization": 114,
+            "classification": 331
+          },
+          "gt_status_counts": {
+            "detected": 2971,
+            "below_confidence": 218,
+            "matching_competition": 17,
+            "poor_localization": 191,
+            "no_eligible_detection": 122,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2840,
+          "FP": 1063,
+          "FN": 682,
+          "precision": 0.7276454009736101,
+          "recall": 0.8063600227143668,
+          "FP_per_image": 2.3108695652173914,
+          "false_positive_types": {
+            "duplicate": 89,
+            "localization": 488,
+            "background": 287,
+            "classification": 161,
+            "class_and_localization": 38
+          },
+          "gt_status_counts": {
+            "detected": 2840,
+            "below_confidence": 344,
+            "matching_competition": 22,
+            "no_eligible_detection": 158,
+            "poor_localization": 156,
+            "wrong_class": 2
+          }
+        },
+        "0.5": {
+          "TP": 2616,
+          "FP": 394,
+          "FN": 906,
+          "precision": 0.8691029900332226,
+          "recall": 0.7427597955706985,
+          "FP_per_image": 0.8565217391304348,
+          "false_positive_types": {
+            "duplicate": 22,
+            "localization": 181,
+            "background": 116,
+            "classification": 67,
+            "class_and_localization": 8
+          },
+          "gt_status_counts": {
+            "detected": 2616,
+            "below_confidence": 567,
+            "matching_competition": 23,
+            "no_eligible_detection": 202,
+            "poor_localization": 112,
+            "wrong_class": 2
+          }
+        }
+      }
+    },
+    "match": {
+      "checkpoint": "runs/M3FD/match_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.40049406125884657,
+        "AP50": 0.705361243663536,
+        "AP75": 0.4158496011527416,
+        "AP_small": 0.15869520593335684,
+        "AP_medium": 0.3955335215896199,
+        "AP_large": 0.6177530243401815,
+        "AR1": 0.2584955072872392,
+        "AR10": 0.4908904501008158,
+        "AR100": 0.5106273365902485,
+        "AR_small": 0.32234436565589186,
+        "AR_medium": 0.549104348055225,
+        "AR_large": 0.682342312723931
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2986,
+          "FP": 2251,
+          "FN": 536,
+          "precision": 0.5701737636051174,
+          "recall": 0.8478137421919364,
+          "FP_per_image": 4.893478260869565,
+          "false_positive_types": {
+            "localization": 999,
+            "duplicate": 171,
+            "background": 589,
+            "classification": 360,
+            "class_and_localization": 132
+          },
+          "gt_status_counts": {
+            "detected": 2986,
+            "poor_localization": 193,
+            "below_confidence": 190,
+            "matching_competition": 20,
+            "no_eligible_detection": 130,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2858,
+          "FP": 1102,
+          "FN": 664,
+          "precision": 0.7217171717171718,
+          "recall": 0.8114707552526973,
+          "FP_per_image": 2.3956521739130436,
+          "false_positive_types": {
+            "localization": 525,
+            "background": 290,
+            "classification": 153,
+            "duplicate": 75,
+            "class_and_localization": 59
+          },
+          "gt_status_counts": {
+            "detected": 2858,
+            "poor_localization": 158,
+            "below_confidence": 314,
+            "matching_competition": 24,
+            "no_eligible_detection": 166,
+            "wrong_class": 2
+          }
+        },
+        "0.5": {
+          "TP": 2627,
+          "FP": 379,
+          "FN": 895,
+          "precision": 0.8739188290086494,
+          "recall": 0.7458830210107893,
+          "FP_per_image": 0.8239130434782609,
+          "false_positive_types": {
+            "localization": 190,
+            "background": 104,
+            "classification": 49,
+            "duplicate": 23,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2627,
+            "below_confidence": 544,
+            "no_eligible_detection": 217,
+            "matching_competition": 25,
+            "poor_localization": 107,
+            "wrong_class": 2
+          }
+        }
+      }
+    }
+  },
+  "stock_vs_match": {
+    "0.1": {
+      "small": {
+        "both": 686,
+        "gained": 84,
+        "lost": 52,
+        "neither": 358
+      },
+      "medium": {
+        "both": 1363,
+        "gained": 29,
+        "lost": 24,
+        "neither": 85
+      },
+      "large": {
+        "both": 817,
+        "gained": 7,
+        "lost": 6,
+        "neither": 11
+      }
+    },
+    "0.25": {
+      "small": {
+        "both": 624,
+        "gained": 70,
+        "lost": 56,
+        "neither": 430
+      },
+      "medium": {
+        "both": 1327,
+        "gained": 22,
+        "lost": 36,
+        "neither": 116
+      },
+      "large": {
+        "both": 803,
+        "gained": 12,
+        "lost": 11,
+        "neither": 15
+      }
+    },
+    "0.5": {
+      "small": {
+        "both": 489,
+        "gained": 52,
+        "lost": 50,
+        "neither": 589
+      },
+      "medium": {
+        "both": 1270,
+        "gained": 28,
+        "lost": 34,
+        "neither": 169
+      },
+      "large": {
+        "both": 781,
+        "gained": 7,
+        "lost": 14,
+        "neither": 39
+      }
+    }
+  }
+}
+ANALYSIS_COMPLETE 2026-11-19T14:42:07+00:00

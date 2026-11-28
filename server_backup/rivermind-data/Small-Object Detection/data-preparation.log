@@ -1,0 +1,16 @@
+KAIST pairs {'train': 6857, 'val': 2035, 'test': 2252}
+DroneVehicle val {'pairs': 1469, 'visible:boxes': 22462, 'infrared:boxes': 24490, 'visible:clipped': 2959, 'infrared:clipped': 3370, 'visible:axis_aligned_source': 1264, 'infrared:axis_aligned_source': 1455, 'visible:no_box': 1}
+DroneVehicle train 2000 17990
+DroneVehicle train 4000 17990
+DroneVehicle train 6000 17990
+DroneVehicle train 8000 17990
+DroneVehicle train 10000 17990
+DroneVehicle train 12000 17990
+DroneVehicle train 14000 17990
+DroneVehicle train 16000 17990
+DroneVehicle train {'pairs': 17990, 'visible:clipped': 38294, 'visible:boxes': 286787, 'infrared:clipped': 44522, 'infrared:boxes': 316408, 'visible:axis_aligned_source': 21507, 'infrared:axis_aligned_source': 22917, 'visible:no_box': 21, 'infrared:no_box': 22, 'visible:degenerate': 4, 'infrared:degenerate': 2, 'visible:unknown:feright': 1, 'infrared:unknown:feright': 1, 'visible:unknown:*': 1, 'infrared:unknown:*': 1, 'visible:unknown:truvk': 1}
+DroneVehicle test 2000 8980
+DroneVehicle test 4000 8980
+DroneVehicle test 6000 8980
+DroneVehicle test 8000 8980
+DroneVehicle test {'pairs': 8980, 'visible:boxes': 143310, 'infrared:clipped': 22166, 'infrared:boxes': 159612, 'visible:clipped': 18894, 'visible:axis_aligned_source': 8400, 'infrared:axis_aligned_source': 9641, 'infrared:no_box': 16, 'visible:no_box': 15, 'visible:outside_crop': 1, 'visible:degenerate': 4, 'infrared:degenerate': 4}

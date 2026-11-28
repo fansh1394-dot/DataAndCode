@@ -1,0 +1,220 @@
+[
+  {
+    "selection": "All small Motorcycle GT",
+    "annotation": {
+      "id": 3021,
+      "image_id": 381,
+      "category_id": 5,
+      "bbox": [
+        476.0,
+        664.000000128,
+        16.0,
+        39.999999744
+      ],
+      "area": 640.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "03580.png",
+    "crop": [
+      404,
+      604,
+      563,
+      763
+    ],
+    "stock": {
+      "status": "no_eligible_detection"
+    },
+    "match": {
+      "status": "wrong_class"
+    }
+  },
+  {
+    "selection": "All small Motorcycle GT",
+    "annotation": {
+      "id": 3035,
+      "image_id": 382,
+      "category_id": 5,
+      "bbox": [
+        474.0,
+        675.0,
+        23.000000512,
+        39.0
+      ],
+      "area": 897.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "03581.png",
+    "crop": [
+      407,
+      612,
+      563,
+      768
+    ],
+    "stock": {
+      "status": "below_confidence"
+    },
+    "match": {
+      "status": "below_confidence"
+    }
+  },
+  {
+    "selection": "All small Motorcycle GT",
+    "annotation": {
+      "id": 3283,
+      "image_id": 400,
+      "category_id": 5,
+      "bbox": [
+        985.999999488,
+        660.000000384,
+        22.0,
+        24.999999744
+      ],
+      "area": 550.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "03599.png",
+    "crop": [
+      925,
+      622,
+      1024,
+      721
+    ],
+    "stock": {
+      "status": "below_confidence"
+    },
+    "match": {
+      "status": "below_confidence"
+    }
+  },
+  {
+    "selection": "First small gained",
+    "annotation": {
+      "id": 221,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        431.00000051200004,
+        453.00000038400003,
+        16.999999488,
+        21.999999744
+      ],
+      "area": 374.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "00160.png",
+    "crop": [
+      391,
+      416,
+      487,
+      512
+    ],
+    "stock": {
+      "status": "below_confidence"
+    },
+    "match": {
+      "status": "detected",
+      "score": 0.289794921875,
+      "iou": 0.6420538063339755,
+      "bbox": [
+        427.6000061035156,
+        449.6000061035156,
+        20.0,
+        28.0
+      ]
+    }
+  },
+  {
+    "selection": "First small lost",
+    "annotation": {
+      "id": 288,
+      "image_id": 25,
+      "category_id": 2,
+      "bbox": [
+        591.000000512,
+        462.0,
+        24.0,
+        27.0
+      ],
+      "area": 648.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "00164.png",
+    "crop": [
+      549,
+      421,
+      657,
+      529
+    ],
+    "stock": {
+      "status": "detected",
+      "score": 0.697265625,
+      "iou": 0.6045180251073764,
+      "bbox": [
+        593.6000366210938,
+        458.3999938964844,
+        28.0,
+        29.600006103515625
+      ]
+    },
+    "match": {
+      "status": "below_confidence"
+    }
+  },
+  {
+    "selection": "First medium Bus IoU drop >0.10",
+    "annotation": {
+      "id": 1540,
+      "image_id": 161,
+      "category_id": 3,
+      "bbox": [
+        544.0,
+        375.0,
+        95.000000512,
+        81.0
+      ],
+      "area": 7695.0,
+      "iscrowd": 0,
+      "ignore": 0,
+      "_ignore": 1
+    },
+    "image": "01000.png",
+    "crop": [
+      401,
+      225,
+      781,
+      605
+    ],
+    "stock": {
+      "status": "detected",
+      "score": 0.86328125,
+      "iou": 0.9097226891056179,
+      "bbox": [
+        543.6000366210938,
+        375.20001220703125,
+        96.0,
+        74.39999389648438
+      ]
+    },
+    "match": {
+      "status": "detected",
+      "score": 0.83447265625,
+      "iou": 0.7291541191821538,
+      "bbox": [
+        549.2000122070312,
+        381.20001220703125,
+        91.20001220703125,
+        63.199981689453125
+      ]
+    }
+  }
+]

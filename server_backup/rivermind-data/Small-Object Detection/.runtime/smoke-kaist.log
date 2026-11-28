@@ -1,0 +1,80 @@
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+WARNING ⚠️ YOLOv9 `Silence` module is deprecated in favor of torch.nn.Identity. Please delete local *.pt file and re-download the latest model checkpoint.
+WARNING ⚠️ no model scale passed. Assuming scale='n'.
+New https://pypi.org/project/ultralytics/8.4.220 available 😃 Update with 'pip install -U ultralytics'
+Ultralytics 8.3.75 🚀 Python-3.10.22 torch-2.4.1+cu121 CPU (unknown)
+[34m[1mengine/trainer: [0mtask=detect, mode=train, model=/3250410011/root/rivermind-data/Small-Object Detection/configs/kaist-dual.yaml, data=/tmp/rgbt-smoke-s3z82n53/split.yaml, epochs=1, time=None, patience=0, batch=2, imgsz=128, save=False, save_period=-1, cache=False, device=cpu, workers=0, project=/tmp/rgbt-smoke-s3z82n53/run, name=kaist-dual-seed27, exist_ok=False, pretrained=False, optimizer=AdamW, verbose=False, seed=27, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.001, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.0, hsv_s=0.0, hsv_v=0.0, degrees=0.0, translate=0.0, scale=0.0, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.0, bgr=0.0, mosaic=0.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=None, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, channels=4, use_simotm=RGBT, brightness=0.2, pairs_rgb_ir=['visible', 'infrared'], save_dir=/tmp/rgbt-smoke-s3z82n53/run/kaist-dual-seed27
+Overriding model.yaml nc=80 with nc=1
+WARNING ⚠️ no model scale passed. Assuming scale='n'.
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1         0  torch.nn.modules.linear.Identity             []                            
+  1                   0  1         0  ultralytics.nn.modules.conv.SilenceChannel   [0, 3]                        
+  2                  -1  1       464  ultra100%|██████████| 755k/755k [00:04<00:00, 159kB/s]100%|██████████| 755k/755k [00:04<00:00, 166kB/s]
+Overriding model.yaml nc=80 with nc=1
+WARNING ⚠️ no model scale passed. Assuming scale='n'.
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1         0  torch.nn.modules.linear.Identity             []                            
+  1                   0  1         0  ultralytics.nn.modules.conv.SilenceChannel   [0, 3]                        
+  2                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  3                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  4                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  5                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  6                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  7                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  8                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  9                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+ 10                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+ 11                   0  1         0  ultralytics.nn.modules.conv.SilenceChannel   [3, 4]                        
+ 12                  -1  1       176  ultralytics.nn.modules.conv.Conv             [1, 16, 3, 2]                 
+ 13                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+ 14                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+ 15                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 16                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+ 19                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+ 20                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+ 21             [6, 16]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22             [8, 18]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 23            [10, 20]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 24                  -1  1    394240  ultralytics.nn.modules.block.SPPF            [512, 256, 5]                 
+ 25                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 26                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 27            [-1, 22]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 28                  -1  1    127680  ultralytics.nn.modules.block.C3k2            [512, 128, 1, False]          
+ 29                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 30            [-1, 21]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 31                  -1  1     40288  ultralytics.nn.modules.block.C3k2            [384, 64, 1, False]           
+ 32                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 33            [-1, 28]  1         0  ultralytics.nn.modules.kaist-dual summary: 436 layers, 3,795,091 parameters, 3,795,075 gradients, 9.50 GFLOPs
+
+Freezing layer 'model.38.dfl.conv.weight'
+[34m[1mtrain: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labels/val...:   0%|          | 0/8 [00:00<?, ?it/s][34m[1mtrain: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labels/val... 8 images, 0 backgrounds, 0 corrupt: 100%|██████████| 8/8 [00:00<00:00, 909.31it/s]
+[34m[1mtrain: [0mNew cache created: /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labkaist-dual summary: 436 layers, 3,795,091 parameters, 3,795,075 gradients, 9.50 GFLOPs
+
+Freezing layer 'model.38.dfl.conv.weight'
+[34m[1mtrain: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labels/val.cache... 8 images, 0 backgrounds, 0 corrupt: 100%|██████████| 8/8 [00:00<?, ?it/s][34m[1mtrain: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labels/val.cache... 8 images, 0 backgrounds, 0 corrupt: 100%|██████████| 8/8 [00:00<?, ?it/s]
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, num_output_channels=3, method='weighted_average'), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/albumentations/core/composition.py:250: UserWarning: Got processor for bboxes, but no transform to process it.
+  self._set_keys()
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7))
+[34m[1mval: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/visible/labels/val.cache... 8 images, 0 backgrounds, 0 corrupt: 100%|██████████| 8/8 [00:00<?, ?it/s][34m[1mval: [0mScanning /3250410011/root/rivermind-data/Small-Object Detection/data/kaist/v        1/1         0G  5.659e-13     0.6588  2.958e-13          4        128:   0%|          | 0/4 [00:01<?, ?it/s]        1/1         0G  5.659e-13     0.6588  2.958e-13          4        128:  25%|██▌       | 1/4 [00:01<00:05,  1.89s/it]        1/1         0G   2.83e-13      0.578  1.479e-13          4        128:  25%|██▌       | 1/4 [00:03<00:05,  1.89s/it]        1/1         0G   2.83e-13      0.578  1.479e-13          4        128:  50%|█████     | 2/4 [00:03<00:02,  1.49s/it]        1/1         0G  4.093e-13     0.5121  2.075e-13          4        128:  50%|█████     | 2/4 [00:03<00:02,  1.49s/it]        1/1         0G  4.093e-13     0.5121  2.075e-13          4        128:  75%|███████▌  | 3/4 [00:03<00:01,  1.22s/it]        1/1         0G  3.094e-13     0.4786  1.569e-13          4        128:  75%|███████▌  | 3/4 [00:05<00:01,  1.22s/it]        1/1         0G  3.094e-13     0.4786  1.569e-13          4        128: 100%|██████████| 4/4 [00:05<00:00,  1.21s/it]        1/1         0G  3.094e-13     0.4786  1.569e-13          4        128: 100%|██████████| 4/4 [00:05<00:00,  1.30s/it]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/2 [00:00<?, ?it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  50%|█████     | 1/2 [00:00<00:00,  2.06it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.03it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.04it/s]
+                   all          8         16          0          0          0          0
+
+1 epochs completed in 0.002 hours.
+Optimizer stripped from /tmp/rgbt-smoke-s3z82n53/run/kaist-dual-seed27/weights/last.pt, 7.9MB
+Optimizer stripped from /tmp/rgbt-smoke-s3z82n53/run/kaist-dual-seed27/weights/best.pt, 7.9MB
+
+Validating /tmp/rgbt-smoke-s3z82n53/run/kaist-dual-seed27/weights/best.pt...
+Ultralytics 8.3.75 🚀 Python-3.10.22 torch-2.4.1+cu121 CPU (unknown)
+kaist-dual summary (fused): 324 layers, 3,784,883 parameters, 0 gradients, 0.37 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/2 [00:00<?, ?it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  50%|█████     | 1/2 [00:00<00:00,  2.08it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.66it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.56it/s]
+                   all          8         16          0          0          0          0
+Speed: 0.0ms preprocess, 61.3ms inference, 0.0ms loss, 0.2ms postprocess per image
+mAP50-95):  50%|█████     | 1/2 [00:00<00:00,  2.45it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.90it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 2/2 [00:00<00:00,  2.82it/s]
+                   all          8         16          0          0          0          0
+Speed: 0.0ms preprocess, 50.1ms inference, 0.0ms loss, 0.2ms postprocess per image

@@ -1,0 +1,7310 @@
+{
+  "warning": "Exploratory validation diagnostics. GT-assisted interventions are unattainable comparisons, not deployable improvements, not additive, and not TIDE. Only post-NMS predictions available; no causal claim about fusion. Same-seed best/last are not independent repetitions. Proxy groups are not verified independent scenes.",
+  "scenarios": {
+    "stock_best": {
+      "recorded": {
+        "AP": 0.5193070322617921,
+        "AP50": 0.8102692630975983,
+        "AP75": 0.5232672378569372,
+        "AP_small": 0.26957340473657965,
+        "AP_medium": 0.5145584369997969,
+        "AP_large": 0.7599461298541057,
+        "AR1": 0.35294332945414464,
+        "AR10": 0.5722829970513975,
+        "AR100": 0.583968762503274,
+        "AR_small": 0.34268372917722517,
+        "AR_medium": 0.6098152059726,
+        "AR_large": 0.8000640022480914
+      },
+      "gt_iou_rescore": {
+        "AP": 0.5820922838327957,
+        "AP50": 0.87740552088605,
+        "AP75": 0.5891089108910891,
+        "AP_small": 0.3425168547194746,
+        "AP_medium": 0.605940959171995,
+        "AP_large": 0.7978028232104705,
+        "AR1": 0.37449088793582613,
+        "AR10": 0.581106957423568,
+        "AR100": 0.5839814175273187,
+        "AR_small": 0.34268372917722517,
+        "AR_medium": 0.6098453992093149,
+        "AR_large": 0.8000640022480914
+      },
+      "gt_correct_poor_boxes": {
+        "AP": 0.6051427514660069,
+        "AP50": 0.8461804266173728,
+        "AP75": 0.633539484783561,
+        "AP_small": 0.37415771072289866,
+        "AP_medium": 0.5997684932417253,
+        "AP_large": 0.8190187485943028,
+        "AR1": 0.36714107500305526,
+        "AR10": 0.7789307686898297,
+        "AR100": 0.8464900024683394,
+        "AR_small": 0.747821875783614,
+        "AR_medium": 0.8622998349991704,
+        "AR_large": 0.9475267748813772
+      },
+      "gt_remove_background": {
+        "AP": 0.523770909468498,
+        "AP50": 0.8220600410470611,
+        "AP75": 0.5257200431400012,
+        "AP_small": 0.27811706011774445,
+        "AP_medium": 0.5196028511235142,
+        "AP_large": 0.7600198768789719,
+        "AR1": 0.35333092635336943,
+        "AR10": 0.5732372064416311,
+        "AR100": 0.583968762503274,
+        "AR_small": 0.34268372917722517,
+        "AR_medium": 0.6098152059726,
+        "AR_large": 0.8000640022480914
+      }
+    },
+    "stock_last": {
+      "recorded": {
+        "AP": 0.5146711376114894,
+        "AP50": 0.8037704822296653,
+        "AP75": 0.5258884337608976,
+        "AP_small": 0.25906365792515773,
+        "AP_medium": 0.5182080761366011,
+        "AP_large": 0.7497792039415578,
+        "AR1": 0.35378928386195463,
+        "AR10": 0.5687942813415118,
+        "AR100": 0.5788251904959147,
+        "AR_small": 0.33148202903865936,
+        "AR_medium": 0.6103525592424137,
+        "AR_large": 0.7920321444778409
+      },
+      "gt_iou_rescore": {
+        "AP": 0.5771637404880896,
+        "AP50": 0.8686140504685075,
+        "AP75": 0.5825082508250825,
+        "AP_small": 0.33059976629953797,
+        "AP_medium": 0.6074158769142035,
+        "AP_large": 0.7897802870459314,
+        "AR1": 0.37000679929419966,
+        "AR10": 0.5759923170646748,
+        "AR100": 0.578850500544004,
+        "AR_small": 0.33148202903865936,
+        "AR_medium": 0.6104129457158437,
+        "AR_large": 0.7920321444778409
+      },
+      "gt_correct_poor_boxes": {
+        "AP": 0.5993686618020976,
+        "AP50": 0.8470593470693841,
+        "AP75": 0.6306059025532698,
+        "AP_small": 0.365944250789734,
+        "AP_medium": 0.594611758204629,
+        "AP_large": 0.8134951351513828,
+        "AR1": 0.36105117484301,
+        "AR10": 0.7786376060050497,
+        "AR100": 0.8470621297192709,
+        "AR_small": 0.7479412979559737,
+        "AR_medium": 0.8679044028620676,
+        "AR_large": 0.9425473864989204
+      },
+      "gt_remove_background": {
+        "AP": 0.5186668916448883,
+        "AP50": 0.8136070103131465,
+        "AP75": 0.5284784477723984,
+        "AP_small": 0.2671580689395504,
+        "AP_medium": 0.5233760649142232,
+        "AP_large": 0.7498227733427002,
+        "AR1": 0.3538687944520492,
+        "AR10": 0.5705646424133397,
+        "AR100": 0.5788251904959147,
+        "AR_small": 0.33148202903865936,
+        "AR_medium": 0.6103525592424137,
+        "AR_large": 0.7920321444778409
+      }
+    },
+    "match_best": {
+      "recorded": {
+        "AP": 0.5208727399720369,
+        "AP50": 0.7992850144816712,
+        "AP75": 0.5528852668313369,
+        "AP_small": 0.2632130159590272,
+        "AP_medium": 0.533824145976207,
+        "AP_large": 0.750617155141471,
+        "AR1": 0.35980544736814907,
+        "AR10": 0.5861127029524443,
+        "AR100": 0.5966806014433755,
+        "AR_small": 0.3887916184766616,
+        "AR_medium": 0.6203400836889137,
+        "AR_large": 0.793721909776349
+      },
+      "gt_iou_rescore": {
+        "AP": 0.5941374949771545,
+        "AP50": 0.8796043389152634,
+        "AP75": 0.6237623762376238,
+        "AP_small": 0.3876613305488335,
+        "AP_medium": 0.614792482880138,
+        "AP_large": 0.791932910868366,
+        "AR1": 0.38493012720921094,
+        "AR10": 0.5937910856335122,
+        "AR100": 0.5966986682907106,
+        "AR_small": 0.3887916184766616,
+        "AR_medium": 0.6203798609363281,
+        "AR_large": 0.793721909776349
+      },
+      "gt_correct_poor_boxes": {
+        "AP": 0.6163002801507975,
+        "AP50": 0.8573898467454657,
+        "AP75": 0.6629058352053818,
+        "AP_small": 0.386005665394917,
+        "AP_medium": 0.6269457505464658,
+        "AP_large": 0.8057763129179565,
+        "AR1": 0.3728338101746003,
+        "AR10": 0.8044451232694477,
+        "AR100": 0.8659804789277844,
+        "AR_small": 0.826378430033407,
+        "AR_medium": 0.8632801184939003,
+        "AR_large": 0.9338445930935749
+      },
+      "gt_remove_background": {
+        "AP": 0.5253745302709187,
+        "AP50": 0.8106939014244426,
+        "AP75": 0.5555695062469599,
+        "AP_small": 0.277487182665523,
+        "AP_medium": 0.5367950596220843,
+        "AP_large": 0.7508019951632039,
+        "AR1": 0.36305275923830005,
+        "AR10": 0.5869005656526355,
+        "AR100": 0.5966806014433755,
+        "AR_small": 0.3887916184766616,
+        "AR_medium": 0.6203400836889137,
+        "AR_large": 0.793721909776349
+      }
+    },
+    "match_last": {
+      "recorded": {
+        "AP": 0.5180758877538751,
+        "AP50": 0.7955561819251945,
+        "AP75": 0.5511799565724472,
+        "AP_small": 0.247596263320587,
+        "AP_medium": 0.5219689280635539,
+        "AP_large": 0.7589778262760907,
+        "AR1": 0.3607461693100308,
+        "AR10": 0.5840403264501446,
+        "AR100": 0.5962098233552138,
+        "AR_small": 0.3306808789279366,
+        "AR_medium": 0.6203863325731841,
+        "AR_large": 0.8077133284852535
+      },
+      "gt_iou_rescore": {
+        "AP": 0.5942187917401215,
+        "AP50": 0.8793559428227984,
+        "AP75": 0.6287128712871287,
+        "AP_small": 0.32913585203680423,
+        "AP_medium": 0.6180030807887293,
+        "AP_large": 0.8058608663664164,
+        "AR1": 0.38468129821026603,
+        "AR10": 0.5934419741125604,
+        "AR100": 0.5962477884273475,
+        "AR_small": 0.3307399631229144,
+        "AR_medium": 0.6204165258098989,
+        "AR_large": 0.8077133284852535
+      },
+      "gt_correct_poor_boxes": {
+        "AP": 0.6113364326222739,
+        "AP50": 0.8450559673276872,
+        "AP75": 0.658847780234456,
+        "AP_small": 0.3648680646178363,
+        "AP_medium": 0.6161661055233889,
+        "AP_large": 0.8206894316050094,
+        "AR1": 0.36845881746062753,
+        "AR10": 0.7851100229412923,
+        "AR100": 0.855593038368479,
+        "AR_small": 0.7518258301314955,
+        "AR_medium": 0.8727858834545213,
+        "AR_large": 0.9402734326493492
+      },
+      "gt_remove_background": {
+        "AP": 0.5226787847982876,
+        "AP50": 0.807336223814098,
+        "AP75": 0.5540291321953502,
+        "AP_small": 0.26378247374799124,
+        "AP_medium": 0.5254030340803195,
+        "AP_large": 0.7590474018041302,
+        "AR1": 0.36432141546727653,
+        "AR10": 0.584792096610215,
+        "AR100": 0.5962098233552138,
+        "AR_small": 0.3306808789279366,
+        "AR_medium": 0.6203863325731841,
+        "AR_large": 0.8077133284852535
+      }
+    }
+  },
+  "persistent_misses": [
+    {
+      "annotation_id": 55,
+      "image": "00045.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        202.99999948800001,
+        340.999999872,
+        180.0,
+        83.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 57,
+      "image": "00045.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        427.00000051200004,
+        410.99999961599997,
+        40.999999488,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 65,
+      "image": "00046.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        232.0,
+        359.000000256,
+        168.0,
+        75.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "matching_competition",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 80,
+      "image": "00047.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        254.99999948799996,
+        369.000000384,
+        143.000000512,
+        60.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "matching_competition",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 83,
+      "image": "00048.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        286.0,
+        373.999999872,
+        127.000000512,
+        57.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 116,
+      "image": "00051.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        686.0,
+        393.999999744,
+        52.0,
+        66.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 184,
+      "image": "00056.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        628.0,
+        409.000000128,
+        72.0,
+        60.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 185,
+      "image": "00056.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        100.99999948799999,
+        392.000000256,
+        19.000000512,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 204,
+      "image": "00058.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        653.999999488,
+        404.000000256,
+        14.0,
+        51.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 220,
+      "image": "00160.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        408.0,
+        442.00000012799995,
+        24.0,
+        41.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 229,
+      "image": "00160.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        731.000000512,
+        452.000000256,
+        8.999999488,
+        6.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 230,
+      "image": "00160.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        752.0,
+        447.999999744,
+        35.000000512,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 243,
+      "image": "00161.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        729.000000512,
+        448.000000128,
+        28.999999488,
+        36.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 247,
+      "image": "00161.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        715.000000512,
+        448.000000128,
+        8.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 263,
+      "image": "00162.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        700.0,
+        457.000000128,
+        7.000000512,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 275,
+      "image": "00163.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        688.0,
+        456.999999744,
+        32.0,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 279,
+      "image": "00163.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        686.0,
+        453.999999744,
+        8.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 280,
+      "image": "00163.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        678.0,
+        457.99999987200005,
+        7.000000512,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 281,
+      "image": "00164.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        661.0,
+        454.999999872,
+        6.0,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 282,
+      "image": "00164.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        652.999999488,
+        456.999999744,
+        7.000000512,
+        6.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 313,
+      "image": "00165.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        640.0,
+        457.00000012799995,
+        7.000000512,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 314,
+      "image": "00165.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        632.999999488,
+        460.000000128,
+        7.000000512,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 331,
+      "image": "00166.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        616.999999488,
+        454.999999872,
+        8.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 332,
+      "image": "00166.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        610.0,
+        459.0,
+        8.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 348,
+      "image": "00167.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        588.0,
+        454.000000128,
+        8.999999488,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 362,
+      "image": "00168.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        576.999999488,
+        457.000000128,
+        7.000000512,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 363,
+      "image": "00168.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        570.0,
+        459.999999744,
+        8.999999488,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 378,
+      "image": "00170.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        1008.0,
+        415.99999987200005,
+        16.0,
+        75.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 385,
+      "image": "00170.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        735.000000512,
+        431.000000256,
+        8.999999488,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 386,
+      "image": "00170.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        684.0,
+        430.00000012799995,
+        7.000000512,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 387,
+      "image": "00170.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        679.0,
+        429.0,
+        6.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 388,
+      "image": "00170.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        416.0,
+        423.00000038400003,
+        8.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 406,
+      "image": "00171.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        496.0,
+        463.000000128,
+        48.0,
+        30.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 410,
+      "image": "00171.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        157.00000051199999,
+        435.00000038400003,
+        84.999999488,
+        90.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 424,
+      "image": "00172.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        178.0,
+        433.999999872,
+        60.0,
+        83.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 475,
+      "image": "00176.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        926.000000512,
+        424.00000012799995,
+        34.0,
+        44.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 516,
+      "image": "00178.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        474.0,
+        458.99999961599997,
+        40.0,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 544,
+      "image": "00181.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        969.999999488,
+        430.999999872,
+        14.0,
+        50.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 547,
+      "image": "00181.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        934.999999488,
+        435.999999744,
+        7.000000512,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 550,
+      "image": "00181.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        735.000000512,
+        437.99999961599997,
+        8.0,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 562,
+      "image": "00181.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        1.0,
+        435.999999744,
+        58.0,
+        177.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 565,
+      "image": "00182.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        833.0,
+        421.000000128,
+        14.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 568,
+      "image": "00182.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        643.999999488,
+        439.00000012799995,
+        10.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 583,
+      "image": "00183.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        618.0,
+        430.999999872,
+        8.999999488,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 605,
+      "image": "00184.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        404.0,
+        447.0,
+        75.000000512,
+        42.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 618,
+      "image": "00185.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        361.00000051200004,
+        455.000000256,
+        76.999999488,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 632,
+      "image": "00186.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        350.0,
+        469.00000012799995,
+        43.000000512,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 633,
+      "image": "00186.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        302.0,
+        463.00000012799995,
+        43.000000512,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 646,
+      "image": "00187.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        314.0,
+        455.99999961599997,
+        72.999999488,
+        50.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 647,
+      "image": "00187.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        273.000000512,
+        453.999999744,
+        52.0,
+        42.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 660,
+      "image": "00188.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        231.99999999999997,
+        437.000000256,
+        80.999999488,
+        48.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 663,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        634.0,
+        397.99999987200005,
+        20.999999488,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 664,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        613.000000512,
+        396.0,
+        20.0,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 665,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "medium",
+      "bbox": [
+        492.0,
+        401.99999961599997,
+        31.000000512,
+        59.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 666,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        346.0,
+        416.99999961599997,
+        16.999999488,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 667,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        234.0,
+        418.99999987200005,
+        20.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 668,
+      "image": "00189.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        207.999999488,
+        419.99999961599997,
+        10.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 673,
+      "image": "00189.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        144.0,
+        426.999999744,
+        80.0,
+        48.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 681,
+      "image": "00190.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        94.99999948799999,
+        423.999999744,
+        11.000000512,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 688,
+      "image": "00190.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        41.00000051200001,
+        428.000000256,
+        76.999999488,
+        51.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 706,
+      "image": "00192.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        948.0,
+        433.999999872,
+        12.0,
+        53.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 754,
+      "image": "00195.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        670.0,
+        405.00000038400003,
+        52.0,
+        81.999999744
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "matching_competition",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 755,
+      "image": "00195.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        141.00000051199999,
+        222.999999744,
+        32.999999488,
+        78.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 766,
+      "image": "00196.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        633.0,
+        411.0,
+        18.0,
+        75.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 781,
+      "image": "00197.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        570.0,
+        389.99999961599997,
+        16.999999488,
+        71.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 817,
+      "image": "00520.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        446.0,
+        439.99999987200005,
+        72.0,
+        69.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 900,
+      "image": "00527.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        768.0,
+        436.000000128,
+        12.999999488,
+        54.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 917,
+      "image": "00529.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        400.0,
+        393.0,
+        19.000000512,
+        63.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1008,
+      "image": "00537.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        274.0,
+        427.999999872,
+        27.000000512,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1020,
+      "image": "00538.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        288.0,
+        422.000000256,
+        28.999999488,
+        132.0
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "matching_competition",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 1034,
+      "image": "00539.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        298.0,
+        418.99999987200005,
+        32.999999488,
+        128.000000256
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "below_confidence",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 1044,
+      "image": "00539.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        768.999999488,
+        469.99999987200005,
+        31.000000512,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1049,
+      "image": "00540.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        290.999999488,
+        423.00000038400003,
+        44.0,
+        126.99999974400001
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "matching_competition",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 1063,
+      "image": "00541.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        532.999999488,
+        454.99999987200005,
+        11.000000512,
+        51.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1106,
+      "image": "00544.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        830.999999488,
+        453.00000038400003,
+        43.000000512,
+        45.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1109,
+      "image": "00545.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        236.0,
+        401.000000256,
+        36.999999488,
+        66.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1119,
+      "image": "00545.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        839.000000512,
+        447.00000038400003,
+        36.999999488,
+        48.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1134,
+      "image": "00547.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        148.0,
+        375.000000384,
+        40.999999488,
+        87.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1140,
+      "image": "00547.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        549.000000512,
+        436.000000128,
+        12.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1158,
+      "image": "00548.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        156.99999948800001,
+        403.999999872,
+        47.000000512,
+        68.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1170,
+      "image": "00549.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        176.999999488,
+        409.99999987200005,
+        48.0,
+        159.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1188,
+      "image": "00551.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        586.0,
+        438.999999744,
+        19.000000512,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1194,
+      "image": "00551.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        200.000000512,
+        406.99999987200005,
+        38.0,
+        149.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1201,
+      "image": "00552.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        604.0,
+        429.0,
+        12.0,
+        30.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1206,
+      "image": "00552.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        30.999999487999986,
+        356.999999616,
+        187.000000512,
+        155.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1216,
+      "image": "00553.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        192.0,
+        414.0,
+        56.999999488,
+        138.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1228,
+      "image": "00554.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        198.999999488,
+        417.999999744,
+        60.0,
+        129.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1248,
+      "image": "00556.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        510.99999948799996,
+        431.99999961599997,
+        99.000000512,
+        50.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1252,
+      "image": "00556.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        220.99999948800001,
+        399.0,
+        47.000000512,
+        138.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1264,
+      "image": "00557.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        846.999999488,
+        442.000000128,
+        36.0,
+        33.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1267,
+      "image": "00558.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        236.999999488,
+        395.99999961599997,
+        39.000000512,
+        146.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1292,
+      "image": "00640.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        218.0,
+        426.999999744,
+        32.999999488,
+        54.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1321,
+      "image": "00642.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        258.99999948799996,
+        430.000000128,
+        27.000000512,
+        45.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1333,
+      "image": "00643.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        436.0,
+        420.0,
+        8.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1334,
+      "image": "00643.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        528.0,
+        371.000000256,
+        32.999999488,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1336,
+      "image": "00644.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        425.00000051200004,
+        423.0,
+        12.999999488,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1338,
+      "image": "00644.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        438.0,
+        418.99999987200005,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1342,
+      "image": "00645.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        440.0,
+        421.000000128,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1343,
+      "image": "00646.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        437.999999488,
+        421.00000012799995,
+        6.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1349,
+      "image": "00647.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        437.999999488,
+        422.000000256,
+        6.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1354,
+      "image": "00648.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        437.00000051200004,
+        419.000000256,
+        4.999999488,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1400,
+      "image": "00700.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        391.999999488,
+        416.000000256,
+        26.0,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "matching_competition",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1409,
+      "image": "00701.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        417.0,
+        408.999999744,
+        18.0,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1428,
+      "image": "00703.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        414.99999948799996,
+        415.00000012799995,
+        15.000000512,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1436,
+      "image": "00704.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        839.000000512,
+        400.999999872,
+        72.999999488,
+        74.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1440,
+      "image": "00704.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        430.0,
+        413.99999961599997,
+        15.000000512,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1445,
+      "image": "00704.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        320.999999488,
+        412.99999987200005,
+        8.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "matching_competition",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 1454,
+      "image": "00705.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        434.99999948799996,
+        412.99999987200005,
+        15.000000512,
+        27.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1460,
+      "image": "00706.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        740.999999488,
+        409.99999987200005,
+        55.000000512,
+        54.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1464,
+      "image": "00706.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        447.000000512,
+        420.0,
+        24.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1472,
+      "image": "00707.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        712.0,
+        407.99999961599997,
+        40.0,
+        44.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1475,
+      "image": "00707.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        438.0,
+        418.000000128,
+        12.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1476,
+      "image": "00707.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        426.99999948799996,
+        421.000000128,
+        15.000000512,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1478,
+      "image": "00707.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        446.999999488,
+        419.000000256,
+        28.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1483,
+      "image": "00708.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        684.0,
+        414.999999744,
+        36.0,
+        30.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1486,
+      "image": "00708.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        451.00000051200004,
+        417.00000038400003,
+        12.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1488,
+      "image": "00708.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        432.0,
+        416.99999961599997,
+        12.999999488,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1580,
+      "image": "01004.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        483.999999488,
+        425.99999961599997,
+        10.0,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1583,
+      "image": "01004.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        492.99999948799996,
+        426.999999744,
+        11.000000512,
+        36.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1588,
+      "image": "01005.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        409.000000512,
+        427.999999872,
+        12.0,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1590,
+      "image": "01005.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        421.0,
+        432.0,
+        14.0,
+        33.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1598,
+      "image": "01006.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        360.0,
+        430.999999872,
+        16.0,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1605,
+      "image": "01008.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        71.00000051200001,
+        427.000000128,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1610,
+      "image": "01008.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        315.999999488,
+        423.999999744,
+        18.0,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1612,
+      "image": "01009.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        8.0,
+        427.00000012799995,
+        8.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1616,
+      "image": "01009.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        262.0,
+        427.999999872,
+        19.000000512,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1627,
+      "image": "01011.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        154.0,
+        429.0,
+        19.000000512,
+        36.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1633,
+      "image": "01012.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        75.0,
+        424.000000128,
+        18.0,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1634,
+      "image": "01012.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        94.0,
+        425.000000256,
+        19.000000512,
+        45.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1743,
+      "image": "01360.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        446.0,
+        484.99999987200005,
+        8.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1744,
+      "image": "01360.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        455.00000051200004,
+        484.99999987200005,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1749,
+      "image": "01361.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        261.00000051200004,
+        471.00000038400003,
+        8.999999488,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1758,
+      "image": "01362.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        255.99999948800001,
+        471.999999744,
+        10.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1763,
+      "image": "01362.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        456.999999488,
+        485.000000256,
+        8.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1767,
+      "image": "01363.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        251.00000051199999,
+        474.00000038400003,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1774,
+      "image": "01363.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        449.0,
+        485.000000256,
+        10.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1775,
+      "image": "01363.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        430.0,
+        485.000000256,
+        8.999999488,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1779,
+      "image": "01364.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        423.000000512,
+        481.999999872,
+        8.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1781,
+      "image": "01364.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        445.0,
+        482.99999961599997,
+        10.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1790,
+      "image": "01365.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        439.0,
+        484.000000128,
+        10.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1817,
+      "image": "01368.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        422.0,
+        483.999999744,
+        8.999999488,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1818,
+      "image": "01369.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        225.00000051199999,
+        471.00000038400003,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1825,
+      "image": "01369.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        417.00000051200004,
+        483.00000038400003,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1833,
+      "image": "01370.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        411.0,
+        481.00000012799995,
+        10.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1834,
+      "image": "01371.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        215.999999488,
+        470.000000256,
+        10.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1836,
+      "image": "01371.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        991.000000512,
+        501.999999744,
+        8.999999488,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1841,
+      "image": "01371.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        406.99999948799996,
+        480.999999744,
+        11.000000512,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1842,
+      "image": "01372.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        210.99999948800001,
+        468.00000038400003,
+        11.000000512,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1849,
+      "image": "01372.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        408.0,
+        481.999999872,
+        11.000000512,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1850,
+      "image": "01373.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        204.99999948800001,
+        466.99999987200005,
+        11.000000512,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1857,
+      "image": "01373.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        390.99999948799996,
+        481.999999872,
+        11.000000512,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1871,
+      "image": "01375.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        385.00000051200004,
+        481.00000012799995,
+        8.999999488,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1877,
+      "image": "01376.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        379.00000051200004,
+        481.99999987200005,
+        8.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1879,
+      "image": "01377.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        486.99999948799996,
+        486.0,
+        7.000000512,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1880,
+      "image": "01377.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        494.0,
+        486.00000038400003,
+        8.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1884,
+      "image": "01378.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        180.0,
+        463.999999872,
+        8.999999488,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1886,
+      "image": "01378.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        482.0,
+        484.000000128,
+        8.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1890,
+      "image": "01378.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        367.0,
+        480.0,
+        10.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1891,
+      "image": "01379.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        175.999999488,
+        463.00000012799995,
+        10.0,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1893,
+      "image": "01379.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        480.000000512,
+        484.999999872,
+        6.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1896,
+      "image": "01379.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        350.0,
+        479.99999961599997,
+        8.999999488,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1935,
+      "image": "01704.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        906.0,
+        264.000000384,
+        12.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1936,
+      "image": "01704.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        943.000000512,
+        262.999999872,
+        12.999999488,
+        3.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1937,
+      "image": "01704.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        961.999999488,
+        262.000000128,
+        14.0,
+        5.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1950,
+      "image": "01706.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        920.0,
+        246.999999744,
+        15.000000512,
+        6.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1954,
+      "image": "01707.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        924.0,
+        244.999999872,
+        12.999999488,
+        5.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1955,
+      "image": "01707.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        949.0,
+        244.000000128,
+        10.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 1962,
+      "image": "01709.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        643.999999488,
+        219.00000038399997,
+        162.0,
+        120.99999974400001
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1964,
+      "image": "01709.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        881.999999488,
+        245.000000256,
+        22.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 1987,
+      "image": "01718.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        233.0,
+        670.000000128,
+        14.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 1993,
+      "image": "01740.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        236.99999948800001,
+        660.999999744,
+        7.000000512,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 1997,
+      "image": "01741.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        238.99999948800001,
+        661.999999872,
+        7.000000512,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2001,
+      "image": "01742.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        240.99999948800001,
+        660.000000384,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2006,
+      "image": "01744.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        247.000000512,
+        661.999999872,
+        8.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2009,
+      "image": "01745.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        247.000000512,
+        660.0,
+        8.0,
+        30.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2021,
+      "image": "01749.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        257.00000051200004,
+        658.999999872,
+        8.999999488,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2024,
+      "image": "01750.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        260.0,
+        658.999999872,
+        15.000000512,
+        33.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2025,
+      "image": "01750.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        224.0,
+        668.000000256,
+        12.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2028,
+      "image": "01751.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        266.999999488,
+        661.000000128,
+        12.0,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2032,
+      "image": "01752.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        276.0,
+        660.000000384,
+        8.999999488,
+        30.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2055,
+      "image": "01759.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        348.000000512,
+        648.000000384,
+        14.0,
+        78.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2056,
+      "image": "01759.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        299.000000512,
+        661.000000128,
+        16.0,
+        36.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2063,
+      "image": "01880.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        1003.000000512,
+        511.000000128,
+        8.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2070,
+      "image": "01881.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        1003.000000512,
+        511.999999872,
+        8.0,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2077,
+      "image": "01882.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        1000.999999488,
+        512.999999616,
+        8.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2084,
+      "image": "01883.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        1000.0,
+        514.999999872,
+        8.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2097,
+      "image": "01885.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        1002.0,
+        513.999999744,
+        8.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "no_eligible_detection",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2099,
+      "image": "01886.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        778.0,
+        550.000000128,
+        11.000000512,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2109,
+      "image": "01887.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        981.000000512,
+        526.000000128,
+        12.999999488,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2113,
+      "image": "01888.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        777.0,
+        549.0,
+        10.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2116,
+      "image": "01888.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        981.000000512,
+        526.000000128,
+        12.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2120,
+      "image": "01889.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        777.000000512,
+        549.999999744,
+        12.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2123,
+      "image": "01889.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        980.0,
+        525.999999744,
+        12.0,
+        6.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2128,
+      "image": "01890.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        778.0,
+        547.999999872,
+        8.999999488,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2130,
+      "image": "01890.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        980.0,
+        525.0,
+        12.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2135,
+      "image": "01891.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        779.000000512,
+        549.0,
+        8.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2137,
+      "image": "01891.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        980.0,
+        526.000000128,
+        12.999999488,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2139,
+      "image": "01891.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        998.0,
+        510.999999744,
+        8.999999488,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2145,
+      "image": "01892.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        982.000000512,
+        527.000000256,
+        10.0,
+        6.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2147,
+      "image": "01892.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        995.999999488,
+        510.00000038400003,
+        10.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2149,
+      "image": "01893.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        778.999999488,
+        550.000000128,
+        11.000000512,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2151,
+      "image": "01893.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        981.0,
+        526.999999872,
+        10.0,
+        5.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2154,
+      "image": "01893.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        996.999999488,
+        509.99999961599997,
+        11.000000512,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2167,
+      "image": "01895.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        986.0,
+        523.000000128,
+        16.0,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2173,
+      "image": "01896.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        986.0,
+        523.999999872,
+        16.999999488,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2182,
+      "image": "01897.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        981.000000512,
+        521.999999616,
+        20.999999488,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2190,
+      "image": "01898.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        977.0,
+        520.999999872,
+        22.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2198,
+      "image": "01899.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        976.999999488,
+        522.0,
+        23.000000512,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2200,
+      "image": "02260.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        173.999999488,
+        589.999999872,
+        46.0,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2215,
+      "image": "02261.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        541.0,
+        574.000000128,
+        18.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2222,
+      "image": "02262.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        539.0,
+        587.999999616,
+        18.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2229,
+      "image": "02263.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        532.999999488,
+        586.000000128,
+        16.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2236,
+      "image": "02264.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        535.0,
+        595.000000128,
+        14.0,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2243,
+      "image": "02265.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        532.0,
+        592.000000128,
+        12.999999488,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2251,
+      "image": "02266.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        530.0,
+        616.000000128,
+        7.000000512,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2283,
+      "image": "02270.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        532.999999488,
+        623.000000256,
+        8.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2306,
+      "image": "02274.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        539.0,
+        620.000000256,
+        22.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2312,
+      "image": "02275.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        516.0,
+        628.999999872,
+        12.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2351,
+      "image": "02347.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        298.0,
+        681.0,
+        23.000000512,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2356,
+      "image": "02348.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        525.999999488,
+        691.000000128,
+        14.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2361,
+      "image": "02349.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        527.0,
+        708.0,
+        10.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2369,
+      "image": "02351.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        526.000000512,
+        615.0,
+        10.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2387,
+      "image": "02355.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        544.0,
+        586.000000128,
+        12.999999488,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2413,
+      "image": "02460.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        681.0,
+        539.999999616,
+        70.0,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2415,
+      "image": "02460.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        223.0,
+        551.999999616,
+        6.0,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2416,
+      "image": "02460.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        469.00000051200004,
+        559.000000128,
+        24.999999488,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2425,
+      "image": "02461.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        119.99999948799999,
+        535.000000128,
+        74.0,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2426,
+      "image": "02461.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        224.000000512,
+        541.000000128,
+        6.0,
+        8.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2427,
+      "image": "02461.png",
+      "class": "Bus",
+      "area": "medium",
+      "bbox": [
+        283.0,
+        535.000000128,
+        38.0,
+        29.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2428,
+      "image": "02461.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        764.999999488,
+        496.999999872,
+        11.000000512,
+        29.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2429,
+      "image": "02462.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        282.99999948799996,
+        567.000000384,
+        39.000000512,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2433,
+      "image": "02462.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        778.999999488,
+        534.000000384,
+        203.000000512,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2434,
+      "image": "02462.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        486.0,
+        520.999999872,
+        128.0,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2436,
+      "image": "02462.png",
+      "class": "Bus",
+      "area": "medium",
+      "bbox": [
+        277.000000512,
+        542.000000256,
+        44.0,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2437,
+      "image": "02462.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        60.0,
+        547.999999872,
+        140.0,
+        41.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2439,
+      "image": "02462.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        748.999999488,
+        560.000000256,
+        7.000000512,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2443,
+      "image": "02462.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        668.999999488,
+        561.000000384,
+        8.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2444,
+      "image": "02462.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        224.0,
+        550.000000128,
+        8.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2447,
+      "image": "02462.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        804.0,
+        501.999999744,
+        12.999999488,
+        33.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2449,
+      "image": "02463.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        304.0,
+        500.99999961599997,
+        120.0,
+        134.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2451,
+      "image": "02463.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        599.000000512,
+        531.0,
+        112.999999488,
+        48.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2452,
+      "image": "02463.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        482.0,
+        513.000000384,
+        83.000000512,
+        69.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2457,
+      "image": "02463.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        172.0,
+        547.999999872,
+        36.999999488,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2458,
+      "image": "02463.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        628.999999488,
+        549.0,
+        16.0,
+        36.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2459,
+      "image": "02463.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        826.999999488,
+        551.000000256,
+        11.000000512,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2462,
+      "image": "02463.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        569.999999488,
+        534.000000384,
+        6.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2463,
+      "image": "02463.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        224.999999488,
+        541.000000128,
+        8.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2464,
+      "image": "02463.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        860.0,
+        556.999999872,
+        28.999999488,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2467,
+      "image": "02463.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        834.0,
+        485.99999961599997,
+        15.000000512,
+        38.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2472,
+      "image": "02464.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        494.00000051200004,
+        549.000000384,
+        58.0,
+        36.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2475,
+      "image": "02464.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        177.00000051199999,
+        553.000000128,
+        28.999999488,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 2477,
+      "image": "02464.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        134.999999488,
+        562.000000128,
+        12.0,
+        27.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2478,
+      "image": "02464.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        226.0,
+        546.000000384,
+        7.000000512,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2479,
+      "image": "02464.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        582.0,
+        538.999999872,
+        4.999999488,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2482,
+      "image": "02464.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        247.0,
+        525.999999744,
+        34.0,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2483,
+      "image": "02464.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        684.0,
+        535.000000128,
+        112.999999488,
+        44.000000256
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "below_confidence",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 2484,
+      "image": "02464.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        793.000000512,
+        558.0,
+        20.999999488,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2485,
+      "image": "02464.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        860.000000512,
+        556.999999872,
+        6.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2487,
+      "image": "02464.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        882.0,
+        559.000000128,
+        36.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2488,
+      "image": "02464.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        903.000000512,
+        548.999999616,
+        36.999999488,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2489,
+      "image": "02464.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        878.0,
+        483.00000038400003,
+        16.999999488,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2498,
+      "image": "02465.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        589.0,
+        535.999999872,
+        6.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2500,
+      "image": "02465.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        896.999999488,
+        557.000000256,
+        39.000000512,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2502,
+      "image": "02465.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        922.999999488,
+        547.000000128,
+        36.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2503,
+      "image": "02465.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        917.000000512,
+        474.00000038400003,
+        20.0,
+        45.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2513,
+      "image": "02466.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        592.0,
+        528.0,
+        7.000000512,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2516,
+      "image": "02466.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        821.0,
+        548.000000256,
+        18.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2517,
+      "image": "02466.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        924.0,
+        532.000000128,
+        100.0,
+        44.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2519,
+      "image": "02466.png",
+      "class": "Lamp",
+      "area": "medium",
+      "bbox": [
+        973.000000512,
+        456.00000038400003,
+        24.999999488,
+        51.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2531,
+      "image": "02467.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        591.000000512,
+        532.000000128,
+        8.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2542,
+      "image": "02468.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        592.0,
+        531.999999744,
+        7.000000512,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2544,
+      "image": "02468.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        678.999999488,
+        550.000000128,
+        12.0,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2545,
+      "image": "02468.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        700.0,
+        553.999999872,
+        8.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2546,
+      "image": "02468.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        957.000000512,
+        544.999999872,
+        36.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2557,
+      "image": "02469.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        590.0,
+        537.000000384,
+        7.000000512,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2570,
+      "image": "02470.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        585.999999488,
+        507.0,
+        6.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "wrong_class",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2571,
+      "image": "02470.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        588.0,
+        535.000000128,
+        4.999999488,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2573,
+      "image": "02470.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        904.999999488,
+        561.000000384,
+        35.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2575,
+      "image": "02470.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        816.000000512,
+        552.999999744,
+        6.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2576,
+      "image": "02470.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        254.00000000000003,
+        525.0,
+        39.000000512,
+        54.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2589,
+      "image": "02471.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        181.999999488,
+        507.00000038400003,
+        94.0,
+        81.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2591,
+      "image": "02471.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        578.999999488,
+        536.000000256,
+        7.000000512,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2592,
+      "image": "02471.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        807.000000512,
+        555.999999744,
+        8.999999488,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2593,
+      "image": "02471.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        821.999999488,
+        558.000000384,
+        30.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2595,
+      "image": "02471.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        939.000000512,
+        561.999999744,
+        44.999999488,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2608,
+      "image": "02472.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        138.000000512,
+        505.000000128,
+        106.0,
+        69.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2610,
+      "image": "02472.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        956.0,
+        547.000000128,
+        47.000000512,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2614,
+      "image": "02472.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        569.999999488,
+        533.999999616,
+        6.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2625,
+      "image": "02473.png",
+      "class": "Truck",
+      "area": "large",
+      "bbox": [
+        24.0,
+        496.00000012799995,
+        179.000000512,
+        62.00000025600001
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2627,
+      "image": "02473.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        30.000000000000007,
+        541.000000128,
+        79.000000512,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2629,
+      "image": "02473.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        558.0,
+        527.000000256,
+        7.000000512,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2631,
+      "image": "02473.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        788.000000512,
+        547.000000128,
+        6.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2632,
+      "image": "02473.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        773.000000512,
+        549.000000384,
+        8.999999488,
+        27.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2633,
+      "image": "02473.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        950.000000512,
+        540.999999744,
+        50.0,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2641,
+      "image": "02474.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        86.0,
+        544.999999872,
+        39.000000512,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2648,
+      "image": "02474.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        542.000000512,
+        544.999999872,
+        34.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2649,
+      "image": "02474.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        836.0,
+        546.999999744,
+        15.000000512,
+        39.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2661,
+      "image": "02475.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        418.0,
+        535.000000128,
+        59.000000512,
+        33.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2662,
+      "image": "02475.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        477.00000051200004,
+        539.000000256,
+        40.999999488,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2663,
+      "image": "02475.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        521.0,
+        541.000000128,
+        34.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2674,
+      "image": "02476.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        391.00000051200004,
+        547.000000128,
+        60.999999488,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2675,
+      "image": "02476.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        451.00000051200004,
+        552.000000384,
+        40.999999488,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2676,
+      "image": "02476.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        493.99999948799996,
+        552.0,
+        38.0,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2686,
+      "image": "02477.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        468.0,
+        566.999999616,
+        36.999999488,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2698,
+      "image": "02478.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        469.999999488,
+        559.000000128,
+        6.0,
+        20.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2703,
+      "image": "02479.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        469.0,
+        558.000000384,
+        22.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2710,
+      "image": "02479.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        507.00000051200004,
+        561.0,
+        8.999999488,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2714,
+      "image": "02600.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        461.0,
+        672.000000384,
+        22.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2718,
+      "image": "02601.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        338.0,
+        709.000000128,
+        39.000000512,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2719,
+      "image": "02601.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        348.999999488,
+        691.000000128,
+        8.0,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2720,
+      "image": "02601.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        575.0,
+        666.000000384,
+        6.0,
+        6.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2725,
+      "image": "02602.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        361.999999488,
+        662.000000256,
+        62.0,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2728,
+      "image": "02602.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        271.0,
+        639.999999744,
+        6.0,
+        12.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2729,
+      "image": "02602.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        288.000000512,
+        649.000000128,
+        6.0,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2735,
+      "image": "02603.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        272.0,
+        649.999999872,
+        8.999999488,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2736,
+      "image": "02603.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        250.0,
+        641.000000256,
+        8.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2741,
+      "image": "02604.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        176.000000512,
+        666.000000384,
+        46.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2742,
+      "image": "02604.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        260.99999948799996,
+        644.999999616,
+        7.000000512,
+        11.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2744,
+      "image": "02604.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        232.99999948800001,
+        632.999999616,
+        7.000000512,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2748,
+      "image": "02605.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        116.999999488,
+        622.000000128,
+        8.0,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2758,
+      "image": "02606.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        42.0,
+        606.0,
+        11.000000512,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2764,
+      "image": "02607.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        431.0,
+        633.0,
+        30.0,
+        42.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2765,
+      "image": "02607.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        540.999999488,
+        556.999999872,
+        15.000000512,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2785,
+      "image": "02609.png",
+      "class": "Car",
+      "area": "large",
+      "bbox": [
+        503.0,
+        680.999999616,
+        110.0,
+        86.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2787,
+      "image": "02610.png",
+      "class": "Truck",
+      "area": "large",
+      "bbox": [
+        319.99999948799996,
+        559.000000128,
+        442.0,
+        180.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2789,
+      "image": "02610.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        733.000000512,
+        662.000000256,
+        84.999999488,
+        75.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2796,
+      "image": "02611.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        742.999999488,
+        659.999999616,
+        92.0,
+        71.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2806,
+      "image": "02613.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        780.0,
+        687.000000384,
+        59.000000512,
+        78.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2832,
+      "image": "02617.png",
+      "class": "Truck",
+      "area": "large",
+      "bbox": [
+        6.0,
+        658.000000128,
+        396.999999488,
+        110.00000025599999
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2833,
+      "image": "02618.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        18.999999488,
+        682.999999872,
+        19.000000512,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2849,
+      "image": "03000.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        371.00000051200004,
+        433.000000128,
+        20.999999488,
+        30.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2853,
+      "image": "03000.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        338.0,
+        436.00000012799995,
+        24.999999488,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2859,
+      "image": "03001.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        220.999999488,
+        427.99999987200005,
+        48.0,
+        21.999999744
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "below_confidence",
+        "match_best": "wrong_class",
+        "match_last": "wrong_class"
+      }
+    },
+    {
+      "annotation_id": 2860,
+      "image": "03002.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        184.0,
+        439.00000012799995,
+        63.000000512,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "wrong_class",
+        "stock_last": "wrong_class",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2874,
+      "image": "03003.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        498.0,
+        403.99999987200005,
+        7.000000512,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2875,
+      "image": "03003.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        505.0,
+        403.999999872,
+        6.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2876,
+      "image": "03004.png",
+      "class": "Truck",
+      "area": "medium",
+      "bbox": [
+        0.9999994880000003,
+        439.000000128,
+        55.000000512,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2882,
+      "image": "03004.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        493.0,
+        415.000000128,
+        6.0,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2883,
+      "image": "03004.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        499.0,
+        415.00000012799995,
+        6.0,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2889,
+      "image": "03005.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        483.0,
+        400.99999987200005,
+        6.0,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2890,
+      "image": "03005.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        488.99999948799996,
+        400.99999987200005,
+        7.000000512,
+        12.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2896,
+      "image": "03006.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        472.000000512,
+        395.000000256,
+        6.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2897,
+      "image": "03006.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        478.0,
+        395.99999961599997,
+        7.000000512,
+        14.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2903,
+      "image": "03007.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        462.0,
+        400.000000128,
+        8.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2904,
+      "image": "03007.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        470.0,
+        400.99999987200005,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2908,
+      "image": "03008.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        459.0,
+        426.999999744,
+        34.0,
+        45.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2910,
+      "image": "03008.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        454.0,
+        404.000000256,
+        8.0,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2911,
+      "image": "03008.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        461.999999488,
+        403.000000128,
+        6.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2917,
+      "image": "03009.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        452.99999948799996,
+        399.999999744,
+        7.000000512,
+        15.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2918,
+      "image": "03009.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        460.0,
+        399.00000038400003,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2924,
+      "image": "03010.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        450.0,
+        388.99999987200005,
+        7.000000512,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2925,
+      "image": "03010.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        458.0,
+        388.00000012799995,
+        7.000000512,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2931,
+      "image": "03011.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        457.0,
+        429.999999744,
+        26.0,
+        36.0
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 2932,
+      "image": "03011.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        450.0,
+        391.000000128,
+        8.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2940,
+      "image": "03012.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        450.0,
+        392.99999961599997,
+        8.0,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2948,
+      "image": "03013.png",
+      "class": "Lamp",
+      "area": "small",
+      "bbox": [
+        450.0,
+        400.00000012799995,
+        7.000000512,
+        17.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2975,
+      "image": "03016.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        611.000000512,
+        435.00000038400003,
+        32.999999488,
+        9.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2982,
+      "image": "03017.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        408.99999948799996,
+        444.0,
+        19.000000512,
+        24.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 2990,
+      "image": "03018.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        452.000000512,
+        451.000000128,
+        22.0,
+        42.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 2997,
+      "image": "03019.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        86.99999948799999,
+        430.999999872,
+        27.000000512,
+        29.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3034,
+      "image": "03581.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        468.99999948799996,
+        651.0,
+        23.000000512,
+        33.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3046,
+      "image": "03582.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        659.999999488,
+        636.000000384,
+        34.0,
+        15.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3048,
+      "image": "03582.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        466.0,
+        664.999999872,
+        12.999999488,
+        33.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3066,
+      "image": "03583.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        687.000000512,
+        642.999999744,
+        8.0,
+        33.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3078,
+      "image": "03584.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        555.000000512,
+        644.000000256,
+        24.0,
+        9.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3079,
+      "image": "03584.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        202.99999948800001,
+        642.000000384,
+        27.000000512,
+        30.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3130,
+      "image": "03588.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        463.00000051200004,
+        630.000000384,
+        20.999999488,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3140,
+      "image": "03589.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        696.0,
+        627.000000384,
+        20.999999488,
+        54.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3163,
+      "image": "03591.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        220.0,
+        618.000000384,
+        32.0,
+        27.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3164,
+      "image": "03591.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        255.99999999999997,
+        619.000000128,
+        20.999999488,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3183,
+      "image": "03592.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        632.0,
+        656.999999616,
+        20.999999488,
+        32.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3197,
+      "image": "03593.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        591.000000512,
+        646.000000128,
+        24.0,
+        26.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3207,
+      "image": "03594.png",
+      "class": "Motorcycle",
+      "area": "medium",
+      "bbox": [
+        514.0,
+        706.999999872,
+        87.000000512,
+        60.99999974399999
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3209,
+      "image": "03594.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        532.0,
+        659.999999616,
+        20.0,
+        23.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3222,
+      "image": "03595.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        844.0,
+        666.0,
+        52.0,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3232,
+      "image": "03596.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        729.0,
+        681.0,
+        58.0,
+        27.0
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3237,
+      "image": "03596.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        263.00000051200004,
+        641.000000256,
+        20.999999488,
+        21.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3246,
+      "image": "03597.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        627.000000512,
+        660.000000384,
+        128.0,
+        27.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3248,
+      "image": "03597.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        106.0,
+        625.999999872,
+        16.0,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3256,
+      "image": "03598.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        513.999999488,
+        672.000000384,
+        70.0,
+        36.999999744
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3261,
+      "image": "03598.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        974.999999488,
+        679.999999872,
+        12.0,
+        18.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "no_eligible_detection",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3265,
+      "image": "03598.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        719.000000512,
+        685.999999872,
+        24.0,
+        29.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3275,
+      "image": "03599.png",
+      "class": "Car",
+      "area": "medium",
+      "bbox": [
+        407.00000051200004,
+        646.000000128,
+        76.999999488,
+        41.000000256
+      ],
+      "statuses": {
+        "stock_best": "poor_localization",
+        "stock_last": "poor_localization",
+        "match_best": "poor_localization",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3280,
+      "image": "03599.png",
+      "class": "Car",
+      "area": "small",
+      "bbox": [
+        631.000000512,
+        658.000000128,
+        24.999999488,
+        30.999999744
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "below_confidence",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3283,
+      "image": "03599.png",
+      "class": "Motorcycle",
+      "area": "small",
+      "bbox": [
+        985.999999488,
+        660.000000384,
+        22.0,
+        24.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3284,
+      "image": "03599.png",
+      "class": "Truck",
+      "area": "small",
+      "bbox": [
+        736.999999488,
+        636.999999744,
+        23.000000512,
+        18.0
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3346,
+      "image": "03833.png",
+      "class": "People",
+      "area": "small",
+      "bbox": [
+        274.0,
+        436.00000012799995,
+        12.0,
+        35.000000256
+      ],
+      "statuses": {
+        "stock_best": "below_confidence",
+        "stock_last": "poor_localization",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3412,
+      "image": "03885.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        213.0,
+        474.0,
+        42.0,
+        159.0
+      ],
+      "statuses": {
+        "stock_best": "matching_competition",
+        "stock_last": "matching_competition",
+        "match_best": "matching_competition",
+        "match_last": "matching_competition"
+      }
+    },
+    {
+      "annotation_id": 3425,
+      "image": "03887.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        376.99999948799996,
+        451.00000012799995,
+        51.000000512,
+        165.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "below_confidence",
+        "match_last": "below_confidence"
+      }
+    },
+    {
+      "annotation_id": 3435,
+      "image": "03889.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        380.0,
+        453.00000038400003,
+        36.0,
+        159.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "poor_localization",
+        "match_last": "poor_localization"
+      }
+    },
+    {
+      "annotation_id": 3452,
+      "image": "03894.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        375.00000051200004,
+        480.00000038400003,
+        44.999999488,
+        144.999999744
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    },
+    {
+      "annotation_id": 3455,
+      "image": "03895.png",
+      "class": "People",
+      "area": "medium",
+      "bbox": [
+        380.0,
+        473.99999961599997,
+        48.0,
+        149.000000256
+      ],
+      "statuses": {
+        "stock_best": "no_eligible_detection",
+        "stock_last": "no_eligible_detection",
+        "match_best": "no_eligible_detection",
+        "match_last": "no_eligible_detection"
+      }
+    }
+  ],
+  "persistent_counts": {
+    "Car/large": 7,
+    "Car/medium": 44,
+    "People/small": 152,
+    "Car/small": 67,
+    "People/medium": 29,
+    "Lamp/small": 56,
+    "Lamp/medium": 2,
+    "Truck/small": 7,
+    "Truck/medium": 21,
+    "Bus/medium": 2,
+    "Truck/large": 3,
+    "Motorcycle/medium": 1,
+    "Motorcycle/small": 1
+  }
+}

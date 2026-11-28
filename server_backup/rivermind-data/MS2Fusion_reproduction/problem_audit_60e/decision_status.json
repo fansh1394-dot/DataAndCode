@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-20",
+  "stage": "CPU error audit and cross-fitted linear probes completed",
+  "priority_question": "Fine localization evidence for targets with short side below 8 input pixels",
+  "cause_confirmed": false,
+  "fusion_cause_confirmed": false,
+  "module_changed": false,
+  "detector_training_started": false,
+  "quality_probe": "No consistent held-out fold improvement from simple RGB/IR pixel statistics",
+  "next_probe": "Same stock best checkpoint; 640 vs 960; validation only; batch 1",
+  "next_probe_status": "Not started: available GPU memory 2145 MiB, guard requires 12000 MiB",
+  "background_wait_queue_created": false
+}

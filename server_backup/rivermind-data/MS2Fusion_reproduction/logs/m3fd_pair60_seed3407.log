@@ -1,0 +1,6 @@
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/manifest.jsonl: OK
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/weights/yolov5l.pt: OK
+2026-11-19T14:42:58+00:00 Starting stock_seed3407_clean_60e_b2
+2026-11-19T19:02:59+00:00 Completed stock_seed3407_clean_60e_b2
+2026-11-19T19:02:59+00:00 Starting match_seed3407_clean_60e_b2
+2026-11-19T23:25:39+00:00 Completed match_seed3407_clean_60e_b2

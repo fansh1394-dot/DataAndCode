@@ -1,0 +1,484 @@
+{
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "thresholds": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "matching_iou": 0.5,
+  "localization_lower_iou": 0.1,
+  "definition": "Post-NMS score-greedy class-aware one-to-one matching; not TIDE. Main descriptive threshold 0.25, sensitivity at 0.10/0.50. FP bins are mutually exclusive. Missing GT statuses follow the priority implemented in diagnose_image. COCO metrics use all exported detections >=0.001, maxDets=100 per category. Diagnostic matching uses all exported detections above threshold, with disjoint GT size bins.",
+  "limitations": "Single seed, 10 epochs, adapted proxy-group split; diagnostics describe checkpoint behavior, not causal effects. Low-confidence/NMS-filtered candidates are unavailable. Fixed-threshold recall is not COCO AR.",
+  "models": {
+    "stock": {
+      "checkpoint": "runs/M3FD/stock_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.40555867730906264,
+        "AP50": 0.7047592250571184,
+        "AP75": 0.40787188038306543,
+        "AP_small": 0.12721606150613107,
+        "AP_medium": 0.42675415296439795,
+        "AP_large": 0.6041127455879901,
+        "AR1": 0.2697299860719655,
+        "AR10": 0.48611854436186797,
+        "AR100": 0.5100757347084662,
+        "AR_small": 0.28527278647243387,
+        "AR_medium": 0.5664364257898652,
+        "AR_large": 0.669549340287733
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2948,
+          "FP": 2087,
+          "FN": 574,
+          "precision": 0.5855014895729891,
+          "recall": 0.8370244179443498,
+          "FP_per_image": 4.53695652173913,
+          "false_positive_types": {
+            "duplicate": 159,
+            "localization": 922,
+            "classification": 338,
+            "background": 544,
+            "class_and_localization": 124
+          },
+          "gt_status_counts": {
+            "detected": 2948,
+            "below_confidence": 238,
+            "matching_competition": 18,
+            "poor_localization": 192,
+            "no_eligible_detection": 124,
+            "wrong_class": 2
+          }
+        },
+        "0.25": {
+          "TP": 2857,
+          "FP": 988,
+          "FN": 665,
+          "precision": 0.7430429128738621,
+          "recall": 0.8111868256672345,
+          "FP_per_image": 2.1478260869565218,
+          "false_positive_types": {
+            "duplicate": 77,
+            "localization": 452,
+            "background": 263,
+            "classification": 148,
+            "class_and_localization": 48
+          },
+          "gt_status_counts": {
+            "detected": 2857,
+            "below_confidence": 327,
+            "matching_competition": 20,
+            "poor_localization": 152,
+            "no_eligible_detection": 165,
+            "wrong_class": 1
+          }
+        },
+        "0.5": {
+          "TP": 2638,
+          "FP": 368,
+          "FN": 884,
+          "precision": 0.8775781769793746,
+          "recall": 0.7490062464508802,
+          "FP_per_image": 0.8,
+          "false_positive_types": {
+            "localization": 172,
+            "background": 106,
+            "duplicate": 25,
+            "classification": 52,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2638,
+            "matching_competition": 20,
+            "below_confidence": 546,
+            "poor_localization": 108,
+            "no_eligible_detection": 209,
+            "wrong_class": 1
+          }
+        }
+      }
+    },
+    "center": {
+      "checkpoint": "runs/M3FD/center_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.3982756256192343,
+        "AP50": 0.6935198978653183,
+        "AP75": 0.3793374128791793,
+        "AP_small": 0.12122218061586805,
+        "AP_medium": 0.4080597208186301,
+        "AP_large": 0.6044180721701371,
+        "AR1": 0.263525053160249,
+        "AR10": 0.47593722004071487,
+        "AR100": 0.4979219138160496,
+        "AR_small": 0.27285749475505033,
+        "AR_medium": 0.5386954471985084,
+        "AR_large": 0.6685893977052001
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2957,
+          "FP": 2206,
+          "FN": 565,
+          "precision": 0.5727290335076506,
+          "recall": 0.8395797842135151,
+          "FP_per_image": 4.7956521739130435,
+          "false_positive_types": {
+            "localization": 973,
+            "background": 577,
+            "duplicate": 181,
+            "classification": 347,
+            "class_and_localization": 128
+          },
+          "gt_status_counts": {
+            "detected": 2957,
+            "below_confidence": 222,
+            "poor_localization": 195,
+            "matching_competition": 19,
+            "no_eligible_detection": 126,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2839,
+          "FP": 1081,
+          "FN": 683,
+          "precision": 0.724234693877551,
+          "recall": 0.806076093128904,
+          "FP_per_image": 2.35,
+          "false_positive_types": {
+            "localization": 503,
+            "background": 279,
+            "duplicate": 83,
+            "classification": 174,
+            "class_and_localization": 42
+          },
+          "gt_status_counts": {
+            "detected": 2839,
+            "below_confidence": 338,
+            "poor_localization": 166,
+            "matching_competition": 21,
+            "no_eligible_detection": 155,
+            "wrong_class": 3
+          }
+        },
+        "0.5": {
+          "TP": 2632,
+          "FP": 393,
+          "FN": 890,
+          "precision": 0.8700826446280991,
+          "recall": 0.7473026689381034,
+          "FP_per_image": 0.8543478260869565,
+          "false_positive_types": {
+            "localization": 198,
+            "background": 96,
+            "duplicate": 24,
+            "classification": 62,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2632,
+            "below_confidence": 543,
+            "poor_localization": 110,
+            "matching_competition": 23,
+            "no_eligible_detection": 211,
+            "wrong_class": 3
+          }
+        }
+      }
+    },
+    "spatial": {
+      "checkpoint": "runs/M3FD/spatial_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.395049502067144,
+        "AP50": 0.689473609187859,
+        "AP75": 0.38747810849031056,
+        "AP_small": 0.1276302902645377,
+        "AP_medium": 0.40970297183639987,
+        "AP_large": 0.5907316227270949,
+        "AR1": 0.26210088977771856,
+        "AR10": 0.4798023125545508,
+        "AR100": 0.5068666805394367,
+        "AR_small": 0.27891589309976883,
+        "AR_medium": 0.5593671399203546,
+        "AR_large": 0.6595039493495914
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2971,
+          "FP": 2146,
+          "FN": 551,
+          "precision": 0.5806136408051593,
+          "recall": 0.8435547984099944,
+          "FP_per_image": 4.665217391304348,
+          "false_positive_types": {
+            "duplicate": 179,
+            "localization": 931,
+            "background": 591,
+            "class_and_localization": 114,
+            "classification": 331
+          },
+          "gt_status_counts": {
+            "detected": 2971,
+            "below_confidence": 218,
+            "matching_competition": 17,
+            "poor_localization": 191,
+            "no_eligible_detection": 122,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2840,
+          "FP": 1063,
+          "FN": 682,
+          "precision": 0.7276454009736101,
+          "recall": 0.8063600227143668,
+          "FP_per_image": 2.3108695652173914,
+          "false_positive_types": {
+            "duplicate": 89,
+            "localization": 488,
+            "background": 287,
+            "classification": 161,
+            "class_and_localization": 38
+          },
+          "gt_status_counts": {
+            "detected": 2840,
+            "below_confidence": 344,
+            "matching_competition": 22,
+            "no_eligible_detection": 158,
+            "poor_localization": 156,
+            "wrong_class": 2
+          }
+        },
+        "0.5": {
+          "TP": 2616,
+          "FP": 394,
+          "FN": 906,
+          "precision": 0.8691029900332226,
+          "recall": 0.7427597955706985,
+          "FP_per_image": 0.8565217391304348,
+          "false_positive_types": {
+            "duplicate": 22,
+            "localization": 181,
+            "background": 116,
+            "classification": 67,
+            "class_and_localization": 8
+          },
+          "gt_status_counts": {
+            "detected": 2616,
+            "below_confidence": 567,
+            "matching_competition": 23,
+            "no_eligible_detection": 202,
+            "poor_localization": 112,
+            "wrong_class": 2
+          }
+        }
+      }
+    },
+    "match": {
+      "checkpoint": "runs/M3FD/match_seed3407_clean_10e_b2/weights/best.pt",
+      "coco": {
+        "AP": 0.40049406125884657,
+        "AP50": 0.705361243663536,
+        "AP75": 0.4158496011527416,
+        "AP_small": 0.15869520593335684,
+        "AP_medium": 0.3955335215896199,
+        "AP_large": 0.6177530243401815,
+        "AR1": 0.2584955072872392,
+        "AR10": 0.4908904501008158,
+        "AR100": 0.5106273365902485,
+        "AR_small": 0.32234436565589186,
+        "AR_medium": 0.549104348055225,
+        "AR_large": 0.682342312723931
+      },
+      "diagnostics": {
+        "0.1": {
+          "TP": 2986,
+          "FP": 2251,
+          "FN": 536,
+          "precision": 0.5701737636051174,
+          "recall": 0.8478137421919364,
+          "FP_per_image": 4.893478260869565,
+          "false_positive_types": {
+            "localization": 999,
+            "duplicate": 171,
+            "background": 589,
+            "classification": 360,
+            "class_and_localization": 132
+          },
+          "gt_status_counts": {
+            "detected": 2986,
+            "poor_localization": 193,
+            "below_confidence": 190,
+            "matching_competition": 20,
+            "no_eligible_detection": 130,
+            "wrong_class": 3
+          }
+        },
+        "0.25": {
+          "TP": 2858,
+          "FP": 1102,
+          "FN": 664,
+          "precision": 0.7217171717171718,
+          "recall": 0.8114707552526973,
+          "FP_per_image": 2.3956521739130436,
+          "false_positive_types": {
+            "localization": 525,
+            "background": 290,
+            "classification": 153,
+            "duplicate": 75,
+            "class_and_localization": 59
+          },
+          "gt_status_counts": {
+            "detected": 2858,
+            "poor_localization": 158,
+            "below_confidence": 314,
+            "matching_competition": 24,
+            "no_eligible_detection": 166,
+            "wrong_class": 2
+          }
+        },
+        "0.5": {
+          "TP": 2627,
+          "FP": 379,
+          "FN": 895,
+          "precision": 0.8739188290086494,
+          "recall": 0.7458830210107893,
+          "FP_per_image": 0.8239130434782609,
+          "false_positive_types": {
+            "localization": 190,
+            "background": 104,
+            "classification": 49,
+            "duplicate": 23,
+            "class_and_localization": 13
+          },
+          "gt_status_counts": {
+            "detected": 2627,
+            "below_confidence": 544,
+            "no_eligible_detection": 217,
+            "matching_competition": 25,
+            "poor_localization": 107,
+            "wrong_class": 2
+          }
+        }
+      }
+    }
+  },
+  "stock_vs_match": {
+    "0.1": {
+      "small": {
+        "both": 686,
+        "gained": 84,
+        "lost": 52,
+        "neither": 358
+      },
+      "medium": {
+        "both": 1363,
+        "gained": 29,
+        "lost": 24,
+        "neither": 85
+      },
+      "large": {
+        "both": 817,
+        "gained": 7,
+        "lost": 6,
+        "neither": 11
+      }
+    },
+    "0.25": {
+      "small": {
+        "both": 624,
+        "gained": 70,
+        "lost": 56,
+        "neither": 430
+      },
+      "medium": {
+        "both": 1327,
+        "gained": 22,
+        "lost": 36,
+        "neither": 116
+      },
+      "large": {
+        "both": 803,
+        "gained": 12,
+        "lost": 11,
+        "neither": 15
+      }
+    },
+    "0.5": {
+      "small": {
+        "both": 489,
+        "gained": 52,
+        "lost": 50,
+        "neither": 589
+      },
+      "medium": {
+        "both": 1270,
+        "gained": 28,
+        "lost": 34,
+        "neither": 169
+      },
+      "large": {
+        "both": 781,
+        "gained": 7,
+        "lost": 14,
+        "neither": 39
+      }
+    }
+  },
+  "matched_fp_budget": {
+    "budget": 988,
+    "selection": "Lowest threshold within each model's post-NMS predictions with FP count no larger than stock at confidence 0.25. Ties kept together. Descriptive validation-only operating points, not deployment threshold estimates.",
+    "models": {
+      "stock": {
+        "score_threshold": 0.24975585937500003,
+        "TP": 2857,
+        "FP": 988,
+        "recall": 0.8111868256672345,
+        "FP_per_image": 2.1478260869565218,
+        "size_tp": {
+          "small": 680,
+          "medium": 1363,
+          "large": 814
+        }
+      },
+      "center": {
+        "score_threshold": 0.27636718750000006,
+        "TP": 2828,
+        "FP": 987,
+        "recall": 0.8029528676888131,
+        "FP_per_image": 2.1456521739130436,
+        "size_tp": {
+          "small": 679,
+          "medium": 1339,
+          "large": 810
+        }
+      },
+      "spatial": {
+        "score_threshold": 0.26879882812500006,
+        "TP": 2820,
+        "FP": 988,
+        "recall": 0.8006814310051107,
+        "FP_per_image": 2.1478260869565218,
+        "size_tp": {
+          "small": 673,
+          "medium": 1337,
+          "large": 810
+        }
+      },
+      "match": {
+        "score_threshold": 0.27392578125000006,
+        "TP": 2839,
+        "FP": 987,
+        "recall": 0.806076093128904,
+        "FP_per_image": 2.1456521739130436,
+        "size_tp": {
+          "small": 682,
+          "medium": 1344,
+          "large": 813
+        }
+      }
+    }
+  }
+}

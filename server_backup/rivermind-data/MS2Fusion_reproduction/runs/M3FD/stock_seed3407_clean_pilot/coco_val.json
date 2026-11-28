@@ -1,0 +1,33 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "checkpoint": "runs/M3FD/stock_seed3407_clean_pilot/weights/best.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 138000,
+  "metrics": {
+    "AP": 0.025138758329912983,
+    "AP50": 0.09208745505966166,
+    "AP75": 0.0036240842053525996,
+    "AP_small": 0.01022136911207072,
+    "AP_medium": 0.03450751024037247,
+    "AP_large": 0.03969381179379493,
+    "AR1": 0.025873929603466093,
+    "AR10": 0.12401798975343302,
+    "AR100": 0.16824960836916597,
+    "AR_small": 0.046641769580302965,
+    "AR_medium": 0.16674993251591982,
+    "AR_large": 0.27613431396190014
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2,
+  "ir_shift_input_px": [
+    0,
+    0
+  ]
+}

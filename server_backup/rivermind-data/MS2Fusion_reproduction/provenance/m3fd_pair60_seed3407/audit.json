@@ -1,0 +1,38 @@
+{
+  "dataset": "M3FD",
+  "source_archive": "/3250410011/root/rivermind-fs/M3FD/M3FD_Detection.zip",
+  "class_names": [
+    "People",
+    "Car",
+    "Bus",
+    "Lamp",
+    "Motorcycle",
+    "Truck"
+  ],
+  "pairs": {
+    "train": 3379,
+    "val": 460,
+    "test": 360
+  },
+  "boxes_by_size_original_pixels": {
+    "train/medium": 10558,
+    "train/small": 11312,
+    "train/large": 5618,
+    "val/medium": 1501,
+    "val/large": 841,
+    "val/small": 1180,
+    "test/small": 1580,
+    "test/medium": 1459,
+    "test/large": 350
+  },
+  "clipped_boxes": [],
+  "excluded_nonpositive_boxes": [],
+  "excluded_duplicate_samples": {
+    "01300": "Exact RGB duplicate of validation 00536 and exact IR duplicate of validation 00539"
+  },
+  "cross_split_exact_images": {},
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "limit_per_split": 0,
+  "protocol": "Convert the uploaded LLVIP/M3FD archives for an explicitly adapted protocol.\n\nLLVIP keeps its official test set. Validation is held out by two-digit filename\nprefix from the official training set. M3FD uses deterministic 20-frame index\nblocks as proxy groups, not verified independent scenes or an official split.\n",
+  "coordinates": "Raw XML continuous xyxy, clipped to image bounds; no minus-one conversion; difficult objects included. Adapted protocol, not asserted identical to author labels."
+}

@@ -1,0 +1,2 @@
+epoch,train/box_loss,train/obj_loss,train/cls_loss,train/rank_loss,TP,FP,FN,F1,metrics/precision,metrics/recall,metrics/mAP_0.5,metrics/mAP_0.5:0.95,val/box_loss,val/obj_loss,val/cls_loss,val/rank_loss,x/lr0,x/lr1,x/lr2,MR_all,MR_day,MR_night,MR_near,MR_medium,MR_far,MR_none,MR_partial,MR_heavy,Recall_all
+0,0.101397,0.0845433,0.0415339,0,42,70,93,0.340313,0.801647,0.139112,0.118473,0.0308665,0.0755025,0.0441125,0.0162869,0,0.00333136,0.00333136,0.0700178,0,0,0,0,0,0,0,0,0,0

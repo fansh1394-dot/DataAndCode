@@ -1,0 +1,33 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "checkpoint": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/spatial_seed3407_clean_10e_b2/weights/best.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 54333,
+  "metrics": {
+    "AP": 0.395049502067144,
+    "AP50": 0.689473609187859,
+    "AP75": 0.38747810849031056,
+    "AP_small": 0.1276302902645377,
+    "AP_medium": 0.40970297183639987,
+    "AP_large": 0.5907316227270949,
+    "AR1": 0.26210088977771856,
+    "AR10": 0.4798023125545508,
+    "AR100": 0.5068666805394367,
+    "AR_small": 0.27891589309976883,
+    "AR_medium": 0.5593671399203546,
+    "AR_large": 0.6595039493495914
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2,
+  "ir_shift_input_px": [
+    0,
+    0
+  ]
+}

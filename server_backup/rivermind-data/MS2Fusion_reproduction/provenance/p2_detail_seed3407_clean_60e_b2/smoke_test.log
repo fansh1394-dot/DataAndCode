@@ -1,0 +1,16 @@
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/models/common.py:497: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd(cast_inputs=torch.float32)
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/models/common.py:529: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+Traceback (most recent call last):
+  File "/3250410011/root/rivermind-data/MS2Fusion_reproduction/experiments/p2_detail_compensation/smoke_test_p2.py", line 72, in <module>
+    main()
+  File "/3250410011/root/rivermind-data/MS2Fusion_reproduction/experiments/p2_detail_compensation/smoke_test_p2.py", line 40, in main
+    raise RuntimeError("Stock initialization changed outside the P2 residual")
+RuntimeError: Stock initialization changed outside the P2 residual

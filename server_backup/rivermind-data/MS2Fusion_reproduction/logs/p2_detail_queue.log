@@ -1,0 +1,4 @@
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/manifest.jsonl: OK
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/weights/yolov5l.pt: OK
+Verified stock comparison: 60 epochs, batch 2, 640, matching clean M3FD split.
+Installed P2 variants in /3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD; stock layer indices are preserved

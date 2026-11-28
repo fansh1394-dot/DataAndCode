@@ -1,0 +1,19 @@
+{
+  "python": "3.10.22",
+  "torch": "2.4.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "epochs": 60,
+  "batch": 2,
+  "seed": 3407,
+  "input_size": 640,
+  "initialization": "Ultralytics YOLOv5 v6.0 yolov5l.pt; same upstream double-stream loading",
+  "resume": false,
+  "best_selection": "upstream validation AP50",
+  "evaluation": "best.pt and last.pt; clean validation only",
+  "modes": [
+    "stock",
+    "match"
+  ],
+  "test_set_used": false
+}

@@ -1,0 +1,13 @@
+path: /3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD
+train_rgb: /3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/visible/train
+train_ir: /3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/infrared/train
+val_rgb: /3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/visible/val
+val_ir: /3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/infrared/val
+nc: 6
+names:
+- People
+- Car
+- Bus
+- Lamp
+- Motorcycle
+- Truck

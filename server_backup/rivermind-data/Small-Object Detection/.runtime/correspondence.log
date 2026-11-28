@@ -1,0 +1,10 @@
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+KAIST-test 2777 4 0.00144
+KAIST-val 5717 37 0.00647
+M3FD-x+0 31821 0 0.0
+M3FD-x+12 28685 8377 0.29203
+M3FD-x+2 29421 262 0.00891
+M3FD-x+4 29190 2009 0.06882
+M3FD-x+8 28924 5557 0.19212
+/3250410011/root/rivermind-data/Small-Object Detection/results/gt-correspondence

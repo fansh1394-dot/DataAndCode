@@ -1,0 +1,30 @@
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/datasets.py:744: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert (self.img_files_rgb, self.img_files_ir), (f'{prefix}No images found', f'{prefix}No images found')
+/3250410011/root/rivermind-data/MS2Fusion_reproduction/source/RGB-T OD/utils/general.py:19: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources as pkg
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 63 found, 0 missing, 0 empty, 0 corrupted:  14%|█▎        | 63/460 [00:00<00:00, 627.83it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 138 found, 0 missing, 0 empty, 0 corrupted:  30%|███       | 138/460 [00:00<00:00, 697.71it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 208 found, 0 missing, 0 empty, 0 corrupted:  45%|████▌     | 208/460 [00:00<00:00, 685.51it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 285 found, 0 missing, 0 empty, 0 corrupted:  62%|██████▏   | 285/460 [00:00<00:00, 718.37it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 362 found, 0 missing, 0 empty, 0 corrupted:  79%|███████▊  | 362/460 [00:00<00:00, 735.06it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 436 found, 0 missing, 0 empty, 0 corrupted:  95%|█████████▍| 436/460 [00:00<00:00, 705.23it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 704.02it/s]
+Scanning images:   0%|          | 0/460 [00:00<?, ?it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 84 found, 0 missing, 0 empty, 0 corrupted:  18%|█▊        | 84/460 [00:00<00:00, 839.36it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 172 found, 0 missing, 0 empty, 0 corrupted:  37%|███▋      | 172/460 [00:00<00:00, 862.03it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 263 found, 0 missing, 0 empty, 0 corrupted:  57%|█████▋    | 263/460 [00:00<00:00, 882.85it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 372 found, 0 missing, 0 empty, 0 corrupted:  81%|████████  | 372/460 [00:00<00:00, 961.48it/s]Scanning '/3250410011/root/rivermind-data/MS2Fusion_reproduction/data_clean/M3FD/labels/val' images and labels... 460 found, 0 missing, 0 empty, 0 corrupted: 100%|██████████| 460/460 [00:00<00:00, 927.40it/s]
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.47s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=3.49s).
+Accumulating evaluation results...
+DONE (t=0.55s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.025
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.092
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.004
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.010
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.035
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.040
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.026
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.124
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.168
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.047
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.167
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.276
+{"dataset": "M3FD", "split": "val", "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71", "checkpoint": "runs/M3FD/stock_seed3407_clean_pilot/weights/best.pt", "pairs": 460, "ground_truth_boxes": 3522, "predictions": 138000, "metrics": {"AP": 0.025138758329912983, "AP50": 0.09208745505966166, "AP75": 0.0036240842053525996, "AP_small": 0.01022136911207072, "AP_medium": 0.03450751024037247, "AP_large": 0.03969381179379493, "AR1": 0.025873929603466093, "AR10": 0.12401798975343302, "AR100": 0.16824960836916597, "AR_small": 0.046641769580302965, "AR_medium": 0.16674993251591982, "AR_large": 0.27613431396190014}, "metric_unit": "fraction", "img_size": 640, "conf_thres": 0.001, "nms_iou": 0.5, "area_units": "original image pixels", "batch_size": 2, "ir_shift_input_px": [0, 0]}

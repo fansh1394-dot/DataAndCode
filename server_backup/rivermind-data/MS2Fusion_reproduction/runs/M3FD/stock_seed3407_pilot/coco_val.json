@@ -1,0 +1,28 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "checkpoint": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/stock_seed3407_pilot/weights/best.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 138000,
+  "metrics": {
+    "AP": 0.030493386280244488,
+    "AP50": 0.11170986263452136,
+    "AP75": 0.005387701416106178,
+    "AP_small": 0.009393988763061778,
+    "AP_medium": 0.039205283563830545,
+    "AP_large": 0.05163978332449744,
+    "AR1": 0.04112338884017893,
+    "AR10": 0.1460264647383755,
+    "AR100": 0.18388340235297343,
+    "AR_small": 0.041219961563507566,
+    "AR_medium": 0.1670652625118266,
+    "AR_large": 0.32626704248778643
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "M3FD",
+  "split": "val",
+  "manifest_sha256": "5426f4c2ed06e86b3b1c36b13853a98093ebf646575d924c2efd86a95d713c71",
+  "checkpoint": "/3250410011/root/rivermind-data/MS2Fusion_reproduction/runs/M3FD/stock_seed3407_clean_10e_b2/weights/best.pt",
+  "pairs": 460,
+  "ground_truth_boxes": 3522,
+  "predictions": 53671,
+  "metrics": {
+    "AP": 0.3254049880593233,
+    "AP50": 0.6148044388676663,
+    "AP75": 0.29738063977411566,
+    "AP_small": 0.05886541559954137,
+    "AP_medium": 0.2928566095552654,
+    "AP_large": 0.5755502096251566,
+    "AR1": 0.247039717436314,
+    "AR10": 0.41274781784077735,
+    "AR100": 0.44864718658722597,
+    "AR_small": 0.1754406469998503,
+    "AR_medium": 0.46195406129594907,
+    "AR_large": 0.6543407064019336
+  },
+  "metric_unit": "fraction",
+  "img_size": 640,
+  "conf_thres": 0.001,
+  "nms_iou": 0.5,
+  "area_units": "original image pixels",
+  "batch_size": 2,
+  "ir_shift_input_px": [
+    8,
+    0
+  ]
+}
