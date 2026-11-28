@@ -1,0 +1,57 @@
+{
+  "weights": "/root/rivermind-data/MutilModel_3485988898/ResTest/v2_N0_s0/weights/best.pt",
+  "ckpt_epoch": -1,
+  "mask_mode": "drop_rgb_term",
+  "sanity_repl_vs_orig": {
+    "n_batches": 0,
+    "max_abs_diff": null,
+    "ok": null
+  },
+  "amp_rms_by_layer": {
+    "L46": {
+      "rgb_rms": 0.7380618507780741,
+      "ir_rms": 0.7249986738983415,
+      "rgb_share": 0.5044643323565242,
+      "ir_share": 0.4955356676434757
+    },
+    "L48": {
+      "rgb_rms": 0.5104964158822858,
+      "ir_rms": 0.4771217430826873,
+      "rgb_share": 0.5168965467557701,
+      "ir_share": 0.48310345324422993
+    },
+    "L50": {
+      "rgb_rms": 0.4501386107265793,
+      "ir_rms": 0.4506413856047032,
+      "rgb_share": 0.49972092248930283,
+      "ir_share": 0.5002790775106972
+    }
+  },
+  "map50_95_overall_base": {
+    "rgb": 0.7073167950843533,
+    "ir": 0.6447664856636235,
+    "fuse": 0.713141818690325
+  },
+  "map50_95_overall_masked": {
+    "rgb": 0.7073167950843533,
+    "ir": 0.6447664856636235,
+    "fuse": 0.713141818690325
+  },
+  "map50_95_subset_base": {
+    "rgb/both": 0.7070743824733535,
+    "rgb/only_rgb": 0.7536654177999058,
+    "ir/both": 0.6473605923025267,
+    "ir/only_ir": 0.5824791708083135,
+    "fuse/both": 0.7128298439118981,
+    "fuse/only_rgb": 0.7694688957536473
+  },
+  "map50_95_subset_masked": {
+    "rgb/both": 0.7070743824733535,
+    "rgb/only_rgb": 0.7536654177999058,
+    "ir/both": 0.6473605923025267,
+    "ir/only_ir": 0.5824791708083135,
+    "fuse/both": 0.7128298439118981,
+    "fuse/only_rgb": 0.7694688957536473
+  },
+  "delta_fuse_overall": 0.0
+}

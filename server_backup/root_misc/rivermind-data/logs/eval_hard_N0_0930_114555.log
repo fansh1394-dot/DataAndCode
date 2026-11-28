@@ -1,0 +1,46 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+==========================================================================
+困难子集评测
+==========================================================================
+  权重     : /root/rivermind-data/MutilModel_3485988898/ResTest/v2_N0_s0/weights/best.pt
+  数据     : /root/rivermind-data/uav_hard_test/data.yaml
+  根目录   : /root/rivermind-data/uav_hard_test# 数据集根目录（须为纯 ASCII 路径）
+  验证子目录: images/test
+  ckpt epoch : -1
+  末层       : DualHeadFusionDetect
+Traceback (most recent call last):
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/base.py", line 186, in get_img_files
+    raise FileNotFoundError(f"{self.prefix}{p} does not exist")
+FileNotFoundError: /root/rivermind-data/uav_hard_test# 数据集根目录（须为纯 ASCII 路径）/images/test does not exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/rivermind-data/scripts/eval_hard_subset.py", line 422, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/root/rivermind-data/scripts/eval_hard_subset.py", line 194, in main
+    ds = YOLOMultiModalImageDataset(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/dataset.py", line 649, in __init__
+    super().__init__(*args, **kwargs)
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/dataset.py", line 100, in __init__
+    super().__init__(*args, channels=self.data["channels"], **kwargs)
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/base.py", line 124, in __init__
+    self.im_files = self.get_img_files(self.img_path)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/dataset.py", line 856, in get_img_files
+    im_files = super().get_img_files(img_path, allowed_formats=MM_PRIMARY_FORMATS)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/data/base.py", line 192, in get_img_files
+    raise FileNotFoundError(f"{self.prefix}Error loading data from {img_path}\n{HELP_URL}") from e
+FileNotFoundError: Error loading data from /root/rivermind-data/uav_hard_test# 数据集根目录（须为纯 ASCII 路径）/images/test
+See https://docs.ultralytics.com/datasets for dataset formatting guidance.
+
+  报错详情请查看 error report: /root/rivermind-data/MutilModel_3485988898/logs/error_report_26.09.30_1.txt
+

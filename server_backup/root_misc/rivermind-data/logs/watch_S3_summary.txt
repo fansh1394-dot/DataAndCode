@@ -1,0 +1,16 @@
+==================== 评测收尾摘要 ====================
+TAG=S3  训练状态=full  完成轮数=100/100
+评测样本数=1036
+权重=/root/rivermind-data/MutilModel_3485988898/ResTest/v2_S3_s0/weights/best.pt
+JSON=/root/rivermind-data/logs/hard_eval_S3.json
+日志=/root/rivermind-data/logs/watch_S3.log
+对比=/root/rivermind-data/logs/hard_compare_N0_S3.txt
+
+--- 核心判定（only_ir 组 recall，S3 内部 fuse_ir vs ir）---
+=== 核心判定汇总（供守护脚本抓取） ===
+核心判定[ALL     ] ✘ Δrecall(fuse_ir-ir)=-0.00676  ΔmAP(fuse, S3-N0)=+0.00193  融合是否可用=否（需按预案调整）
+核心判定[only_ir ] ✘ Δrecall(fuse_ir-ir)=-0.00873  ΔmAP(fuse, S3-N0)=+0.00206  融合是否可用=否（需按预案调整）
+核心判定[only_vis] ✘ Δrecall(fuse_ir-ir)=+0.00000  ΔmAP(fuse, S3-N0)=-0.01161  融合是否可用=否（需按预案调整）
+
+--- 训练最终轮（epoch,time 前两列）---
+100,76934.6

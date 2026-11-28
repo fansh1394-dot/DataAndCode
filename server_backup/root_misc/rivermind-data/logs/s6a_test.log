@@ -1,0 +1,14 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+/opt/conda/lib/python3.12/site-packages/albumentations/check_version.py:147: UserWarning: Error fetching version info The read operation timed out
+  data = fetch_version_info()
+base=rgb   gate=channel shape=(2, 64, 16, 16) gate_mean=0.5000 max|hand-exp|=6.56e-07
+base=mean  gate=channel shape=(2, 64, 16, 16) gate_mean=0.5000 max|hand-exp|=1.07e-06
+base=rgb   gate=pixel   shape=(2, 64, 16, 16) gate_mean=0.5000 max|hand-exp|=7.15e-07
+UNIT_OK
+融合颈 RGB 屏蔽：识别到融合节点层 [46, 48, 50]（46:GatedReliabilityFusion,48:GatedReliabilityFusion,50:GatedReliabilityFusion；RGB 半边通道数 [64, 128, 256]）
+BUILD_OK gated_layers= 3  fusion_markers= 3

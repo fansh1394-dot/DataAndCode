@@ -1,0 +1,89 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+==========================================================================
+困难子集评测
+==========================================================================
+  权重     : /root/rivermind-data/MutilModel_3485988898/ResTest/v2_N0_s0/weights/best.pt
+  数据     : /root/rivermind-data/uav_hard_test/data.yaml
+  根目录   : /root/rivermind-data/uav_hard_test
+  验证子目录: images/test
+  ckpt epoch : -1
+  末层       : DualHeadFusionDetect
+Fast image access ✅ (ping: 0.0±0.0 ms, read: 1172.6±489.8 MB/s, size: 41.0 KB)
+Scanning /root/rivermind-data/uav_hard_test/labels/test...:   0%|          | 0/1036 [00:00<?, ?it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 114 images, 0 backgrounds, 0 corrupt:  11%|█         | 114/1036 [00:00<00:00, 1122.36it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 239 images, 0 backgrounds, 0 corrupt:  23%|██▎       | 239/1036 [00:00<00:00, 1190.50it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 378 images, 0 backgrounds, 0 corrupt:  36%|███▋      | 378/1036 [00:00<00:00, 1259.78it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 518 images, 0 backgrounds, 0 corrupt:  50%|█████     | 518/1036 [00:00<00:00, 1311.47it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 650 images, 0 backgrounds, 0 corrupt:  63%|██████▎   | 650/1036 [00:00<00:00, 1299.68it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 780 images, 0 backgrounds, 0 corrupt:  75%|███████▌  | 780/1036 [00:00<00:00, 1290.90it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 913 images, 0 backgrounds, 0 corrupt:  88%|████████▊ | 913/1036 [00:00<00:00, 1300.85it/s]Scanning /root/rivermind-data/uav_hard_test/labels/test... 1036 images, 0 backgrounds, 0 corrupt: 100%|██████████| 1036/1036 [00:00<00:00, 1292.91it/s]
+New cache created: /root/rivermind-data/uav_hard_test/labels/test.cache
+Scanning IR labels...: |          | 0/? [00:00<?, ?it/s]Scanning IR labels...: |          | 1036/? [00:00<00:00, 22266.57it/s]
+IR labels: 1036 images, 0 backgrounds/empty, dir=labels_ir
+New cache created: /root/rivermind-data/uav_hard_test/labels_ir/test.cache_ir
+MultiModal: 从配置解析 secondary 模态目录: images_ir
+MultiModal 使用正常精度计算 | split=test 抽样=50 | 报告=N/A
+MultiModal: 多模态数据完整性检查 - 100.0% (100/100)
+MultiModal: rgb+ir双模态数据集已初始化
+MultiModal: 总样本数=1036, 模态目录='images_ir'
+
+  困难子集样本数: 1036
+
+  逐帧清单: frame_kinds.json  仅IR=967  仅RGB=69
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse']
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse']
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse']
+    已处理 10 批 ...    已处理 20 批 ...    已处理 30 批 ...    已处理 40 批 ...    已处理 50 批 ...    已处理 60 批 ...    已处理 70 批 ...    已处理 80 批 ...    已处理 90 批 ...    已处理 100 批 ...    已处理 110 批 ...    已处理 120 批 ...    已处理 130 批 ...    已处理 140 批 ...    已处理 150 批 ...    已处理 160 批 ...    已处理 170 批 ...    已处理 180 批 ...    已处理 190 批 ...    已处理 200 批 ...    已处理 210 批 ...    已处理 220 批 ...    已处理 230 批 ...    已处理 240 批 ...    已处理 250 批 ...
+DualHead 分模态 mAP50-95(B): rgb=0.02840  ir=0.35137  fuse=0.02872
+DualHead 融合增益(vs RGB) = +0.00032  ✔ 融合更优
+DualHead 融合增益(vs IR ) = -0.32265  ✘ 融合未超过 IR
+
+==========================================================================
+困难子集 · 全集   （帧数 1036）
+==========================================================================
+分支          mAP50-95     mAP50   precision    recall
+--------------------------------------------------------------------------
+rgb          0.02840   0.05603     0.41633   0.06274
+ir           0.35137   0.77493     0.92569   0.74548
+fuse         0.02872   0.05940     0.40883   0.06274
+  融合增益(vs RGB) = +0.00032  ✔ 融合更优
+  融合增益(vs IR ) = -0.32265  ✘ 未超过
+
+==========================================================================
+分组 A · 仅 IR 可见（RGB 失效）   （帧数 967）
+==========================================================================
+分支          mAP50-95     mAP50   precision    recall
+--------------------------------------------------------------------------
+rgb          0.00019   0.00057     0.00168   0.00310
+ir           0.37739   0.83125     0.93581   0.79910
+fuse         0.00072   0.00290     0.00548   0.02896
+  融合增益(vs RGB) = +0.00053  ✔ 融合更优
+  融合增益(vs IR ) = -0.37667  ✘ 未超过
+
+==========================================================================
+分组 B · 仅 RGB 可见（IR 失效）   （帧数 69）
+==========================================================================
+分支          mAP50-95     mAP50   precision    recall
+--------------------------------------------------------------------------
+rgb          0.48245   0.94772     0.94091   0.95652
+ir           0.00000   0.00000     0.00000   0.00000
+fuse         0.48109   0.95375     0.94269   0.95364
+  融合增益(vs RGB) = -0.00136  ✘ 未超过
+  融合增益(vs IR ) = +0.48109  ✔ 融合更优
+
+==========================================================================
+分组方向性校验（判断测量是否可信）
+==========================================================================
+  A组(仅IR可见)  ir=0.3774  vs  rgb=0.0002   -> ir 更强: True
+  B组(仅RGB可见) rgb=0.4825  vs  ir=0.0000   -> rgb 更强: True
+
+  两组均出现预期的模态反转 -> 评测口径可信，
+  因此全集里 fuse 未超过 ir 的结论可以采信。
+
+  结果已保存: /root/rivermind-data/logs/hard_eval_N0.json
+
+==========================================================================
+报数口径提醒
+==========================================================================
+  本子集只含「单模态可见」帧，标签取自唯一的真值源（有目标那一侧）。
+  因此 rgb / ir / fuse 三路在此的绝对值不可与主验证集直接比较，
+  有意义的是**三者在本子集内的相对关系**：
+     模态失效时，融合头是否比失效侧的单模态头更稳。

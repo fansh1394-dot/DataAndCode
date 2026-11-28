@@ -1,0 +1,17 @@
+# 双光谱数据预处理与模型微调依赖
+# 预处理：preprocess.py
+opencv-python>=4.7.0
+numpy>=1.23.0
+
+# 微调与导出：finetune.py（ultralytics 会自动安装 torch/torchvision）
+ultralytics>=8.1.0
+
+# 端侧 RK3588 部署（在装有 rknn-toolkit2 的目标机器上另行安装，不随本仓库）
+# rknn-toolkit2>=1.6.0
+
+# 在线系统与评测：system/ runtime/ deploy/
+scipy>=1.10.0          # 航迹关联匈牙利算法 linear_sum_assignment
+pyserial>=3.5          # 云台串口/控制板通信（gimbal_driver）
+adafruit-circuitpython-pca9685>=3.3.9  # PCA9685 舵机驱动（按实际控制板安装）
+
+# 数据/标注（label_propagate 抽检可视化复用 opencv）

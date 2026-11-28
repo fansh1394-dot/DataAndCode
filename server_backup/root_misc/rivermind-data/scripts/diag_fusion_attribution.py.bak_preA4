@@ -1,0 +1,333 @@
+# -*- coding: utf-8 -*-
+"""融合头归因诊断（零训练成本）。
+
+回答两个问题
+------------
+Q1  融合颈的 Concat 两侧（RGB 半边 / IR 半边）激活幅值谁主导？
+Q2  若在融合颈处**屏蔽 RGB 半边**（保留 RGB 分支自身正常工作），
+    融合头能否转向 IR 特征、把 A 组（仅 IR 可见）的分数拉起来？
+
+为什么这样设计
+--------------
+- Q1 直接检验「RGB 半边主导」假设。融合颈是结构性 1:1 Concat（层 46/48/50），
+  通道数对半，因此只有「幅值占比」是有信息的量。
+- Q2 若在**输入端**把 RGB 图置零，RGB backbone/neck 整体塌陷，融合颈 RGB 半边
+  也自然为零，测到的是「输入损坏时能否兜底」，噪声大且与训练分布不符。
+  改为在**融合颈处** mask，可让 rgb 头保持正常输出（作为对照基准），
+  精确回答「融合头是否有能力在失去 RGB 特征后求助 IR 特征」。
+
+用法
+----
+    python scripts/diag_fusion_attribution.py \
+        --weights ResTest/best.pt \
+        --data C:/uav_hard_work/data.yaml \
+        --groups --out C:/uav_hard_work/diag_fusion.json
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+import torch
+
+# 融合颈的三个 Concat 层索引（见 yolo11n-mm-dual-fusion.yaml 层 46/48/50）
+FUSION_CONCAT_LAYERS = (46, 48, 50)
+
+
+def _subset_batch(batch: dict, idxs) -> dict:
+    """按帧索引抽出子 batch（与 eval_hard_subset.py 同源实现）。"""
+    out = dict(batch)
+    keep = list(idxs)
+    remap = {old: new for new, old in enumerate(keep)}
+    for bi_key, box_key, cls_key in (
+        ("batch_idx", "bboxes", "cls"),
+        ("batch_idx_ir", "bboxes_ir", "cls_ir"),
+    ):
+        bi = batch.get(bi_key)
+        if not isinstance(bi, torch.Tensor):
+            continue
+        mask = torch.zeros_like(bi, dtype=torch.bool)
+        for old in keep:
+            mask |= bi.long() == old
+        new_bi = bi[mask].clone()
+        for old, new in remap.items():
+            new_bi[new_bi.long() == old] = new
+        out[bi_key] = new_bi
+        for k in (box_key, cls_key):
+            t = batch.get(k)
+            if isinstance(t, torch.Tensor):
+                out[k] = t[mask]
+    for key in ("im_file", "ori_shape", "ratio_pad", "resized_shape"):
+        v = batch.get(key)
+        if isinstance(v, (list, tuple)):
+            out[key] = [v[i] for i in keep]
+    return out
+
+
+def find_repo_root(start: Path) -> Path:
+    for p in [start, *start.parents]:
+        if (p / "train_full.py").exists() and (p / "ultralytics").is_dir():
+            return p
+    for p in [start, *start.parents]:
+        if not p.is_dir():
+            continue
+        for sub in p.iterdir():
+            if sub.is_dir() and (sub / "train_full.py").exists() and (sub / "ultralytics").is_dir():
+                return sub
+    raise FileNotFoundError("未找到仓库根（需含 train_full.py 与 ultralytics/）。")
+
+
+def main() -> int:
+    here = Path(__file__).resolve()
+    repo = find_repo_root(here.parent)
+    sys.path.insert(0, str(repo))
+
+    ap = argparse.ArgumentParser(description="融合头归因诊断")
+    ap.add_argument("--weights", required=True)
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--imgsz", type=int, default=640)
+    ap.add_argument("--batch", type=int, default=32)
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--device", default="0")
+    ap.add_argument("--out", default=None)
+    args = ap.parse_args()
+
+    from ultralytics.cfg import get_cfg
+    from ultralytics.data.build import build_dataloader
+    from ultralytics.data.dataset import YOLOMultiModalImageDataset
+    from ultralytics.nn.mm.dual_val import BRANCH_LABEL_KEYS, DualHeadDetectionValidator
+    from ultralytics.utils.patches import torch_load
+
+    import pathlib
+
+    import yaml
+
+    data_path = Path(args.data)
+    cfg = yaml.safe_load(data_path.read_text(encoding="utf-8"))
+    root = Path(cfg.get("path") or data_path.parent)
+    val_sub = str(cfg.get("val", "images/val"))
+
+    device = torch.device(f"cuda:{args.device}" if torch.cuda.is_available() else "cpu")
+
+    print("=" * 76)
+    print("融合头归因诊断（零训练成本）")
+    print("=" * 76)
+    print(f"  权重: {args.weights}")
+    print(f"  数据: {data_path}")
+    print(f"  设备: {device}")
+
+    orig_posix = pathlib.PosixPath
+    pathlib.PosixPath = pathlib.WindowsPath if hasattr(pathlib, "WindowsPath") else orig_posix
+    try:
+        try:
+            ckpt = torch_load(str(args.weights), map_location="cpu", weights_only=False)
+        except TypeError:
+            ckpt = torch_load(str(args.weights), map_location="cpu")
+    finally:
+        pathlib.PosixPath = orig_posix
+
+    model = ckpt.get("model") or ckpt.get("ema")
+    if model is None or not hasattr(model, "model"):
+        print("[错误] 无法从 ckpt 取到检测模型")
+        return 1
+    print(f"  ckpt epoch: {ckpt.get('epoch')}   末层: {type(model.model[-1]).__name__}")
+    model = model.to(device).float().eval()
+    inner = model.model
+
+    # ---- 校验融合颈层结构：应为 Concat，且 f 指向 [rgb_neck, ir_neck] ----
+    print("\n  融合颈层结构校验:")
+    for li in FUSION_CONCAT_LAYERS:
+        m = inner[li]
+        print(f"    L{li:<3} type={type(m).__name__:<10} f={getattr(m, 'f', None)}")
+    if any(type(inner[li]).__name__ != "Concat" for li in FUSION_CONCAT_LAYERS):
+        print("  [警告] 融合颈层不是 Concat，幅值占比的语义需重新审视")
+
+    # ---- 数据 ----
+    hyp = get_cfg()
+    for k, v in (("mosaic", 0.0), ("mixup", 0.0), ("cutmix", 0.0), ("copy_paste", 0.0),
+                 ("mm_rgb_albu_enable", False), ("mm_x_non_geo_enable", False)):
+        setattr(hyp, k, v)
+    for _k in ("cache", "cache_ir"):
+        cfg.pop(_k, None)
+
+    ds = YOLOMultiModalImageDataset(
+        img_path=str(root / "images" / val_sub.split("/")[-1]),
+        data=cfg, x_modality="ir", imgsz=args.imgsz,
+        augment=False, hyp=hyp, rect=False, cache=False,
+    )
+    loader = build_dataloader(ds, batch=args.batch, workers=args.workers, shuffle=False, rank=-1)
+    print(f"\n  困难子集样本数: {len(ds)}")
+
+    vargs = {
+        "conf": 0.001, "iou": 0.7, "max_det": 300, "single_cls": False,
+        "agnostic_nms": False, "task": "detect", "split": "val", "half": False,
+        "plots": False, "save_json": False, "val": True, "verbose": False,
+        "data": str(data_path), "mode": "val", "imgsz": args.imgsz,
+        "batch": args.batch, "workers": args.workers, "device": args.device,
+    }
+    v = DualHeadDetectionValidator(dataloader=loader, save_dir=None, args=vargs)
+    v.data, v.device, v.training = cfg, device, False
+    v.args.plots = False
+
+    kinds_path = data_path.parent / "frame_kinds.json"
+    frame_kind = {}
+    if kinds_path.exists():
+        raw = json.loads(kinds_path.read_text(encoding="utf-8"))
+        frame_kind = next(iter(raw.values())) if raw else {}
+    n_ir = sum(1 for k in frame_kind.values() if k == "only_ir")
+    n_vis = sum(1 for k in frame_kind.values() if k == "only_vis")
+    print(f"  逐帧清单: 仅IR={n_ir}  仅RGB={n_vis}")
+
+    # ================================================================== #
+    # 诊断一：融合颈 Concat 两侧的激活幅值占比
+    # ================================================================== #
+    amp_stat = {li: {"rgb": 0.0, "ir": 0.0, "n": 0} for li in FUSION_CONCAT_LAYERS}
+    mask_mode = {"on": False}
+
+    def make_hook(layer_idx: int):
+        def hook(module, inputs, output):
+            # 注意：Concat.forward(x) 接收的是**一个 list**，而 _predict_once 以
+            # `x = m(x)` 单参数调用，故 forward_hook 的 inputs 形如 ([rgb_feat, ir_feat],)
+            # —— 是「长度 1 的元组，其唯一元素才是那个 list」。早期误判为 length==2 导致静默跳过。
+            if not isinstance(inputs, (list, tuple)) or len(inputs) != 1:
+                return output
+            x = inputs[0]
+            if not isinstance(x, (list, tuple)) or len(x) != 2:
+                return output
+            a, b = x
+            if not (torch.is_tensor(a) and torch.is_tensor(b)):
+                return output
+            with torch.no_grad():
+                # RMS 幅值（比 mean 更反映"信息量"，且不因正负抵消而失真）
+                ra = float(a.detach().float().pow(2).mean().sqrt())
+                rb = float(b.detach().float().pow(2).mean().sqrt())
+            st = amp_stat[layer_idx]
+            st["rgb"] += ra
+            st["ir"] += rb
+            st["n"] += 1
+            if mask_mode["on"]:
+                # 屏蔽 RGB 半边（索引 0 侧，来自 f=[rgb_neck, ir_neck] 的第一个）
+                return torch.cat([torch.zeros_like(a), b], dim=getattr(module, "d", 1))
+            return output
+        return hook
+
+    handles = [inner[li].register_forward_hook(make_hook(li)) for li in FUSION_CONCAT_LAYERS]
+
+    def run_pass(mask: bool):
+        """跑一遍验证集，返回总 metrics 统计。"""
+        mask_mode["on"] = mask
+        v.init_metrics(model)
+        v.jdict = []
+        for bi, batch in enumerate(loader):
+            batch = v.preprocess(batch)
+            with torch.no_grad():
+                preds_raw = model(batch["img"])
+            if not isinstance(preds_raw, dict):
+                return None
+            branch_preds = {}
+            for name in v.branch_names:
+                if name in preds_raw:
+                    branch_preds[name] = v.postprocess(v._unwrap_branch_preds(preds_raw[name]))
+            main_key = "fuse" if "fuse" in branch_preds else next(iter(branch_preds))
+            v.update_metrics(branch_preds[main_key], batch)
+            for name, preds in branch_preds.items():
+                box_key, cls_key = BRANCH_LABEL_KEYS.get(name, ("bboxes", "cls"))
+                swapped = v._swap_labels(batch, box_key, cls_key)
+                v._accumulate(branch_metrics=v.branch_metrics[name], preds=preds, batch=swapped)
+        return v._branch_stats()
+
+    def stats_to_map50_95(stats: dict) -> dict:
+        """从 flat stats 里抽出每个分支的 mAP50-95。"""
+        out = {}
+        for k, val in stats.items():
+            if k.endswith("mAP50-95(B)") and k.startswith("metrics/"):
+                # metrics/<branch>/metrics/mAP50-95(B)
+                parts = k.split("/")
+                if len(parts) >= 2:
+                    out[parts[1]] = float(val)
+        return out
+
+    print("\n" + "=" * 76)
+    print("诊断一：融合颈 Concat 两侧激活幅值占比")
+    print("=" * 76)
+    stats_base = run_pass(mask=False)
+    if stats_base is None:
+        print("[错误] 模型输出非 dict，该权重不是双头架构")
+        return 1
+
+    for li in FUSION_CONCAT_LAYERS:
+        st = amp_stat[li]
+        if st["n"] == 0:
+            continue
+        ra, rb = st["rgb"] / st["n"], st["ir"] / st["n"]
+        tot = ra + rb
+        print(f"  L{li}  RGB半边RMS={ra:.4f}  IR半边RMS={rb:.4f}"
+              f"   -> RGB占比 {100 * ra / tot:.1f}%  /  IR占比 {100 * rb / tot:.1f}%")
+
+    # ================================================================== #
+    # 诊断二：融合颈 mask RGB 半边后，融合头能否转向 IR
+    # ================================================================== #
+    print("\n" + "=" * 76)
+    print("诊断二：融合颈 mask RGB 半边（rgb 头不受影响，作为对照）")
+    print("=" * 76)
+    amp_stat_off = {li: dict(amp_stat[li]) for li in FUSION_CONCAT_LAYERS}
+    stats_mask = run_pass(mask=True)
+    for li in FUSION_CONCAT_LAYERS:
+        amp_stat[li] = {k: v for k, v in amp_stat_off[li].items()}
+
+    base = stats_to_map50_95(stats_base)
+    masked = stats_to_map50_95(stats_mask)
+
+    print(f"\n{'分支':<10}{'正常':>12}{'mask RGB半边':>16}{'变化':>12}")
+    print("-" * 76)
+    for name in ("rgb", "ir", "fuse"):
+        b, m = base.get(name, 0.0), masked.get(name, 0.0)
+        print(f"{name:<10}{b:>12.5f}{m:>16.5f}{m - b:>+12.5f}")
+
+    print("\n判读：")
+    dfuse = masked.get("fuse", 0) - base.get("fuse", 0)
+    fuse_abs = masked.get("fuse", 0)
+    if fuse_abs < 1e-6 and base.get("fuse", 0) > 1e-3:
+        print("  融合头在失去 RGB 半边后**彻底归零** -> 融合头完全没有读取 IR 半边，")
+        print("  它本质上是一个「只以 RGB 半边为输入」的检测头，IR 半边形同虚设。")
+    elif dfuse > 0.05:
+        print("  融合头在失去 RGB 半边后**显著变好** -> 说明融合头具备利用 IR 的能力，")
+        print("  只是正常情况下被 RGB 特征压制（结构性主导，而非学不到）。")
+    elif abs(dfuse) <= 0.05:
+        print("  融合头在失去 RGB 半边后**基本不变** -> 说明融合头对 RGB 特征高度依赖，")
+        print("  其融合颈/检测头已退化为「只认 RGB 半边」的读法。")
+    else:
+        print(f"  融合头在失去 RGB 半边后变差 {dfuse:.4f} -> 融合头确实在用 RGB 信息，")
+        print("  但对 IR 的利用不足以补偿，说明融合是单向的。")
+
+    handles and [h.remove() for h in handles]
+
+    # ---- 落盘 ----
+    amp_out = {}
+    for li in FUSION_CONCAT_LAYERS:
+        st = amp_stat_off[li]
+        if st["n"]:
+            ra, rb = st["rgb"] / st["n"], st["ir"] / st["n"]
+            amp_out[f"L{li}"] = {"rgb_rms": ra, "ir_rms": rb,
+                                 "rgb_share": ra / (ra + rb), "ir_share": rb / (ra + rb)}
+    payload = {
+        "weights": str(args.weights),
+        "amp_rms_by_layer": amp_out,
+        "map50_95_normal": base,
+        "map50_95_mask_rgb_half": masked,
+        "delta_fuse": dfuse,
+    }
+    out = Path(args.out) if args.out else data_path.parent / "diag_fusion.json"
+    try:
+        out.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"\n  结果已保存: {out}")
+    except (PermissionError, OSError) as e:
+        print(f"\n  [提示] 无法写入 {out}（{type(e).__name__}），结果已打印在终端。")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,1 @@
+/root/rivermind-data/scripts/ab_run_a4a5.sh: line 21:  1100 Killed                  "$PY" "$PROJ/train_full.py" --route A --label-from dual --data "$DATA" --epochs 100 --batch 32 --imgsz 640 --workers 4 --seed 0 --safe-augment --config dual-fusion-reliable --name "$NAME" "$@" >> "$LOG" 2>&1

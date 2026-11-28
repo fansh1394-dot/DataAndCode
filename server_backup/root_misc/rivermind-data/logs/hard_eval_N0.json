@@ -1,0 +1,47 @@
+{
+  "weights": "/root/rivermind-data/MutilModel_3485988898/ResTest/v2_N0_s0/weights/best.pt",
+  "data": "/root/rivermind-data/uav_hard_test/data.yaml",
+  "n_samples": 1036,
+  "imgsz": 640,
+  "batch": 4,
+  "branch_map50_95_ALL": {
+    "rgb": 0.028400101653081794,
+    "ir": 0.3513653578090545,
+    "fuse": 0.02871721391017163
+  },
+  "branch_map50_95_by_group": {
+    "only_ir": {
+      "rgb": 0.00019224420629432602,
+      "ir": 0.37739262700532367,
+      "fuse": 0.0007218387708470467
+    },
+    "only_vis": {
+      "rgb": 0.48245138460734205,
+      "ir": 0.0,
+      "fuse": 0.48109262682743453
+    }
+  },
+  "group_frame_counts": {
+    "only_ir": 967,
+    "only_vis": 69
+  },
+  "full_stats": {
+    "metrics/rgb/metrics/precision(B)": 0.416333211842642,
+    "metrics/rgb/metrics/recall(B)": 0.06274131274131274,
+    "metrics/rgb/metrics/mAP50(B)": 0.05603387147506182,
+    "metrics/rgb/metrics/mAP50-95(B)": 0.028400101653081794,
+    "metrics/rgb/fitness": 0.0311634786352798,
+    "metrics/ir/metrics/precision(B)": 0.925687984600353,
+    "metrics/ir/metrics/recall(B)": 0.7454828682874541,
+    "metrics/ir/metrics/mAP50(B)": 0.774930981103017,
+    "metrics/ir/metrics/mAP50-95(B)": 0.3513653578090545,
+    "metrics/ir/fitness": 0.39372192013845075,
+    "metrics/fuse/metrics/precision(B)": 0.40882860621844486,
+    "metrics/fuse/metrics/recall(B)": 0.06274131274131274,
+    "metrics/fuse/metrics/mAP50(B)": 0.059399317202395094,
+    "metrics/fuse/metrics/mAP50-95(B)": 0.02871721391017163,
+    "metrics/fuse/fitness": 0.031785424239393976,
+    "metrics/fusion_gain_over_rgb": 0.00031711225708983687,
+    "metrics/fusion_gain_over_ir": -0.32264814389888286
+  }
+}

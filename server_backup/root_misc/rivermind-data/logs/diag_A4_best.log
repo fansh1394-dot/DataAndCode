@@ -1,0 +1,105 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+============================================================================
+融合头归因诊断（零训练成本）
+============================================================================
+  权重: /root/rivermind-data/MutilModel_3485988898/ResTest/v2_A4_s0/weights/best.pt
+  数据: /root/rivermind-data/uav_data_v2/data.yaml
+  设备: cuda:0
+  ckpt epoch: 25   末层: DualHeadFusionDetect
+
+  融合颈层结构校验:
+    L46  type=ReliabilityAwareFusion f=[27, 39]
+    L48  type=ReliabilityAwareFusion f=[30, 42]
+    L50  type=ReliabilityAwareFusion f=[33, 45]
+  [警告] 融合颈层不是 Concat，幅值占比的语义需重新审视
+Fast image access ✅ (ping: 0.0±0.0 ms, read: 1422.5±572.9 MB/s, size: 43.6 KB)
+Scanning /root/rivermind-data/uav_data_v2/labels/val.cache... 12170 images, 511 backgrounds, 0 corrupt: 100%|██████████| 12170/12170 [00:00<?, ?it/s]Scanning /root/rivermind-data/uav_data_v2/labels/val.cache... 12170 images, 511 backgrounds, 0 corrupt: 100%|██████████| 12170/12170 [00:00<?, ?it/s]
+MultiModal: 从配置解析 secondary 模态目录: images_ir
+MultiModal: loaded frame metadata 12170/12170 from /root/rivermind-data/uav_data_v2/metadata/val.json
+MultiModal 使用正常精度计算 | split=val 抽样=50 | 报告=N/A
+MultiModal: 多模态数据完整性检查 - 100.0% (100/100)
+MultiModal: rgb+ir双模态数据集已初始化
+MultiModal: 总样本数=12170, 模态目录='images_ir'
+
+  困难子集样本数: 12170
+  逐帧清单: 仅IR=0  仅RGB=0
+
+============================================================================
+诊断一：融合颈 Concat 两侧激活幅值占比
+============================================================================
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse', 'fuse_ir']
+DualHead 分模态 mAP50-95(B): rgb=0.67530  ir=0.64101  fuse=0.67801  fuse_ir=0.64583
+DualHead 融合增益(vs RGB) = +0.00271  ✔ 融合更优
+DualHead 融合增益(vs IR ) = +0.03700  ✔ 融合更优
+  L46  RGB半边RMS=0.6590  IR半边RMS=0.7645   -> RGB占比 46.3%  /  IR占比 53.7%
+  L48  RGB半边RMS=0.5745  IR半边RMS=0.5624   -> RGB占比 50.5%  /  IR占比 49.5%
+  L50  RGB半边RMS=0.5205  IR半边RMS=0.5438   -> RGB占比 48.9%  /  IR占比 51.1%
+
+============================================================================
+诊断二：融合颈 mask RGB 半边（rgb 头不受影响，作为对照）
+============================================================================
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse', 'fuse_ir']
+Traceback (most recent call last):
+  File "/root/rivermind-data/scripts/diag_fusion_attribution.py", line 333, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/root/rivermind-data/scripts/diag_fusion_attribution.py", line 277, in main
+    stats_mask = run_pass(mask=True)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/scripts/diag_fusion_attribution.py", line 227, in run_pass
+    preds_raw = model(batch["img"])
+                ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/tasks.py", line 1233, in forward
+    return self.predict(x, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/tasks.py", line 1251, in predict
+    return self._predict_once(x, profile, visualize, embed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/tasks.py", line 1343, in _predict_once
+    x = m(x)  # run
+        ^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/modules/block.py", line 344, in forward
+    y = list(self.cv1(x).chunk(2, 1))
+             ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/modules/conv.py", line 82, in forward
+    return self.act(self.bn(self.conv(x)))
+                            ^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: Given groups=1, weight of size [64, 64, 1, 1], expected input[8, 128, 80, 80] to have 64 channels, but got 128 channels instead
+
+  报错详情请查看 error report: /root/rivermind-data/MutilModel_3485988898/logs/error_report_26.10.08_1.txt
+

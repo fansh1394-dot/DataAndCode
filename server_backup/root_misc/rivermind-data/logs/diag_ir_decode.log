@@ -1,0 +1,29 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+融合节点层: [46, 48, 50]；可解码性探针使用 L46（P3，最高分辨率）
+Fast image access ✅ (ping: 0.0±0.0 ms, read: 1746.5±814.6 MB/s, size: 45.4 KB)
+Scanning /root/rivermind-data/uav_data_v2/labels/val.cache... 12170 images, 511 backgrounds, 0 corrupt: 100%|██████████| 12170/12170 [00:00<?, ?it/s]Scanning /root/rivermind-data/uav_data_v2/labels/val.cache... 12170 images, 511 backgrounds, 0 corrupt: 100%|██████████| 12170/12170 [00:00<?, ?it/s]
+MultiModal: 从配置解析 secondary 模态目录: images_ir
+MultiModal: loaded frame metadata 12170/12170 from /root/rivermind-data/uav_data_v2/metadata/val.json
+MultiModal 使用正常精度计算 | split=val 抽样=50 | 报告=N/A
+MultiModal: 多模态数据完整性检查 - 100.0% (100/100)
+MultiModal: rgb+ir双模态数据集已初始化
+MultiModal: 总样本数=12170, 模态目录='images_ir'
+
+采集 61440 个网格样本，正样本(GT 框内)占比 = 0.007
+
+======================================================================
+融合颈特征「目标存在性」线性可解码性（AUC，0.5=随机）
+======================================================================
+  RGB 半边(融合前)          AUC = 0.9987
+  IR  半边(融合前)          AUC = 0.9718
+  融合输出(融合后)            AUC = 0.9987
+
+判读：
+  IR 半边 AUC 明显 > 0.5 且接近 RGB -> 根因(a) 监督问题；方案 B 有望奏效
+
+  结果已保存: /root/rivermind-data/logs/ir_decode_S6a.json

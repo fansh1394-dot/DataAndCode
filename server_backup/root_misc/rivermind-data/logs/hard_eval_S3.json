@@ -1,0 +1,55 @@
+{
+  "weights": "/root/rivermind-data/MutilModel_3485988898/ResTest/v2_S3_s0/weights/best.pt",
+  "data": "/root/rivermind-data/uav_hard_test/data.yaml",
+  "n_samples": 1036,
+  "imgsz": 640,
+  "batch": 4,
+  "branch_map50_95_ALL": {
+    "rgb": 0.027284033946378704,
+    "ir": 0.3701187899214223,
+    "fuse": 0.02590457836545188,
+    "fuse_ir": 0.36407807734921477
+  },
+  "branch_map50_95_by_group": {
+    "only_ir": {
+      "rgb": 7.010000904975278e-05,
+      "ir": 0.398357005263165,
+      "fuse": 0.0013079413250486561,
+      "fuse_ir": 0.39201579614848453
+    },
+    "only_vis": {
+      "rgb": 0.49482012236484946,
+      "ir": 0.0,
+      "fuse": 0.4718498835531476,
+      "fuse_ir": 0.0
+    }
+  },
+  "group_frame_counts": {
+    "only_ir": 967,
+    "only_vis": 69
+  },
+  "full_stats": {
+    "metrics/rgb/metrics/precision(B)": 0.43841537074952935,
+    "metrics/rgb/metrics/recall(B)": 0.06177606177606178,
+    "metrics/rgb/metrics/mAP50(B)": 0.052764412479336956,
+    "metrics/rgb/metrics/mAP50-95(B)": 0.027284033946378704,
+    "metrics/rgb/fitness": 0.02983207179967453,
+    "metrics/ir/metrics/precision(B)": 0.94091091958473,
+    "metrics/ir/metrics/recall(B)": 0.7384169884169884,
+    "metrics/ir/metrics/mAP50(B)": 0.7716501439205583,
+    "metrics/ir/metrics/mAP50-95(B)": 0.3701187899214223,
+    "metrics/ir/fitness": 0.41027192532133594,
+    "metrics/fuse/metrics/precision(B)": 0.2053514042054532,
+    "metrics/fuse/metrics/recall(B)": 0.06467181467181467,
+    "metrics/fuse/metrics/mAP50(B)": 0.05430794150418126,
+    "metrics/fuse/metrics/mAP50-95(B)": 0.02590457836545188,
+    "metrics/fuse/fitness": 0.02874491467932482,
+    "metrics/fuse_ir/metrics/precision(B)": 0.9402343602955697,
+    "metrics/fuse_ir/metrics/recall(B)": 0.7316602316602316,
+    "metrics/fuse_ir/metrics/mAP50(B)": 0.7615347077751013,
+    "metrics/fuse_ir/metrics/mAP50-95(B)": 0.36407807734921477,
+    "metrics/fuse_ir/fitness": 0.40382374039180347,
+    "metrics/fusion_gain_over_rgb": -0.0013794555809268222,
+    "metrics/fusion_gain_over_ir": -0.3442142115559704
+  }
+}

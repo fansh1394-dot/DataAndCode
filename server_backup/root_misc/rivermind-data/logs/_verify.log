@@ -1,0 +1,38 @@
+/opt/conda/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:73: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/root/rivermind-data/MutilModel_3485988898/ultralytics/nn/mamba/mobilemamba/csms6s.py:90: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+======================================================================
+V1: apply_fusion_rgb_mask 逻辑
+======================================================================
+batch keep=None(zero) 与旧实现逐位一致: True
+batch keep=None(channel_mean) 逐位一致: True
+sample: 保留行=原值 (0,2): True True
+sample: 屏蔽行=全零 (1,3): 0.0 0.0
+sample: IR 半边未动: True
+V1 结束
+
+======================================================================
+V2: 模型级
+======================================================================
+导入完成，开始 load ckpt ...
+ckpt 载入完成: DetectionModel epoch 27
+融合层标记: [(46, True), (48, True), (50, True)]
+输入通道数: 3
+device: cuda:0 x.shape: (4, 3, 640, 640)
+
+scope   p     L46 各样本 RGB 半边 L1                 零值样本数
+----------------------------------------------------------------------
+  >> forward scope=batch p=1.0 (train) ...
+batch   1.0   [0.0, 0.0, 0.0, 0.0]              4/4
+  >> forward scope=batch p=0.0 (train) ...
+batch   0.0   [183514.859, 163736.344, 158959.188, 169247.203]0/4
+  >> forward scope=sample p=0.5 (train) ...
+sample  0.5   [183514.859, 163736.344, 158959.188, 0.0]1/4
+  >> forward scope=sample p=1.0 (train) ...
+sample  1.0   [0.0, 0.0, 0.0, 0.0]              4/4
+  >> forward eval ...
+eval 模式 (p=1.0, sample) 零值样本数 = 0  （不变量要求为 0）
+V2 结束
