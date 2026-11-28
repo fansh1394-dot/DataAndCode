@@ -1,0 +1,15 @@
+{
+  "mode": "joint",
+  "student_size": 640,
+  "training_augmented_view_size": 800,
+  "teacher_size": 800,
+  "teacher_weights": "/3250410011/root/rivermind-fs/DataAndCode/results/yolo26_restest/mdp150_M0_concat_s0/weights/best.pt",
+  "teacher_input": "source images augmented at 800, before student downsampling",
+  "feature_layer": 48,
+  "mask": "small GT neighborhood 1.5x, class match, confidence>=0.25, IoU>=0.5",
+  "kd_weight": 0.25,
+  "kd_warmup_epochs": 10,
+  "assignment": "fuse/fuse_ir only; 0.75*CIoU+0.25*NWD ranking for side<16; native regression",
+  "batch": 16,
+  "seed": 0
+}

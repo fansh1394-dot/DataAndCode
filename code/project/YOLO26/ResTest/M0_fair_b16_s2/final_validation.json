@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-11-24T02:00:25Z",
+  "experiment": {
+    "task": "detect",
+    "args": {
+      "epochs": 150,
+      "batch": 16,
+      "imgsz": 640,
+      "data": "/root/rivermind-fs/mendeley_split/data.yaml",
+      "lr0": 0.01,
+      "optimizer": "auto",
+      "device": "0"
+    }
+  },
+  "model": {
+    "family": "YOLOMM",
+    "task": "detect",
+    "model_class": "DetectionModel",
+    "yaml": "yolo26n-mm-dual-fusion-concat.yaml",
+    "nc": 1,
+    "names": {
+      "0": "UAV"
+    },
+    "channels": 3
+  },
+  "multimodal": {
+    "enabled": true,
+    "mode": "dual",
+    "modality": null,
+    "models": [
+      "rgb",
+      "ir"
+    ],
+    "x_modality": "ir",
+    "x_channels": 3,
+    "modalities": {
+      "rgb": "images",
+      "ir": "images_ir"
+    }
+  },
+  "data": {
+    "data_cfg": "/root/rivermind-fs/mendeley_split/data.yaml",
+    "data_dict": {
+      "path": "/root/rivermind-fs/mendeley_split",
+      "train": "/3250410011/root/rivermind-fs/mendeley_split/images/train",
+      "val": "/3250410011/root/rivermind-fs/mendeley_split/images/val",
+      "test": "/3250410011/root/rivermind-fs/mendeley_split/images/test",
+      "nc": 1,
+      "Xch": 3
+    }
+  },
+  "final_validation": {
+    "checkpoint": {
+      "best": "/3250410011/root/rivermind-fs/DataAndCode/code/project/YOLO26/ResTest/M0_fair_b16_s2/weights/best.pt",
+      "last": "/3250410011/root/rivermind-fs/DataAndCode/code/project/YOLO26/ResTest/M0_fair_b16_s2/weights/last.pt"
+    },
+    "metrics_raw": {
+      "metrics/precision(B)": 0.954974394647851,
+      "metrics/recall(B)": 0.935969868173258,
+      "metrics/mAP50(B)": 0.9823249354865501,
+      "metrics/mAP50-95(B)": 0.7569512742260487,
+      "metrics/rgb/metrics/precision(B)": 0.8736778201561675,
+      "metrics/rgb/metrics/recall(B)": 0.8075495641629403,
+      "metrics/rgb/metrics/mAP50(B)": 0.8503365917465284,
+      "metrics/rgb/metrics/mAP50-95(B)": 0.5708787123536533,
+      "metrics/rgb/fitness": 0.5988245002929409,
+      "metrics/ir/metrics/precision(B)": 0.9378300634093375,
+      "metrics/ir/metrics/recall(B)": 0.8531073446327684,
+      "metrics/ir/metrics/mAP50(B)": 0.9239572835660916,
+      "metrics/ir/metrics/mAP50-95(B)": 0.6440949586401231,
+      "metrics/ir/fitness": 0.6720811911327199,
+      "metrics/fuse/metrics/precision(B)": 0.954974394647851,
+      "metrics/fuse/metrics/recall(B)": 0.935969868173258,
+      "metrics/fuse/metrics/mAP50(B)": 0.9823249354865501,
+      "metrics/fuse/metrics/mAP50-95(B)": 0.7569512742260487,
+      "metrics/fuse/fitness": 0.7794886403520989,
+      "metrics/fuse_ir/metrics/precision(B)": 0.9745410615109679,
+      "metrics/fuse_ir/metrics/recall(B)": 0.937149940659617,
+      "metrics/fuse_ir/metrics/mAP50(B)": 0.9848811440776438,
+      "metrics/fuse_ir/metrics/mAP50-95(B)": 0.7578603862484243,
+      "metrics/fuse_ir/fitness": 0.7805624620313463,
+      "metrics/fusion_gain_over_rgb": 0.1860725618723954,
+      "metrics/fusion_gain_over_ir": 0.11285631558592557,
+      "metrics/subset/rgb/both/metrics/precision(B)": 0.8736778201561675,
+      "metrics/subset/rgb/both/metrics/recall(B)": 0.8075495641629403,
+      "metrics/subset/rgb/both/metrics/mAP50(B)": 0.8503365917465284,
+      "metrics/subset/rgb/both/metrics/mAP50-95(B)": 0.5708787123536533,
+      "metrics/subset/rgb/both/fitness": 0.5988245002929409,
+      "metrics/subset/ir/both/metrics/precision(B)": 0.9378300634093375,
+      "metrics/subset/ir/both/metrics/recall(B)": 0.8531073446327684,
+      "metrics/subset/ir/both/metrics/mAP50(B)": 0.9239572835660916,
+      "metrics/subset/ir/both/metrics/mAP50-95(B)": 0.6440949586401231,
+      "metrics/subset/ir/both/fitness": 0.6720811911327199,
+      "metrics/subset/fuse/both/metrics/precision(B)": 0.954974394647851,
+      "metrics/subset/fuse/both/metrics/recall(B)": 0.935969868173258,
+      "metrics/subset/fuse/both/metrics/mAP50(B)": 0.9823249354865501,
+      "metrics/subset/fuse/both/metrics/mAP50-95(B)": 0.7569512742260487,
+      "metrics/subset/fuse/both/fitness": 0.7794886403520989,
+      "metrics/subset/fuse_ir/both/metrics/precision(B)": 0.9745410615109679,
+      "metrics/subset/fuse_ir/both/metrics/recall(B)": 0.937149940659617,
+      "metrics/subset/fuse_ir/both/metrics/mAP50(B)": 0.9848811440776438,
+      "metrics/subset/fuse_ir/both/metrics/mAP50-95(B)": 0.7578603862484243,
+      "metrics/subset/fuse_ir/both/fitness": 0.7805624620313463,
+      "metrics/fusion_dual_coord_hm": 0.7574055569361053
+    },
+    "metrics_normalized": {
+      "task": "detect",
+      "groups": [
+        {
+          "group": "B",
+          "raw_keys": {
+            "precision": "metrics/subset/fuse_ir/both/metrics/precision(B)",
+            "recall": "metrics/subset/fuse_ir/both/metrics/recall(B)",
+            "map50": "metrics/subset/fuse_ir/both/metrics/mAP50(B)",
+            "map50_95": "metrics/subset/fuse_ir/both/metrics/mAP50-95(B)"
+          },
+          "precision": 0.9745410615109679,
+          "recall": 0.937149940659617,
+          "map50": 0.9848811440776438,
+          "map50_95": 0.7578603862484243
+        }
+      ],
+      "primary_metric": {
+        "name": "map50_95",
+        "group": "B",
+        "value": 0.7578603862484243
+      }
+    }
+  },
+  "summary": {
+    "text": "task=detect; multimodal=dual, x_modality=ir, x_channels=3; primary=B.map50_95=0.7579; groups=[B: P=0.9745, R=0.9371, mAP50=0.9849, mAP50-95=0.7579]"
+  },
+  "integrity": {
+    "missing_fields": [],
+    "warnings": [
+      "per_class metrics not available"
+    ]
+  }
+}
