@@ -1,0 +1,1 @@
+{"status": "passed", "checks": ["actual four-head YOLO26 at 800 on CPU", "end2end prediction BxNx6 contract", "temporary P3 hook removed", "zero-GT distillation is finite zero"], "note": "random model smoke; no pretrained scientific result"}

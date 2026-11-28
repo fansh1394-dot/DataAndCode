@@ -1,0 +1,104 @@
+{
+  "split": "train_only",
+  "images": 4,
+  "augmentation": "none",
+  "summaries": {
+    "branch_criteria/rgb/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/rgb/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse_ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse_ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    }
+  },
+  "scale_v2_scope": "fuse and fuse_ir assignment only; tiny ranking, IoU quality normalization"
+}

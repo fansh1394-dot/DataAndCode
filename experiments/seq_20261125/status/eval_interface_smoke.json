@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks": [
+    "real dataset train-only four-frame loader",
+    "native validator plus COCO area and localization interface"
+  ],
+  "not_a_scientific_result": true
+}

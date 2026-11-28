@@ -1,0 +1,13 @@
+{
+  "server": "10.252.18.70",
+  "port": 30625,
+  "run_root": "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125",
+  "current_model": "M0_seq_b16_s0",
+  "last_completed_csv_epoch": 11,
+  "manifest_sha256": "5410906eb7adfab29a8894db6a73e74946fe5858b17186f083d392b01c78f56e",
+  "start_utc": "2026-11-25T02:12:16Z",
+  "queue_pid": 12026,
+  "train_pid": 12027,
+  "state": "running",
+  "scientific_final_results_available": false
+}

@@ -1,0 +1,36 @@
+{
+  "state": "data_ready_detector_checkpoint_missing",
+  "manifest_sha256": "5e348dbcf2917b7c123ad84572189a56e81d84ef73bfbe2936ee8860dda02904",
+  "stats": {
+    "train": {
+      "videos": 82,
+      "frames": 22902,
+      "bird_videos": 28,
+      "drone_videos": 54
+    },
+    "val": {
+      "videos": 20,
+      "frames": 5888,
+      "bird_videos": 7,
+      "drone_videos": 13
+    },
+    "test": {
+      "videos": 13,
+      "frames": 3250,
+      "bird_videos": 4,
+      "drone_videos": 9
+    }
+  },
+  "not_started": [
+    "T0 single-frame class evidence",
+    "T1 predicted-track vote",
+    "T2 compensated motion",
+    "T3 quality-weighted appearance-motion"
+  ],
+  "requirements": [
+    "frozen bird/drone detector with validation videos absent from its training set",
+    "actual detections and predicted tracking cache",
+    "verified frame timing before per-second motion or per-hour false alarms"
+  ],
+  "ground_truth_trajectories_are_not_end_to_end_evidence": true
+}

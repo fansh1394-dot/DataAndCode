@@ -1,0 +1,28 @@
+{
+  "time_utc": "2026-11-26T10:37:38.921735+00:00",
+  "port": 30411,
+  "stage": "AsyncMild_seq_b16_s1",
+  "last_completed_epoch": 44,
+  "checkpoint_epoch_zero_based": 43,
+  "resume_from_display_epoch": 45,
+  "checkpoint": "/3250410011/root/rivermind-fs/DataAndCode/code/project/YOLO26/ResTest/AsyncMild_seq_b16_s1/weights/last.pt",
+  "optimizer_and_ema_available": true,
+  "successful_stage_sha256_before": {
+    "bbox_flip_smoke.json": "884c104c970f423acc8e660c4735ed187fbb2fcc96b401a217ecba9c2ca89f91",
+    "M0_seq_b16_s1.json": "5dae14ac83bc8610af4a65dbfcdecd9548df8e48bdfc0abd09397ed8a8674ec8",
+    "candidate_decisions.json": "ba188f0eaef4c4defd47092d5f44a97d78f2b0adb4d119bbb29d1914a5226fa9",
+    "eval_M0_seq_b16_s2_val_robust.json": "af15f17ec058d723d990b55c7a18013c98b3f803386b02bd9478171a8ccc9e28",
+    "M0_seq_b16_s0.json": "700e7bb5df4185ce6ca1685abcab151b772e6e42b1e58d3fdd95d4fcc5ab1ce6",
+    "M0_size_assign_diagnostic.json": "a148e063a69880be8f594a256a2fd7cf3a83cc679161fe499e5b8650e14b43f9",
+    "eval_M0_seq_b16_s0_val_robust.json": "99306350a9ee1ead5175aff2cc900bf5cccdc4aa1d7b54125ebc1182e363b011",
+    "ScaleAssignV2_seq_b16_s0.json": "865772b4a22e6d2566ec204cdc1fbaee86d277e7250911bac5d24781191bc9a5",
+    "eval_ScaleAssignV2_seq_b16_s0_val_clean.json": "1112fa8c94fa84ea1dc501f13b611154e2a990938b0bb946bdfbca768d187cea",
+    "M0_seq_b16_s2.json": "e1cd29a4007f2f7dcfd0d0c0a0b78ce222e103365ff7f04dbc26beab92d31e27",
+    "eval_AsyncMild_seq_b16_s0_val_robust.json": "d76676f473b6e0fb5c179f2bc78655312531dc7fd898dd92d508c9bed4da5ca9",
+    "candidate_selection.json": "2a152281e86c96007bd13cf898639866525d503dfbb46abf81adc12e63a95762",
+    "eval_M0_seq_b16_s1_val_robust.json": "55c41b0d0a2c6d8df562bd9e715b80144bd42290cc1a60135a7abceb5797cc7f",
+    "scale_v2_smoke.json": "2ac22d8046fcb5c7ab108640a388f624a29dd02c19c38ea6bbccc92b8de51f8e",
+    "AsyncMild_seq_b16_s0.json": "a89f9bf90add90b8bd251aae6457c55b67cc0a72265b6b6d165d660f4aa583b6"
+  },
+  "gpu_policy": "wait for >=21000 MiB free and <=5 percent utilization in 3 checks; never interrupt other GPU jobs"
+}

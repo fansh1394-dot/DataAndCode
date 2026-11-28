@@ -1,0 +1,15 @@
+{
+  "split": "train diagnostic + val only",
+  "scale_v2": {
+    "run": true,
+    "tiny_training_gt": 32,
+    "zero_positive_fraction": 0.0,
+    "localization_gap_R75_over_R50": 0.7654320987654321
+  },
+  "selective_distill": {
+    "run": false,
+    "teacher": "frozen M0_seq_s0 at 800",
+    "val_tiny_AP_gain_800_vs640": 0.02913382687298305,
+    "requirement": ">=0.01 tiny AP gain and positive overall gain"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "stage": "scale_v2_smoke",
+  "returncode": 0,
+  "command": [
+    "/opt/conda/envs/rivermind/bin/python",
+    "-u",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/smoke_methods.py",
+    "--method",
+    "scale-v2",
+    "--run",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125"
+  ],
+  "end_utc": "2026-11-25T15:49:33Z"
+}

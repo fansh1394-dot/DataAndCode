@@ -1,0 +1,11 @@
+{
+  "stage": "bbox_flip_smoke",
+  "returncode": 0,
+  "command": [
+    "/opt/conda/envs/rivermind/bin/python",
+    "-u",
+    "-c",
+    "import os,sys,json; sys.path.insert(0,os.environ['SEQ_RUN_ROOT']); from seq_data_contract import smoke; print(json.dumps(smoke()))"
+  ],
+  "end_utc": "2026-11-25T10:01:42Z"
+}

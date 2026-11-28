@@ -1,0 +1,65 @@
+{
+  "protocol": "sequence-disjoint-v1",
+  "manifest_sha256": "5410906eb7adfab29a8894db6a73e74946fe5858b17186f083d392b01c78f56e",
+  "training": {
+    "architecture": "YOLO26 concat four-head",
+    "imgsz": 640,
+    "batch": 16,
+    "epochs_max": 150,
+    "patience": 30,
+    "amp": false,
+    "workers": 4,
+    "initialization": "random route A; seeds set before model construction",
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "async_mild": {
+    "p": 0.25,
+    "translation_xy_magnitude_px": [
+      1,
+      2
+    ],
+    "rotate_deg": [
+      -0.5,
+      0.5
+    ],
+    "reference": "RGB fixed; warp IR labels with IR image",
+    "border": 114
+  },
+  "gate_async": {
+    "clean_AP_delta_min": -0.005,
+    "perturbed_AP_mean_delta_min": 0.02,
+    "conditions": "x/y +/-2,4,6,8; rotations +/-1,+/-2 degrees",
+    "each_axis_group_AP_delta_min": -0.005,
+    "axis_groups": [
+      "horizontal",
+      "vertical",
+      "rotation"
+    ]
+  },
+  "gate_scale_and_distill": {
+    "clean_AP_delta_min": -0.005,
+    "tiny_COCO_AP_delta_min": 0.01,
+    "overall_native_AP75_delta_min": 0.0,
+    "fixed_conf025_false_positive_delta_max": 0,
+    "three_seed_paired_positive_min": 2
+  },
+  "distill_trigger": {
+    "val_800_vs640_tiny_AP_delta_min": 0.01,
+    "positive_overall_AP_required": true,
+    "teacher": "M0_seq_b16_s0 best; frozen"
+  },
+  "bootstrap": {
+    "unit": "validation sequence",
+    "draws": 400,
+    "rng_seed": 20261125,
+    "confidence": 0.95
+  },
+  "test_policy": "select using val only; freeze finalist list hash before reading new test model results",
+  "bird_track_state": "real video manifests ready; historical bird/drone detector checkpoint missing",
+  "server_code_commit": "72d4450fca8fb5300c63883cee36b397e40d2b07",
+  "started_utc": "2026-11-25T02:12:16Z"
+}

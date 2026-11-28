@@ -1,0 +1,61 @@
+{
+  "head": "fuse",
+  "buckets": {
+    "all": {
+      "nGT": 552,
+      "AP50-95": 0.6624928775152678,
+      "AP50": 0.939102202956597,
+      "AP75": 0.7590886141544192,
+      "recall@0.25": 0.8858695652173914,
+      "precision@0.25": 0.8763440860215054,
+      "TP50": 489,
+      "FP50": 69
+    },
+    "lt16": {
+      "nGT": 154,
+      "AP50-95": 0.36106534410508007,
+      "AP50": 0.7409535975635391,
+      "AP75": 0.29789533992246253,
+      "recall@0.25": 0.6818181818181818,
+      "precision@0.25": 0.695364238410596,
+      "TP50": 105,
+      "FP50": 46
+    },
+    "b16_32": {
+      "nGT": 128,
+      "AP50-95": 0.6019649013815708,
+      "AP50": 0.9544581629021883,
+      "AP75": 0.708279412529466,
+      "recall@0.25": 0.8984375,
+      "precision@0.25": 0.8914728682170543,
+      "TP50": 115,
+      "FP50": 14
+    },
+    "b32_64": {
+      "nGT": 74,
+      "AP50-95": 0.7514713682368757,
+      "AP50": 0.9933026695526695,
+      "AP75": 0.9388663963487495,
+      "recall@0.25": 1.0,
+      "precision@0.25": 0.925,
+      "TP50": 74,
+      "FP50": 6
+    },
+    "gt64": {
+      "nGT": 196,
+      "AP50-95": 0.8440862028915855,
+      "AP50": 0.9949489795918368,
+      "AP75": 0.99088355159283,
+      "recall@0.25": 0.9948979591836735,
+      "precision@0.25": 0.9848484848484849,
+      "TP50": 195,
+      "FP50": 3
+    }
+  },
+  "background_frames": 66,
+  "background_FP@0.25": 0,
+  "size_definition": "sqrt(GT width*height) in original image pixels, fixed across inference sizes",
+  "matching": "native greedy all-GT IoU matching; other-bucket matches ignored; unmatched predictions area-filtered",
+  "overall_native_mAP50-95": 0.6624928775152678,
+  "overall_AP_difference": 0.0
+}

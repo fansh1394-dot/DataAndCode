@@ -1,0 +1,18 @@
+{
+  "stage": "eval_ScaleAssignV2_seq_b16_s0_val_clean",
+  "returncode": 0,
+  "command": [
+    "/opt/conda/envs/rivermind/bin/python",
+    "-u",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/evaluate.py",
+    "--name",
+    "ScaleAssignV2_seq_b16_s0",
+    "--split",
+    "val",
+    "--mode",
+    "clean",
+    "--run",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125"
+  ],
+  "end_utc": "2026-11-25T21:25:41Z"
+}

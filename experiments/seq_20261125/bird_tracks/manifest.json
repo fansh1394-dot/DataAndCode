@@ -1,0 +1,2110 @@
+{
+  "source": "/root/rivermind-fs/AVID",
+  "seed": 20261125,
+  "protocol": "official_train_video80_20_official_val_heldout_test",
+  "videos": {
+    "train": [
+      {
+        "video_id": "BIRD_00160",
+        "split": "train",
+        "n_frames": 139,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00160",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00160",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00160",
+        "first_file": "000001.jpg",
+        "last_file": "000139.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00261",
+        "split": "train",
+        "n_frames": 310,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00261",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00261",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00261",
+        "first_file": "000001.jpg",
+        "last_file": "000310.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00362",
+        "split": "train",
+        "n_frames": 167,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00362",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00362",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00362",
+        "first_file": "000001.jpg",
+        "last_file": "000303.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00463",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00463",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00463",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00463",
+        "first_file": "000001.jpg",
+        "last_file": "000315.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00665",
+        "split": "train",
+        "n_frames": 213,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00665",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00665",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00665",
+        "first_file": "000001.jpg",
+        "last_file": "000256.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00968",
+        "split": "train",
+        "n_frames": 325,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00968",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00968",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00968",
+        "first_file": "000001.jpg",
+        "last_file": "000325.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01069",
+        "split": "train",
+        "n_frames": 210,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01069",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01069",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01069",
+        "first_file": "000001.jpg",
+        "last_file": "000210.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01170",
+        "split": "train",
+        "n_frames": 318,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01170",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01170",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01170",
+        "first_file": "000001.jpg",
+        "last_file": "000318.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01271",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01271",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01271",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01271",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01372",
+        "split": "train",
+        "n_frames": 322,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01372",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01372",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01372",
+        "first_file": "000001.jpg",
+        "last_file": "000322.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01574",
+        "split": "train",
+        "n_frames": 329,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01574",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01574",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01574",
+        "first_file": "000001.jpg",
+        "last_file": "000329.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01675",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01675",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01675",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01675",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01776",
+        "split": "train",
+        "n_frames": 306,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01776",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01776",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01776",
+        "first_file": "000001.jpg",
+        "last_file": "000306.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01877",
+        "split": "train",
+        "n_frames": 304,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01877",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01877",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01877",
+        "first_file": "000001.jpg",
+        "last_file": "000304.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01978",
+        "split": "train",
+        "n_frames": 316,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01978",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01978",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01978",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02180",
+        "split": "train",
+        "n_frames": 323,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02180",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02180",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02180",
+        "first_file": "000001.jpg",
+        "last_file": "000323.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02281",
+        "split": "train",
+        "n_frames": 323,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02281",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02281",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02281",
+        "first_file": "000001.jpg",
+        "last_file": "000323.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02584",
+        "split": "train",
+        "n_frames": 319,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02584",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02584",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02584",
+        "first_file": "000001.jpg",
+        "last_file": "000319.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02685",
+        "split": "train",
+        "n_frames": 267,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02685",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02685",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02685",
+        "first_file": "000001.jpg",
+        "last_file": "000314.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02786",
+        "split": "train",
+        "n_frames": 318,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02786",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02786",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02786",
+        "first_file": "000001.jpg",
+        "last_file": "000318.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02887",
+        "split": "train",
+        "n_frames": 318,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02887",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02887",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02887",
+        "first_file": "000001.jpg",
+        "last_file": "000318.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02988",
+        "split": "train",
+        "n_frames": 254,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02988",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02988",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02988",
+        "first_file": "000001.jpg",
+        "last_file": "000300.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03190",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03190",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03190",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03190",
+        "first_file": "000001.jpg",
+        "last_file": "000312.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03291",
+        "split": "train",
+        "n_frames": 326,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03291",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03291",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03291",
+        "first_file": "000001.jpg",
+        "last_file": "000326.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03392",
+        "split": "train",
+        "n_frames": 318,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03392",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03392",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03392",
+        "first_file": "000001.jpg",
+        "last_file": "000318.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03493",
+        "split": "train",
+        "n_frames": 308,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03493",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03493",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03493",
+        "first_file": "000001.jpg",
+        "last_file": "000319.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03594",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03594",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03594",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03594",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03695",
+        "split": "train",
+        "n_frames": 329,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03695",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03695",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03695",
+        "first_file": "000001.jpg",
+        "last_file": "000329.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_001111",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_001111",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_001111",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_001111",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_002112",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_002112",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_002112",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_002112",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_003113",
+        "split": "train",
+        "n_frames": 313,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_003113",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_003113",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_003113",
+        "first_file": "000001.jpg",
+        "last_file": "000313.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_004114",
+        "split": "train",
+        "n_frames": 303,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_004114",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_004114",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_004114",
+        "first_file": "000001.jpg",
+        "last_file": "000303.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_005115",
+        "split": "train",
+        "n_frames": 305,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_005115",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_005115",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_005115",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_006116",
+        "split": "train",
+        "n_frames": 307,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_006116",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_006116",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_006116",
+        "first_file": "000001.jpg",
+        "last_file": "000307.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_007117",
+        "split": "train",
+        "n_frames": 224,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_007117",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_007117",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_007117",
+        "first_file": "000001.jpg",
+        "last_file": "000302.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_008118",
+        "split": "train",
+        "n_frames": 150,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_008118",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_008118",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_008118",
+        "first_file": "000001.jpg",
+        "last_file": "000150.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_012122",
+        "split": "train",
+        "n_frames": 320,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_012122",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_012122",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_012122",
+        "first_file": "000001.jpg",
+        "last_file": "000320.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_013123",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_013123",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_013123",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_013123",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_014124",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_014124",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_014124",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_014124",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_015125",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_015125",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_015125",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_015125",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_016126",
+        "split": "train",
+        "n_frames": 310,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_016126",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_016126",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_016126",
+        "first_file": "000001.jpg",
+        "last_file": "000310.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_017127",
+        "split": "train",
+        "n_frames": 328,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_017127",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_017127",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_017127",
+        "first_file": "000001.jpg",
+        "last_file": "000328.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_018128",
+        "split": "train",
+        "n_frames": 292,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_018128",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_018128",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_018128",
+        "first_file": "000001.jpg",
+        "last_file": "000302.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_019129",
+        "split": "train",
+        "n_frames": 50,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_019129",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_019129",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_019129",
+        "first_file": "000001.jpg",
+        "last_file": "000050.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_021131",
+        "split": "train",
+        "n_frames": 309,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_021131",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_021131",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_021131",
+        "first_file": "000001.jpg",
+        "last_file": "000309.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_022132",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_022132",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_022132",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_022132",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_023133",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_023133",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_023133",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_023133",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_025135",
+        "split": "train",
+        "n_frames": 205,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_025135",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_025135",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_025135",
+        "first_file": "000101.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_029139",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_029139",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_029139",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_029139",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_032142",
+        "split": "train",
+        "n_frames": 124,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_032142",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_032142",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_032142",
+        "first_file": "000101.jpg",
+        "last_file": "000224.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_034144",
+        "split": "train",
+        "n_frames": 300,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_034144",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_034144",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_034144",
+        "first_file": "000001.jpg",
+        "last_file": "000300.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_038148",
+        "split": "train",
+        "n_frames": 130,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_038148",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_038148",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_038148",
+        "first_file": "000001.jpg",
+        "last_file": "000130.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_040150",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_040150",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_040150",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_040150",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_041151",
+        "split": "train",
+        "n_frames": 78,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_041151",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_041151",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_041151",
+        "first_file": "000250.jpg",
+        "last_file": "000327.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_042152",
+        "split": "train",
+        "n_frames": 303,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_042152",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_042152",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_042152",
+        "first_file": "000001.jpg",
+        "last_file": "000303.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_044154",
+        "split": "train",
+        "n_frames": 312,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_044154",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_044154",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_044154",
+        "first_file": "000001.jpg",
+        "last_file": "000312.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_045155",
+        "split": "train",
+        "n_frames": 323,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_045155",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_045155",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_045155",
+        "first_file": "000001.jpg",
+        "last_file": "000323.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_047157",
+        "split": "train",
+        "n_frames": 100,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_047157",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_047157",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_047157",
+        "first_file": "000001.jpg",
+        "last_file": "000100.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_048158",
+        "split": "train",
+        "n_frames": 154,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_048158",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_048158",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_048158",
+        "first_file": "000170.jpg",
+        "last_file": "000323.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_049159",
+        "split": "train",
+        "n_frames": 100,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_049159",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_049159",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_049159",
+        "first_file": "000001.jpg",
+        "last_file": "000100.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_051161",
+        "split": "train",
+        "n_frames": 309,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_051161",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_051161",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_051161",
+        "first_file": "000001.jpg",
+        "last_file": "000309.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_053163",
+        "split": "train",
+        "n_frames": 170,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_053163",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_053163",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_053163",
+        "first_file": "000001.jpg",
+        "last_file": "000170.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_054164",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_054164",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_054164",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_054164",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_055165",
+        "split": "train",
+        "n_frames": 301,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_055165",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_055165",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_055165",
+        "first_file": "000001.jpg",
+        "last_file": "000301.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_056166",
+        "split": "train",
+        "n_frames": 305,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_056166",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_056166",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_056166",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_057167",
+        "split": "train",
+        "n_frames": 329,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_057167",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_057167",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_057167",
+        "first_file": "000001.jpg",
+        "last_file": "000329.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_058168",
+        "split": "train",
+        "n_frames": 305,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_058168",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_058168",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_058168",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_059169",
+        "split": "train",
+        "n_frames": 329,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_059169",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_059169",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_059169",
+        "first_file": "000001.jpg",
+        "last_file": "000329.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_060170",
+        "split": "train",
+        "n_frames": 308,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_060170",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_060170",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_060170",
+        "first_file": "000001.jpg",
+        "last_file": "000308.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_061171",
+        "split": "train",
+        "n_frames": 308,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_061171",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_061171",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_061171",
+        "first_file": "000001.jpg",
+        "last_file": "000308.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_062172",
+        "split": "train",
+        "n_frames": 315,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_062172",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_062172",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_062172",
+        "first_file": "000001.jpg",
+        "last_file": "000315.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_064174",
+        "split": "train",
+        "n_frames": 316,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_064174",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_064174",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_064174",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_065175",
+        "split": "train",
+        "n_frames": 321,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_065175",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_065175",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_065175",
+        "first_file": "000001.jpg",
+        "last_file": "000321.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_069179",
+        "split": "train",
+        "n_frames": 316,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_069179",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_069179",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_069179",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_070180",
+        "split": "train",
+        "n_frames": 305,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_070180",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_070180",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_070180",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_071181",
+        "split": "train",
+        "n_frames": 315,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_071181",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_071181",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_071181",
+        "first_file": "000001.jpg",
+        "last_file": "000315.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_072182",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_072182",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_072182",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_072182",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_073183",
+        "split": "train",
+        "n_frames": 120,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_073183",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_073183",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_073183",
+        "first_file": "000001.jpg",
+        "last_file": "000120.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_074184",
+        "split": "train",
+        "n_frames": 316,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_074184",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_074184",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_074184",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_075185",
+        "split": "train",
+        "n_frames": 315,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_075185",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_075185",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_075185",
+        "first_file": "000001.jpg",
+        "last_file": "000315.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_076186",
+        "split": "train",
+        "n_frames": 306,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_076186",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_076186",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_076186",
+        "first_file": "000001.jpg",
+        "last_file": "000306.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_080190",
+        "split": "train",
+        "n_frames": 300,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "train",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_080190",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_080190",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_080190",
+        "first_file": "000001.jpg",
+        "last_file": "000300.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      }
+    ],
+    "val": [
+      {
+        "video_id": "BIRD_00766",
+        "split": "train",
+        "n_frames": 307,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00766",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00766",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00766",
+        "first_file": "000001.jpg",
+        "last_file": "000307.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_00867",
+        "split": "train",
+        "n_frames": 321,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_00867",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_00867",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_00867",
+        "first_file": "000001.jpg",
+        "last_file": "000321.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_01473",
+        "split": "train",
+        "n_frames": 296,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_01473",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_01473",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_01473",
+        "first_file": "000001.jpg",
+        "last_file": "000329.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02079",
+        "split": "train",
+        "n_frames": 327,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02079",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02079",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02079",
+        "first_file": "000001.jpg",
+        "last_file": "000327.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02382",
+        "split": "train",
+        "n_frames": 327,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02382",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02382",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02382",
+        "first_file": "000001.jpg",
+        "last_file": "000327.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_02483",
+        "split": "train",
+        "n_frames": 309,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_02483",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_02483",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_02483",
+        "first_file": "000001.jpg",
+        "last_file": "000313.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_03089",
+        "split": "train",
+        "n_frames": 327,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/BIRD_03089",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/BIRD_03089",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/BIRD_03089",
+        "first_file": "000001.jpg",
+        "last_file": "000327.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_026136",
+        "split": "train",
+        "n_frames": 150,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_026136",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_026136",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_026136",
+        "first_file": "000001.jpg",
+        "last_file": "000250.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_027137",
+        "split": "train",
+        "n_frames": 307,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_027137",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_027137",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_027137",
+        "first_file": "000001.jpg",
+        "last_file": "000307.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_030140",
+        "split": "train",
+        "n_frames": 322,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_030140",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_030140",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_030140",
+        "first_file": "000001.jpg",
+        "last_file": "000322.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_036146",
+        "split": "train",
+        "n_frames": 202,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_036146",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_036146",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_036146",
+        "first_file": "000001.jpg",
+        "last_file": "000302.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_037147",
+        "split": "train",
+        "n_frames": 300,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_037147",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_037147",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_037147",
+        "first_file": "000001.jpg",
+        "last_file": "000300.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_043153",
+        "split": "train",
+        "n_frames": 305,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_043153",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_043153",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_043153",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_063173",
+        "split": "train",
+        "n_frames": 199,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_063173",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_063173",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_063173",
+        "first_file": "000001.jpg",
+        "last_file": "000199.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_066176",
+        "split": "train",
+        "n_frames": 326,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_066176",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_066176",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_066176",
+        "first_file": "000001.jpg",
+        "last_file": "000326.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_067177",
+        "split": "train",
+        "n_frames": 325,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_067177",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_067177",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_067177",
+        "first_file": "000001.jpg",
+        "last_file": "000325.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_068178",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_068178",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_068178",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_068178",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_077187",
+        "split": "train",
+        "n_frames": 316,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_077187",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_077187",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_077187",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_078188",
+        "split": "train",
+        "n_frames": 300,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_078188",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_078188",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_078188",
+        "first_file": "000001.jpg",
+        "last_file": "000300.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_079189",
+        "split": "train",
+        "n_frames": 311,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "val",
+        "official_split": "train",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/train/DRONE_079189",
+        "ir": "/root/rivermind-fs/AVID/images/ir/train/DRONE_079189",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/train/DRONE_079189",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      }
+    ],
+    "test": [
+      {
+        "video_id": "BIRD_03897",
+        "split": "val",
+        "n_frames": 289,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/BIRD_03897",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/BIRD_03897",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/BIRD_03897",
+        "first_file": "000001.jpg",
+        "last_file": "000327.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_041100",
+        "split": "val",
+        "n_frames": 267,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/BIRD_041100",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/BIRD_041100",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/BIRD_041100",
+        "first_file": "000001.jpg",
+        "last_file": "000305.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_042101",
+        "split": "val",
+        "n_frames": 265,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/BIRD_042101",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/BIRD_042101",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/BIRD_042101",
+        "first_file": "000001.jpg",
+        "last_file": "000306.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "BIRD_044103",
+        "split": "val",
+        "n_frames": 283,
+        "classes_present": [
+          "bird"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/BIRD_044103",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/BIRD_044103",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/BIRD_044103",
+        "first_file": "000001.jpg",
+        "last_file": "000321.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_083193",
+        "split": "val",
+        "n_frames": 248,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_083193",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_083193",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_083193",
+        "first_file": "000001.jpg",
+        "last_file": "000304.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_085195",
+        "split": "val",
+        "n_frames": 277,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_085195",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_085195",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_085195",
+        "first_file": "000001.jpg",
+        "last_file": "000316.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_086196",
+        "split": "val",
+        "n_frames": 273,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_086196",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_086196",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_086196",
+        "first_file": "000001.jpg",
+        "last_file": "000312.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_087197",
+        "split": "val",
+        "n_frames": 266,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_087197",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_087197",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_087197",
+        "first_file": "000001.jpg",
+        "last_file": "000311.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_088198",
+        "split": "val",
+        "n_frames": 232,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_088198",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_088198",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_088198",
+        "first_file": "000001.jpg",
+        "last_file": "000284.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_089199",
+        "split": "val",
+        "n_frames": 198,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_089199",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_089199",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_089199",
+        "first_file": "000050.jpg",
+        "last_file": "000325.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_094204",
+        "split": "val",
+        "n_frames": 188,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_094204",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_094204",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_094204",
+        "first_file": "000002.jpg",
+        "last_file": "000320.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_095205",
+        "split": "val",
+        "n_frames": 261,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_095205",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_095205",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_095205",
+        "first_file": "000001.jpg",
+        "last_file": "000312.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      },
+      {
+        "video_id": "DRONE_096206",
+        "split": "val",
+        "n_frames": 203,
+        "classes_present": [
+          "drone"
+        ],
+        "role": "test",
+        "official_split": "val",
+        "rgb": "/root/rivermind-fs/AVID/images/rgb/val/DRONE_096206",
+        "ir": "/root/rivermind-fs/AVID/images/ir/val/DRONE_096206",
+        "labels_rgb": "/root/rivermind-fs/AVID/labels/val/DRONE_096206",
+        "first_file": "000001.jpg",
+        "last_file": "000325.jpg",
+        "ir_labels": null,
+        "synthetic": false,
+        "frame_time_seconds": null
+      }
+    ]
+  },
+  "stats": {
+    "train": {
+      "videos": 82,
+      "frames": 22902,
+      "bird_videos": 28,
+      "drone_videos": 54
+    },
+    "val": {
+      "videos": 20,
+      "frames": 5888,
+      "bird_videos": 7,
+      "drone_videos": 13
+    },
+    "test": {
+      "videos": 13,
+      "frames": 3250,
+      "bird_videos": 4,
+      "drone_videos": 9
+    }
+  },
+  "known_limits": [
+    "no independent IR boxes",
+    "weak alignment",
+    "no real bird-drone cooccurrence/background-only guarantee",
+    "physical seconds unavailable until fps verified"
+  ],
+  "sha256": "5e348dbcf2917b7c123ad84572189a56e81d84ef73bfbe2936ee8860dda02904"
+}

@@ -1,0 +1,296 @@
+{
+  "split": "train_only",
+  "images": 128,
+  "augmentation": "none",
+  "summaries": {
+    "branch_criteria/rgb/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 10.0,
+      "level_positive_sums": [
+        6,
+        24,
+        2
+      ]
+    },
+    "branch_criteria/rgb/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 8.59375,
+      "level_positive_sums": [
+        31,
+        1,
+        0
+      ]
+    },
+    "branch_criteria/rgb/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.0625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/rgb/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 7.0,
+      "level_positive_sums": [
+        7,
+        23,
+        2
+      ]
+    },
+    "branch_criteria_o2o/rgb/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 6.8125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/rgb/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.0625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/ir/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 10.0,
+      "level_positive_sums": [
+        6,
+        24,
+        2
+      ]
+    },
+    "branch_criteria/ir/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 8.5625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/ir/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.0625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/ir/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 7.0,
+      "level_positive_sums": [
+        6,
+        24,
+        2
+      ]
+    },
+    "branch_criteria_o2o/ir/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 6.8125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/ir/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.0625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 10.0,
+      "level_positive_sums": [
+        7,
+        23,
+        2
+      ]
+    },
+    "branch_criteria/fuse/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 8.59375,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.03125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 7.0,
+      "level_positive_sums": [
+        7,
+        23,
+        2
+      ]
+    },
+    "branch_criteria_o2o/fuse/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 6.8125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.03125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse_ir/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 10.0,
+      "level_positive_sums": [
+        7,
+        23,
+        2
+      ]
+    },
+    "branch_criteria/fuse_ir/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 8.59375,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse_ir/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.03125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse_ir/ge32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 332.28125,
+      "before_stal_mean": 7.0,
+      "level_positive_sums": [
+        7,
+        23,
+        2
+      ]
+    },
+    "branch_criteria_o2o/fuse_ir/16to32": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 10.53125,
+      "before_stal_mean": 6.8125,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse_ir/lt16": {
+      "gt": 32,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.0625,
+      "before_stal_mean": 4.0625,
+      "level_positive_sums": [
+        32,
+        0,
+        0
+      ]
+    }
+  },
+  "scale_v2_scope": "fuse and fuse_ir assignment only; tiny ranking, IoU quality normalization"
+}

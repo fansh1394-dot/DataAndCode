@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "method": "all",
+  "checks": [
+    "rgb_fixed_ir_image_and_label_same_translation",
+    "coco_area_ignore_preserves_correct_large_predictions",
+    "large_unchanged_tiny_rank_changed_quality_true_iou",
+    "reliable_p3_foreground_gradients_only_frozen_teacher"
+  ]
+}

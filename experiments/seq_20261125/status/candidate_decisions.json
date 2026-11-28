@@ -1,0 +1,14 @@
+{
+  "stage": "candidate_decisions",
+  "returncode": 0,
+  "command": [
+    "/opt/conda/envs/rivermind/bin/python",
+    "-u",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/decide.py",
+    "--phase",
+    "diagnose",
+    "--run",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125"
+  ],
+  "end_utc": "2026-11-25T15:49:29Z"
+}

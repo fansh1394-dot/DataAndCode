@@ -296,7 +296,7 @@ def main() -> int:
         loader = build_dataloader(dataset, batch=args.batch, workers=args.workers, shuffle=False, rank=-1)
         print(f"[eval_split] dual loader: split={vargs['split']} path={data.get(vargs['split'])} n={len(dataset)}")
 
-        device = torch.device(f"cuda:{args.device}" if torch.cuda.is_available() else "cpu")
+        device = torch.device("cpu" if args.device == "cpu" or not torch.cuda.is_available() else f"cuda:{args.device}")
         net = net.to(device).float().eval()
 
         validator = V(dataloader=loader, args=vargs)

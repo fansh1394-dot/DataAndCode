@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "real YOLO26 four-head forward/backward with tiny-ranking criterion",
+    "checkpoint round-trip retains loadable assigner class",
+    "no persistent temporary activation hooks"
+  ],
+  "loss_items": [
+    3.170001745223999,
+    2.431779623031616,
+    0.0,
+    2.968532085418701,
+    3.1474504470825195,
+    0.0,
+    2.8165805339813232,
+    2.1459927558898926,
+    0.0,
+    2.8309035301208496,
+    1.7228018045425415,
+    0.0
+  ]
+}

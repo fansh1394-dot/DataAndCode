@@ -1,0 +1,12 @@
+
+COMMAND ["/opt/conda/envs/rivermind/bin/python", "-u", "-c", "import os,sys,json; sys.path.insert(0,os.environ['SEQ_RUN_ROOT']); from seq_data_contract import smoke; print(json.dumps(smoke()))"]
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:74: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, u, delta, A, B, C, D=None, delta_bias=None, delta_softplus=False, oflex=True, backend=None):
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:91: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/albumentations/__init__.py:24: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.24). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+[seq-v1] bbox-only paired-label flip installed; polygon/keypoint paths preserved
+{"status": "passed", "checks": ["horizontal bbox-only flip RGB and IR", "IR-only warp retains bbox-only IR annotations"]}

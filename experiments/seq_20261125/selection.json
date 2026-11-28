@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "AP": 0.6749741739411046,
+    "tiny_AP": 0.3084309599119962,
+    "AP75": 0.7849999014117263,
+    "FP": 92,
+    "robust_mean": 0.5618818395072813,
+    "robust_x": 0.5860807973635218,
+    "robust_y": 0.5311120138814847,
+    "robust_rotate": 0.5750235750463946
+  },
+  "gates": {
+    "AsyncMild": {
+      "pass": true,
+      "clean_delta": 0.012328388038175486,
+      "robust_delta": 0.03458351117873071,
+      "robust_x_delta": 0.022282814397227457,
+      "robust_y_delta": 0.0460179765641775,
+      "robust_rotate_delta": 0.03631597397084274
+    },
+    "ScaleAssignV2": {
+      "pass": false,
+      "clean_delta": 0.0018810067826050547,
+      "tiny_delta": 0.03476035745624817,
+      "AP75_delta": -0.007749760661849625,
+      "FP_delta": -6
+    }
+  },
+  "confirm": [
+    {
+      "prefix": "AsyncMild_seq",
+      "method": "baseline",
+      "async": true
+    }
+  ],
+  "run_joint": false
+}

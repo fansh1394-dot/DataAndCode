@@ -1,0 +1,3 @@
+
+COMMAND ["/opt/conda/envs/rivermind/bin/python", "-u", "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/decide.py", "--phase", "select", "--run", "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125"]
+DECISION_PHASE_COMPLETE select

@@ -127,7 +127,7 @@ DEFAULTS = {
     "scale": "n",
 
     # 数据（服务器路径）—— 原值 /root/autodl-tmp/uav_data/data.yaml 是旧机的过时路径
-    "data": "/root/rivermind-data/uav_data_v2/data.yaml",
+    "data": "/root/rivermind-fs/mendeley_split/data.yaml",
 
     # 完整训练超参（RTX 4090 24G 调优，详见下方说明）
     "epochs": 150,          # 冒烟测试是 2；单类别 2.8 万训练对，150 足够收敛
@@ -1268,6 +1268,17 @@ def main() -> int:
     print("\n" + "=" * 72)
     print("开始训练")
     print("=" * 72)
+    if args.resume:
+        def restore_progressive_loss(trainer):
+            current = trainer.model.module if hasattr(trainer.model, "module") else trainer.model
+            if getattr(current, "criterion", None) is None:
+                current.criterion = current.init_criterion()
+            criterion = current.criterion
+            if getattr(criterion, "prog_loss", False) and trainer.start_epoch:
+                criterion.updates = trainer.start_epoch - 1
+                criterion.update()
+                print(f"[resume] ProgLoss restored: epoch={trainer.start_epoch}, o2m={criterion.o2m:.6f}")
+        model.add_callback("on_train_start", restore_progressive_loss)
     model.train(**train_kwargs)
 
     out_dir = PROJ / cfg["project"] / cfg["name"]

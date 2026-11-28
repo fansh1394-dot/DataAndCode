@@ -13,6 +13,7 @@
 ===========================  ==========================================
 `--config`                    只能是 `V26_CONFIGS` 里的别名，或路径中
                               含 `/yolo26/` 的 YAML；否则直接退出 2
+`--data`                      默认使用共享存储上的 Mendeley 对齐数据
 `--project`                   强制为 `YOLO26/ResTest`，不接受覆盖
 `--single-modal` / 双模态      必须与配置自洽（单头 yaml ↔ 单模态）
 `--label-from`                单模态 RGB 默认 `vis`，IR 默认 `ir`，
@@ -33,6 +34,7 @@ import sys
 from pathlib import Path
 
 PROJ = Path(__file__).resolve().parent
+DEFAULT_DATA = "/root/rivermind-fs/mendeley_split/data.yaml"
 
 #: YOLO26 允许的配置别名（白名单；不在表内一律拒绝）
 V26_CONFIGS = {
@@ -72,6 +74,9 @@ def main() -> int:
             if a.startswith(flag + "="):
                 return a.split("=", 1)[1]
         return None
+
+    if _get("--data") is None:
+        argv += ["--data", DEFAULT_DATA]
 
     config = _get("--config")
     if not config:

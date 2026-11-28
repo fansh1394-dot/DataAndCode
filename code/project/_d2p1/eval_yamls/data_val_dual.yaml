@@ -1,0 +1,20 @@
+path: /root/rivermind-fs/mendeley_seq_v1
+train: images/train
+val: images/val
+test: images/test
+modality:
+  rgb: images
+  ir: images_ir
+modality_used:
+- rgb
+- ir
+labels:
+  rgb: labels
+  ir: labels_ir
+frame_metadata: metadata
+pair_policy: any
+channels: 3
+Xch: 3
+nc: 1
+names:
+  0: UAV

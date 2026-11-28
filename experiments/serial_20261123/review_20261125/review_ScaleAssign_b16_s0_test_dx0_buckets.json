@@ -1,0 +1,50 @@
+{
+  "branch": "fuse",
+  "size_space": "equivalent_side_sqrt_wh_at_640",
+  "conf": 0.25,
+  "AP75_fuse": 0.8678488992007403,
+  "buckets": {
+    "all": {
+      "gt": 552,
+      "hit_iou50_conf025": 528,
+      "hit_iou75_conf025": 469,
+      "recall_iou50_conf025": 0.9565217391304348,
+      "recall_iou75_conf025": 0.8496376811594203
+    },
+    "lt8": {
+      "gt": 11,
+      "hit_iou50_conf025": 10,
+      "hit_iou75_conf025": 3,
+      "recall_iou50_conf025": 0.9090909090909091,
+      "recall_iou75_conf025": 0.2727272727272727
+    },
+    "8to16": {
+      "gt": 135,
+      "hit_iou50_conf025": 120,
+      "hit_iou75_conf025": 85,
+      "recall_iou50_conf025": 0.8888888888888888,
+      "recall_iou75_conf025": 0.6296296296296297
+    },
+    "lt16": {
+      "gt": 146,
+      "hit_iou50_conf025": 130,
+      "hit_iou75_conf025": 88,
+      "recall_iou50_conf025": 0.8904109589041096,
+      "recall_iou75_conf025": 0.6027397260273972
+    },
+    "16to32": {
+      "gt": 127,
+      "hit_iou50_conf025": 120,
+      "hit_iou75_conf025": 113,
+      "recall_iou50_conf025": 0.9448818897637795,
+      "recall_iou75_conf025": 0.889763779527559
+    },
+    "ge32": {
+      "gt": 279,
+      "hit_iou50_conf025": 278,
+      "hit_iou75_conf025": 268,
+      "recall_iou50_conf025": 0.996415770609319,
+      "recall_iou75_conf025": 0.9605734767025089
+    }
+  }
+}

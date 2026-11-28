@@ -1,0 +1,13 @@
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:74: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, u, delta, A, B, C, D=None, delta_bias=None, delta_softplus=False, oflex=True, backend=None):
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:91: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/albumentations/__init__.py:24: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.24). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+Overriding model.yaml nc=80 with nc=1
+融合颈 RGB 屏蔽：识别到融合节点层 [46, 49, 52]（46:Concat,49:Concat,52:Concat；RGB 半边通道数 [64, 128, 256]）
+DualHeadDetectionLoss: nc=1, branches=['rgb', 'ir', 'fuse', 'fuse_ir'], weights={'rgb': 1.0, 'ir': 1.0, 'fuse': 1.0, 'fuse_ir': 1.0}, cls=bce, box=ciou, assign_metric=iou, end2end=True, prog_loss=True
+DualHeadFusionCriterion: dfs_weight=0.0, mode=cls, consist_weight=0.0, fuse_ir_consist_weight=0.0, fuse_ir_distill_weight=0.0, gate_reg_weight=0.0, gate_reg_target=0.15, fuse_ir_label_always=False
+REAL_800_TEACHER_CONTRACT_OK

@@ -1,0 +1,129 @@
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:74: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, u, delta, A, B, C, D=None, delta_bias=None, delta_softplus=False, oflex=True, backend=None):
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:91: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/albumentations/__init__.py:24: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.24). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+验证-从modality_used配置读取模态组合: ['rgb', 'ir']
+多模态验证配置解析完成 - 模态: ['rgb', 'ir']
+构建多模态验证数据集 - 模式: val, 路径: /3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/status/diagnostic_smoke_train4.txt, 模态: ['rgb', 'ir']
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1024.7±457.1 MB/s, size: 196.8 KB)
+[34m[1mval: [0mScanning /root/rivermind-fs/mendeley_seq_v1/labels/train...:   0%|          | 0/4 [00:00<?, ?it/s][34m[1mval: [0mScanning /root/rivermind-fs/mendeley_seq_v1/labels/train... 4 images, 0 backgrounds, 0 corrupt: 100%|██████████| 4/4 [00:00<00:00, 1333.85it/s]
+[34m[1mval: [0mNew cache created: /root/rivermind-fs/mendeley_seq_v1/labels/train.cache
+[34m[1mval: [0mScanning IR labels...: |          | 0/? [00:00<?, ?it/s][34m[1mval: [0mScanning IR labels...: |          | 4/? [00:00<00:00, 15128.24it/s]
+[34m[1mval: [0mIR labels: 4 images, 0 backgrounds/empty, dir=labels_ir
+[34m[1mval: [0mNew cache created: /root/rivermind-fs/mendeley_seq_v1/labels_ir/train.cache_ir
+MultiModal: loaded frame metadata 4/4 from /root/rivermind-fs/mendeley_seq_v1/metadata/train.json
+MultiModal 使用正常精度计算 | split=train 抽样=4 | 报告=N/A
+MultiModal: 多模态数据完整性检查 - 100.0% (4/4)
+MultiModal: rgb+ir双模态数据集已初始化
+MultiModal: 总样本数=4, 模态目录='images_ir'
+DualHeadDetectionLoss: nc=1, branches=['rgb', 'ir', 'fuse', 'fuse_ir'], weights={'rgb': 1.0, 'ir': 1.0, 'fuse': 1.0, 'fuse_ir': 1.0}, cls=bce, box=ciou, assign_metric=iou, end2end=True, prog_loss=True
+DualHeadFusionCriterion: dfs_weight=0.0, mode=cls, consist_weight=0.0, fuse_ir_consist_weight=0.0, fuse_ir_distill_weight=0.0, gate_reg_weight=0.0, gate_reg_target=0.15, fuse_ir_label_always=False
+[L_alpha] weight=0.05 gates=0 has_shift=False batch_keys=['batch_idx', 'batch_idx_ir', 'bboxes', 'bboxes_ir', 'cls', 'cls_ir', 'frame_index', 'frame_kind', 'frame_sequence', 'im_file', 'img', 'ori_shape', 'precision_contract', 'precision_mode', 'precision_report_path', 'ratio_pad', 'resized_shape', 'valid_ir', 'valid_rgb']
+{
+  "split": "train_only",
+  "images": 4,
+  "augmentation": "none",
+  "summaries": {
+    "branch_criteria/rgb/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/rgb/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria/fuse_ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    },
+    "branch_criteria_o2o/fuse_ir/lt16": {
+      "gt": 4,
+      "zero_positive_fraction": 0.0,
+      "positive_mean": 1.0,
+      "candidate_mean": 4.5,
+      "before_stal_mean": 4.5,
+      "level_positive_sums": [
+        4,
+        0,
+        0
+      ]
+    }
+  },
+  "scale_v2_scope": "fuse and fuse_ir assignment only; tiny ranking, IoU quality normalization"
+}

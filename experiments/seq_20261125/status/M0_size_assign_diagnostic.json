@@ -1,0 +1,12 @@
+{
+  "stage": "M0_size_assign_diagnostic",
+  "returncode": 0,
+  "command": [
+    "/opt/conda/envs/rivermind/bin/python",
+    "-u",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/diagnose.py",
+    "--run",
+    "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125"
+  ],
+  "end_utc": "2026-11-25T15:49:29Z"
+}

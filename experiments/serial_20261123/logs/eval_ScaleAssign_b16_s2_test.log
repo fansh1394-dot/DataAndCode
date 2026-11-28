@@ -1,0 +1,97 @@
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:74: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, u, delta, A, B, C, D=None, delta_bias=None, delta_softplus=False, oflex=True, backend=None):
+/3250410011/root/rivermind-fs/DataAndCode/code/project/ultralytics/nn/mamba/mobilemamba/csms6s.py:91: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/opt/conda/envs/rivermind/lib/python3.10/site-packages/albumentations/__init__.py:24: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.24). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+[eval_split] 派生 yaml: /3250410011/root/rivermind-fs/DataAndCode/code/project/_d2p1/eval_yamls/data_test_dual.yaml (val=images/test, labels={'rgb': 'labels', 'ir': 'labels_ir'})
+[eval_split] 末层=DualHeadFusionDetectV26 -> 验证器=DualHeadDetectionValidator
+验证-从modality_used配置读取模态组合: ['rgb', 'ir']
+多模态验证配置解析完成 - 模态: ['rgb', 'ir']
+构建多模态验证数据集 - 模式: val, 路径: /3250410011/root/rivermind-fs/mendeley_split/images/test, 模态: ['rgb', 'ir']
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3016.4±1077.2 MB/s, size: 290.2 KB)
+[34m[1mval: [0mScanning /3250410011/root/rivermind-fs/mendeley_split/labels/test.cache... 614 images, 66 backgrounds, 0 corrupt: 100%|██████████| 614/614 [00:00<?, ?it/s][34m[1mval: [0mScanning /3250410011/root/rivermind-fs/mendeley_split/labels/test.cache... 614 images, 66 backgrounds, 0 corrupt: 100%|██████████| 614/614 [00:00<?, ?it/s]
+MultiModal: loaded frame metadata 614/614 from /3250410011/root/rivermind-fs/mendeley_split/metadata/test.json
+MultiModal 使用正常精度计算 | split=test 抽样=50 | 报告=N/A
+MultiModal: 多模态数据完整性检查 - 100.0% (100/100)
+MultiModal: rgb+ir双模态数据集已初始化
+MultiModal: 总样本数=614, 模态目录='images_ir'
+[eval_split] dual loader: split=val path=/3250410011/root/rivermind-fs/mendeley_split/images/test n=614
+DualHeadDetectionValidator: 分模态评测分支 = ['rgb', 'ir', 'fuse', 'fuse_ir']
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/39 [00:00<?, ?it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/39 [00:01<?, ?it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   3%|▎         | 1/39 [00:01<00:42,  1.13s/it]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   3%|▎         | 1/39 [00:01<00:42,  1.13s/it]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   5%|▌         | 2/39 [00:01<00:20,  1.82it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   5%|▌         | 2/39 [00:01<00:20,  1.82it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   8%|▊         | 3/39 [00:01<00:13,  2.69it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   8%|▊         | 3/39 [00:01<00:13,  2.69it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  10%|█         | 4/39 [00:01<00:09,  3.69it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  10%|█         | 4/39 [00:01<00:09,  3.69it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  13%|█▎        | 5/39 [00:01<00:07,  4.66it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  13%|█▎        | 5/39 [00:01<00:07,  4.66it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  15%|█▌        | 6/39 [00:01<00:06,  5.19it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  15%|█▌        | 6/39 [00:01<00:06,  5.19it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  18%|█▊        | 7/39 [00:01<00:05,  5.64it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  18%|█▊        | 7/39 [00:02<00:05,  5.64it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  21%|██        | 8/39 [00:02<00:05,  6.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  21%|██        | 8/39 [00:02<00:05,  6.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  23%|██▎       | 9/39 [00:02<00:04,  6.90it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  23%|██▎       | 9/39 [00:02<00:04,  6.90it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  26%|██▌       | 10/39 [00:02<00:04,  7.04it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  26%|██▌       | 10/39 [00:02<00:04,  7.04it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  28%|██▊       | 11/39 [00:02<00:03,  7.02it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  28%|██▊       | 11/39 [00:02<00:03,  7.02it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  31%|███       | 12/39 [00:02<00:03,  7.03it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  31%|███       | 12/39 [00:02<00:03,  7.03it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  33%|███▎      | 13/39 [00:02<00:03,  7.21it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  33%|███▎      | 13/39 [00:02<00:03,  7.21it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  36%|███▌      | 14/39 [00:02<00:03,  7.25it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  36%|███▌      | 14/39 [00:03<00:03,  7.25it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  38%|███▊      | 15/39 [00:03<00:03,  7.49it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  38%|███▊      | 15/39 [00:03<00:03,  7.49it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  41%|████      | 16/39 [00:03<00:03,  7.53it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  41%|████      | 16/39 [00:03<00:03,  7.53it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  44%|████▎     | 17/39 [00:03<00:02,  7.72it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  44%|████▎     | 17/39 [00:03<00:02,  7.72it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  46%|████▌     | 18/39 [00:03<00:02,  7.51it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  46%|████▌     | 18/39 [00:03<00:02,  7.51it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  49%|████▊     | 19/39 [00:03<00:02,  7.51it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  49%|████▊     | 19/39 [00:03<00:02,  7.51it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  51%|█████▏    | 20/39 [00:03<00:03,  5.50it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  51%|█████▏    | 20/39 [00:03<00:03,  5.50it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  54%|█████▍    | 21/39 [00:03<00:02,  6.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  54%|█████▍    | 21/39 [00:04<00:02,  6.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  56%|█████▋    | 22/39 [00:04<00:02,  6.56it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  56%|█████▋    | 22/39 [00:04<00:02,  6.56it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  59%|█████▉    | 23/39 [00:04<00:02,  6.98it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  59%|█████▉    | 23/39 [00:04<00:02,  6.98it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  62%|██████▏   | 24/39 [00:04<00:02,  7.24it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  62%|██████▏   | 24/39 [00:04<00:02,  7.24it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  64%|██████▍   | 25/39 [00:04<00:01,  7.23it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  64%|██████▍   | 25/39 [00:04<00:01,  7.23it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  67%|██████▋   | 26/39 [00:04<00:01,  6.55it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  67%|██████▋   | 26/39 [00:04<00:01,  6.55it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  69%|██████▉   | 27/39 [00:04<00:01,  6.89it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  69%|██████▉   | 27/39 [00:04<00:01,  6.89it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  72%|███████▏  | 28/39 [00:04<00:01,  7.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  72%|███████▏  | 28/39 [00:05<00:01,  7.09it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  74%|███████▍  | 29/39 [00:05<00:01,  7.47it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  74%|███████▍  | 29/39 [00:05<00:01,  7.47it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  77%|███████▋  | 30/39 [00:05<00:01,  7.68it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  77%|███████▋  | 30/39 [00:05<00:01,  7.68it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  79%|███████▉  | 31/39 [00:05<00:01,  7.52it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  79%|███████▉  | 31/39 [00:05<00:01,  7.52it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  82%|████████▏ | 32/39 [00:05<00:00,  7.63it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  82%|████████▏ | 32/39 [00:05<00:00,  7.63it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  85%|████████▍ | 33/39 [00:05<00:00,  7.71it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  85%|████████▍ | 33/39 [00:05<00:00,  7.71it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  87%|████████▋ | 34/39 [00:05<00:00,  7.75it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  87%|████████▋ | 34/39 [00:05<00:00,  7.75it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  90%|████████▉ | 35/39 [00:05<00:00,  8.00it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  90%|████████▉ | 35/39 [00:05<00:00,  8.00it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  92%|█████████▏| 36/39 [00:05<00:00,  7.98it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  92%|█████████▏| 36/39 [00:06<00:00,  7.98it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  95%|█████████▍| 37/39 [00:06<00:00,  7.81it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  95%|█████████▍| 37/39 [00:06<00:00,  7.81it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  97%|█████████▋| 38/39 [00:06<00:00,  6.82it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):  97%|█████████▋| 38/39 [00:06<00:00,  6.82it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 39/39 [00:06<00:00,  7.45it/s]                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 39/39 [00:06<00:00,  6.15it/s]
+DualHead 分模态 mAP50-95(B): rgb=0.54832  ir=0.60464  fuse=0.74737  fuse_ir=0.74414
+DualHead 融合增益(vs RGB) = +0.19905  ✔ 融合更优
+DualHead 融合增益(vs IR ) = +0.14273  ✔ 融合更优
+DualHead 困难子集 mAP50-95(B): rgb/both=0.54832  ir/both=0.60464  fuse/both=0.74737  fuse_ir/both=0.74414
+DualHead 复合主指标 fusion_dual_coord_hm = 0.74575  (fuse=0.7473685310855684, fuse_ir=0.7441444092396226)
+                   all        614        552      0.949      0.946       0.98      0.747
+[eval_split] 结果写入 /3250410011/root/rivermind-fs/DataAndCode/experiments/serial_20261123/eval/ScaleAssign_b16_s2_test.json
+{
+  "tag": "ScaleAssign_b16_s2_test",
+  "weights": "/3250410011/root/rivermind-fs/DataAndCode/code/project/YOLO26/ResTest/ScaleAssign_b16_s2/weights/best.pt",
+  "split": "test",
+  "labels_mode": "dual",
+  "derived_yaml": "/3250410011/root/rivermind-fs/DataAndCode/code/project/_d2p1/eval_yamls/data_test_dual.yaml",
+  "is_dual_head": true,
+  "validator": "DualHeadDetectionValidator",
+  "imgsz": 640,
+  "batch": 16,
+  "late_route": false,
+  "zero_modality": null,
+  "zero_fill": null,
+  "ir_shift": null,
+  "ir_rotate": 0.0,
+  "late_route_thresholds": null,
+  "metrics": {
+    "metrics/precision(B)": 0.9487813753931181,
+    "metrics/recall(B)": 0.9456521739130435,
+    "metrics/mAP50(B)": 0.9795616711156689,
+    "metrics/mAP50-95(B)": 0.7473685310855684,
+    "fitness": 0.7705878450885786,
+    "metrics/rgb/metrics/precision(B)": 0.8781782453591902,
+    "metrics/rgb/metrics/recall(B)": 0.7934782608695652,
+    "metrics/rgb/metrics/mAP50(B)": 0.8474459347126236,
+    "metrics/rgb/metrics/mAP50-95(B)": 0.5483219264834275,
+    "metrics/rgb/fitness": 0.5782343273063472,
+    "metrics/ir/metrics/precision(B)": 0.8980646382169816,
+    "metrics/ir/metrics/recall(B)": 0.8299409617379999,
+    "metrics/ir/metrics/mAP50(B)": 0.888793472678013,
+    "metrics/ir/metrics/mAP50-95(B)": 0.6046357287222722,
+    "metrics/ir/fitness": 0.6330515031178463,
+    "metrics/fuse/metrics/precision(B)": 0.9487813753931181,
+    "metrics/fuse/metrics/recall(B)": 0.9456521739130435,
+    "metrics/fuse/metrics/mAP50(B)": 0.9795616711156689,
+    "metrics/fuse/metrics/mAP50-95(B)": 0.7473685310855684,
+    "metrics/fuse/fitness": 0.7705878450885786,
+    "metrics/fuse_ir/metrics/precision(B)": 0.9432952315552268,
+    "metrics/fuse_ir/metrics/recall(B)": 0.9342239625261307,
+    "metrics/fuse_ir/metrics/mAP50(B)": 0.9797929941063609,
+    "metrics/fuse_ir/metrics/mAP50-95(B)": 0.7441444092396226,
+    "metrics/fuse_ir/fitness": 0.7677092677262964,
+    "metrics/fusion_gain_over_rgb": 0.19904660460214096,
+    "metrics/fusion_gain_over_ir": 0.14273280236329622,
+    "metrics/subset/rgb/both/metrics/precision(B)": 0.8781782453591902,
+    "metrics/subset/rgb/both/metrics/recall(B)": 0.7934782608695652,
+    "metrics/subset/rgb/both/metrics/mAP50(B)": 0.8474459347126236,
+    "metrics/subset/rgb/both/metrics/mAP50-95(B)": 0.5483219264834275,
+    "metrics/subset/rgb/both/fitness": 0.5782343273063472,
+    "metrics/subset/ir/both/metrics/precision(B)": 0.8980646382169816,
+    "metrics/subset/ir/both/metrics/recall(B)": 0.8299409617379999,
+    "metrics/subset/ir/both/metrics/mAP50(B)": 0.888793472678013,
+    "metrics/subset/ir/both/metrics/mAP50-95(B)": 0.6046357287222722,
+    "metrics/subset/ir/both/fitness": 0.6330515031178463,
+    "metrics/subset/fuse/both/metrics/precision(B)": 0.9487813753931181,
+    "metrics/subset/fuse/both/metrics/recall(B)": 0.9456521739130435,
+    "metrics/subset/fuse/both/metrics/mAP50(B)": 0.9795616711156689,
+    "metrics/subset/fuse/both/metrics/mAP50-95(B)": 0.7473685310855684,
+    "metrics/subset/fuse/both/fitness": 0.7705878450885786,
+    "metrics/subset/fuse_ir/both/metrics/precision(B)": 0.9432952315552268,
+    "metrics/subset/fuse_ir/both/metrics/recall(B)": 0.9342239625261307,
+    "metrics/subset/fuse_ir/both/metrics/mAP50(B)": 0.9797929941063609,
+    "metrics/subset/fuse_ir/both/metrics/mAP50-95(B)": 0.7441444092396226,
+    "metrics/subset/fuse_ir/both/fitness": 0.7677092677262964,
+    "metrics/fusion_dual_coord_hm": 0.7457529849587791
+  }
+}

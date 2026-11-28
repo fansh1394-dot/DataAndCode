@@ -1,0 +1,34 @@
+======================================================================
+  YOLOMM&RTDETRMM Error Report
+  报错码: ERR-0xed99bd31-cf30-4cf5-9d14-6be09bd2e4b3-620c2cf3-1e1a-49ec-88da-d1195be9d3c9-9ca6b2b0-abdc-405a-8464-f0ddfdce9b87-5afda723-7d00-481e-9807-829ff4523212-15699f6f-1466-48df-9727-6191d4a0bf85
+======================================================================
+  图图多模态项目报错请在多模态项目群中反馈
+  不在项目群请联系汤圆 Q:379116151
+======================================================================
+  时间:   2026-11-27 00:46:49
+  版本:   26.9.3
+  脚本:   eval_split.py
+  命令:   eval_split.py --weights /3250410011/root/rivermind-fs/DataAndCode/code/project/YOLO26/ResTest/AsyncMild_seq_b16_s1/weights/best.pt --data /root/rivermind-fs/mendeley_seq_v1/data.yaml --split val --labels-mode dual --imgsz 640 --batch 16 --workers 4 --device 0 --tag AsyncMild_seq_b16_s1_val_clean_640 --out /3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/eval/AsyncMild_seq_b16_s1/val/clean_640.json
+======================================================================
+
+[1] 入口脚本内容 (eval_split.py)
+----------------------------------------------------------------------
+(脚本文件不存在: eval_split.py)
+----------------------------------------------------------------------
+
+[2] 报错链路 (Traceback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/evaluate.py", line 223, in <module>
+    main()
+  File "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/evaluate.py", line 218, in main
+    entry.main()
+  File "/3250410011/root/rivermind-fs/DataAndCode/code/project/scripts/eval_split.py", line 328, in main
+    ret = validator(model=net)
+  File "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/evaluate.py", line 167, in call
+    "coco_area": coco_summary(RECORDS), "localization": localization(RECORDS),
+  File "/3250410011/root/rivermind-fs/DataAndCode/experiments/seq_20261125/evaluate.py", line 55, in coco_summary
+    from pycocotools.coco import COCO
+ModuleNotFoundError: No module named 'pycocotools'
+----------------------------------------------------------------------
+======================================================================

@@ -1,0 +1,2 @@
+{"checked_utc": "2026-11-25T07:53:53Z", "stage": "AsyncMild_seq_b16_s0", "pid": 13737, "process_alive": false, "log_age_seconds": 60.16996097564697, "warning": "stage_process_ended_without_success_marker", "policy": "observe_only_no_auto_kill_or_retry"}
+{"checked_utc": "2026-11-27T00:46:51Z", "stage": "eval_AsyncMild_seq_b16_s1_val_robust", "state": "running", "pid": 9124, "process_alive": false, "log_age_seconds": 2.3184595108032227, "warning": "stage_process_ended_without_success_marker", "policy": "observe_only_no_auto_kill_or_retry"}

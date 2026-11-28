@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-11-28T04:08:26Z",
+  "stage": "eval_AsyncMild_seq_b16_s1_val_robust",
+  "state": "waiting_gpu",
+  "pid": 9707,
+  "process_alive": true,
+  "log_age_seconds": 98497.21963953972,
+  "warning": null,
+  "policy": "observe_only_no_auto_kill_or_retry"
+}
